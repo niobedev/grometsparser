@@ -13,6 +13,7 @@ tags:
 - cons
 - X
 date: 2021-04-17 00:00:00
+slug: controlled-experiment-fbfc2ade
 ---
 
 ### Chapter 2: Tammy Gets Belted

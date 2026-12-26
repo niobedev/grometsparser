@@ -20,6 +20,7 @@ tags:
 - cons-reluct
 - XX
 date: 2004-04-10 00:00:00
+slug: first-spanking-ab1cb3c4
 ---
 
 Monica ,who is a pen pal of mine, had been practicing self bondage

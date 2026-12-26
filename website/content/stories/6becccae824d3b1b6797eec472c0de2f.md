@@ -21,6 +21,7 @@ tags:
 - ransom
 - cons-nc
 - X
+slug: continually-increasing-bondage-6becccae
 ---
 
 story continues from [part four](continuallyincreasingbondage4.html)

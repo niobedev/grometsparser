@@ -20,6 +20,7 @@ tags:
 - nc
 - x
 date: 2017-01-29 00:00:00
+slug: automart-d4b64eb0
 ---
 
 Note: This very short story was inspired by the Dec. 6, 2016 New York Post.

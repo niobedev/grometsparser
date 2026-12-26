@@ -28,6 +28,7 @@ tags:
 - nc
 - XXX
 date: 2021-06-20 00:00:00
+slug: servitium-amoris-ea9b1fdc
 ---
 
 ### Chapter 16 – The Dungeon of Horrors

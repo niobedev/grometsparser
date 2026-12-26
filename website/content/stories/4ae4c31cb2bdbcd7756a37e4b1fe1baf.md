@@ -17,6 +17,7 @@ tags:
 - cons-reluct
 - X
 date: 2003-05-05 00:00:00
+slug: the-day-i-was-caught-in-selfbondage-4ae4c31c
 ---
 
 The day I was caught in self-bondage.  No one else was at home. 

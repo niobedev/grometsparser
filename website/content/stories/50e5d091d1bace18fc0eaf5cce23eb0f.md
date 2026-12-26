@@ -17,6 +17,7 @@ tags:
 - cons
 - XX
 date: 2020-03-12 00:00:00
+slug: the-challenge-50e5d091
 ---
 
 Continues from [chapter seven](the_challenge07.html)_

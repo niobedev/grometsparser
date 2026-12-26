@@ -20,6 +20,7 @@ tags:
 - cons
 - X
 date: 2011-07-26 00:00:00
+slug: turmoil-15-spinning-yarns-82bf15fa
 ---
 
 continued from [part 14](turmoil14.html)

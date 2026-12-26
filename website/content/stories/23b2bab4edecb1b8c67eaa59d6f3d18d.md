@@ -5,6 +5,7 @@ authors:
 - Sean Dunne
 tags:
 - n-a
+slug: unexpected-mind-blower-23b2bab4
 ---
 
 In all my years visiting professional dominatrixes, rather ironically,

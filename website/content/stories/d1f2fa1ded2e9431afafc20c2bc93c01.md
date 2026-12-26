@@ -34,6 +34,7 @@ tags:
 - cons
 - X
 date: 2017-10-30 00:00:00
+slug: the-family-maid-d1f2fa1d
 ---
 
 story continued from [part two](familymaid2.html)

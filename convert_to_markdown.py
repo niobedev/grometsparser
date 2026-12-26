@@ -9,6 +9,8 @@ import argparse
 import hashlib
 import json
 
+from story_slugs import SlugRegistry, source_order
+
 
 def url_to_filename(url):
     hash_obj = hashlib.md5(url.encode("utf-8"))
@@ -144,18 +146,20 @@ def parse_story_html(html, url, site_mapping=None):
     return metadata, story_markdown
 
 
+def load_url_map():
+    """Map each raw HTML filename to its source URL."""
+    if not os.path.exists("story_urls.json"):
+        return {}
+    with open("story_urls.json", "r") as f:
+        return {url_to_filename(u) + ".html": u for u in json.load(f)}
+
+
 def convert_all_stories(force=False):
     source_dir = "stories"
     target_dir = "website/content/stories"
     os.makedirs(target_dir, exist_ok=True)
 
-    url_map = {}
-    if os.path.exists("story_urls.json"):
-        with open("story_urls.json", "r") as f:
-            urls = json.load(f)
-            for u in urls:
-                filename = url_to_filename(u) + ".html"
-                url_map[filename] = u
+    url_map = load_url_map()
 
     site_mapping = {}
     if os.path.exists("story_site_mapping.json"):
@@ -173,6 +177,12 @@ def convert_all_stories(force=False):
 
         if force or not os.path.exists(target_path):
             files_to_convert.append(filepath)
+
+    # Convert chapters in order so the first one gets the plain URL
+    files_to_convert.sort(
+        key=lambda p: source_order(url_map.get(os.path.basename(p), ""))
+    )
+    slugs = SlugRegistry(target_dir) if files_to_convert else None
 
     print(
         f"Converting {len(files_to_convert)} HTML stories to Markdown (out of {len(html_files)} total)..."
@@ -215,6 +225,10 @@ def convert_all_stories(force=False):
 
             if "title" not in metadata:
                 metadata["title"] = "Untitled"
+
+            slug = slugs.assign(hash_name, metadata)
+            if slug:
+                metadata["slug"] = slug
 
             yaml_header = yaml.dump(metadata, sort_keys=False, allow_unicode=True)
 

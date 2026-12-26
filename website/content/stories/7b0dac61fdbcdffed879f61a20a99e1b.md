@@ -17,6 +17,7 @@ tags:
 - climax
 - cons
 - X
+slug: human-interest-7b0dac61
 ---
 
 (story continues from [**Human Interest**](human_interest2.html))_

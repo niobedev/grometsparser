@@ -21,6 +21,7 @@ tags:
 - cons
 - X
 date: 2004-03-01 00:00:00
+slug: package-deal-c81bb2d0
 ---
 
 “mmmmphh….mmmpphhh  MMmmmmPHHH!!”  Muffled grunts were all

@@ -16,6 +16,7 @@ tags:
 - cons
 - XX
 date: 2023-06-13 00:00:00
+slug: the-church-of-bliss-40ae2fda
 ---
 
 ### Baptism

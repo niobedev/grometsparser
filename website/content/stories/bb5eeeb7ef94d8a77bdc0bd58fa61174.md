@@ -10,6 +10,7 @@ tags:
 - cons
 - X
 date: 2002-12-20 00:00:00
+slug: bound-by-love-bb5eeeb7
 ---
 
 SATURDAY 10:00AM

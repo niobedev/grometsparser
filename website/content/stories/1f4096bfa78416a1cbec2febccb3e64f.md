@@ -5,6 +5,7 @@ authors:
 - The White Knight
 tags:
 - n-a
+slug: leather-lace-1f4096bf
 ---
 
 (story continues from [**Leather & Lace**](leather_lace4.html))_

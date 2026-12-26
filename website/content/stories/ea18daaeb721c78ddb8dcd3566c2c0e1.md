@@ -21,6 +21,7 @@ tags:
 - stuck
 - cons-reluct
 - X
+slug: sru-an-exciting-present-2-consequences-ea18daae
 ---
 
 (story continues from [**SRU: An Exciting Present**](sru_anexcitingpresent.html))_

@@ -16,6 +16,7 @@ tags:
 - nc
 - XX
 date: 2005-10-19 00:00:00
+slug: danielle-6decb25b
 ---
 
 As Danielle lead me to her dorm room, I was overcome with excitement.

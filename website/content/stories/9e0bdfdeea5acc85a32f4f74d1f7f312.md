@@ -26,6 +26,7 @@ tags:
 - reluct
 - XX
 date: 2020-02-14 00:00:00
+slug: janet-in-training-9e0bdfde
 ---
 
 Continues from [chapter four](janet_in_training04.html)

@@ -5,6 +5,7 @@ authors:
 - Sir Stephen
 tags:
 - n-a
+slug: wendy-eaf907bf
 ---
 
 (story continues from [**Wendy**](wendy4.html))

@@ -29,6 +29,7 @@ tags:
 - cons-reluct
 - X
 date: 2019-03-10 00:00:00
+slug: phoenix-ae321b1f
 ---
 
 story continued from [part four](phoenix4.html)

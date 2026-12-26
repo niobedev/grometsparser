@@ -33,6 +33,7 @@ tags:
 - startrek
 - cons-reluct
 - XX
+slug: the-final-trek-1b48e102
 ---
 
 (story continues from [**The Final Trek**](finaltrek3.html))

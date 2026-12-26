@@ -22,6 +22,7 @@ tags:
 - cons-reluct
 - XX
 date: 2013-09-05 00:00:00
+slug: the-box-1b3d4bdd
 ---
 
 We had done about everything we could think of with Jane. After only 3 years, she had been modified and manipulated in every way imaginable. As I admired her rigid body, listening to her subtle whimpering beneath the inflated bladder stretching her jaws, I couldn't help but feel sad that I wouldn't have her to torture any longer. Three years ago, when she had written me with her interest in becoming the ultimate bondage toy, I hadn't believed someone like her existed. But after many months of conversation, we finally met, and I realized that she was for real.

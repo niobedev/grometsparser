@@ -20,6 +20,7 @@ tags:
 - reluct
 - X
 date: 2026-04-12 00:00:00
+slug: leon-city-side-stories-2025-d84bf7d0
 ---
 
 ### **Chloe and C&T**

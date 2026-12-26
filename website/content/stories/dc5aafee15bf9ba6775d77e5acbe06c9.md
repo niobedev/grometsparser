@@ -16,6 +16,7 @@ tags:
 - cons
 - X
 date: 2020-04-10 00:00:00
+slug: her-captor-dc5aafee
 ---
 
 Continues from [chapter fourteen](her_captor14.html)_

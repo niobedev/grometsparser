@@ -17,6 +17,7 @@ tags:
 - reluct
 - XX
 date: 2020-03-28 00:00:00
+slug: her-captor-f35f7ace
 ---
 
 Continues from [chapter three](her_captor3.html)_

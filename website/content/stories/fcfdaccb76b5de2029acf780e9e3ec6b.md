@@ -17,6 +17,7 @@ tags:
 - cons
 - X
 date: 2005-08-06 00:00:00
+slug: the-machine-part-4-fcfdaccb
 ---
 
 It's probably a good idea to read

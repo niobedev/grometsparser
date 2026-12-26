@@ -17,6 +17,7 @@ tags:
 - cons
 - X
 date: 2004-03-10 00:00:00
+slug: late-x-b4b5dafb
 ---
 
 Anne sat at home. She had spent all morning thinking about her relationship

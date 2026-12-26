@@ -29,6 +29,7 @@ tags:
 - cons
 - X
 date: 2019-10-13 00:00:00
+slug: friends-reunited-ddabcbbd
 ---
 
 story continues from [Part 3](friendsreunited3.html)

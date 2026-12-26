@@ -12,6 +12,7 @@ tags:
 - cons
 - X
 date: 2001-09-12 00:00:00
+slug: the-big-night-ae70b7ba
 ---
 
 It’s not often that I get the place to myself for a weekend. So when

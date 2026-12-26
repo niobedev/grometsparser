@@ -22,6 +22,7 @@ tags:
 - nc
 - XX
 date: 2022-05-12 00:00:00
+slug: the-mermaid-cc6efb1b
 ---
 
 ### **Act 3 – Slave Games**

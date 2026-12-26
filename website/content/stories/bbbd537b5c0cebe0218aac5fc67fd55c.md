@@ -12,6 +12,7 @@ tags:
 - cons
 - X
 date: 2008-06-21 00:00:00
+slug: spandex-self-bondage-bbbd537b
 ---
 
 For as long as I can remember I’ve had a fetish for spandex, even a little bondage when I was younger, but I didn’t know that’s what it was back then. Now however, through the discovery of the internet, my fetish has grown even more. Which is why I was spending my Saturday night, tightly tied down to my bed in two layers of spandex, trying desperately to find the key to my cuffs which seemed to have disappeared. Let me explain.

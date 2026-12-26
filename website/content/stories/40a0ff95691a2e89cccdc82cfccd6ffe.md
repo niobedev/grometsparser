@@ -7,6 +7,7 @@ tags:
 - bondage
 - reluct
 - XX
+slug: kristen-the-moot-court-40a0ff95
 ---
 
 (story continues from [**Kristen & the Moot Court**](kristen_moot_court1.html))

@@ -15,6 +15,7 @@ tags:
 - cons
 - X
 date: 2012-01-11 00:00:00
+slug: samanthas-burial-22fffec0
 ---
 
 “Shhh!”

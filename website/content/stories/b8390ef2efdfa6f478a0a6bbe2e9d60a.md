@@ -32,6 +32,7 @@ tags:
 - cons
 - X
 date: 2017-11-27 00:00:00
+slug: the-maid-bot-in-me-b8390ef2
 ---
 
 sstory continued from [part three](maidbotinme3.html)

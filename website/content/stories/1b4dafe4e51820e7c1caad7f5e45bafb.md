@@ -9,6 +9,7 @@ tags:
 - cons
 - X
 date: 2002-08-26 00:00:00
+slug: the-slave-day-5-1b4dafe4
 ---
 
 8

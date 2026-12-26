@@ -22,6 +22,7 @@ tags:
 - cons
 - XX
 date: 2011-01-01 00:00:00
+slug: bondage-barbie-deluxe-3873bfdd
 ---
 
 story continued from [Ken's Birthday Gift](../storiesek/kens_birthday_gift.html) & [Surprise Gift Box](../storiessz/surprisegiftbox.html)

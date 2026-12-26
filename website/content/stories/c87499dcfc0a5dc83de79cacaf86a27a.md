@@ -18,6 +18,7 @@ tags:
 - permanent
 - X
 date: 2019-08-17 00:00:00
+slug: living-their-fantasies-in-paris-c87499dc
 ---
 
 Continues from [part four](living_their_fantasies_in_paris04.html)

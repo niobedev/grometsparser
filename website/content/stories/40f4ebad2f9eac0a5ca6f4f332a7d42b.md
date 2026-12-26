@@ -13,6 +13,7 @@ tags:
 - cons
 - XX
 date: 2006-12-22 00:00:00
+slug: hotel-meeting-40f4ebad
 ---
 
 What a long bus ride, only 3 hours but the anticipation of what was to come drove me mad.  i get off the bus and check into a hotel.  i call you as you ordered me to let you know i have arrived.  i am told to be dressed and bound in some way.  You tell me not to disappoint you or i will be sorry.  i have 2 hours you tell me.

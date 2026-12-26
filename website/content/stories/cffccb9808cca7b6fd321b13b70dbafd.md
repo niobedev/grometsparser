@@ -17,6 +17,7 @@ tags:
 - futuristic
 - X
 date: 2002-06-25 00:00:00
+slug: claudias-exquisite-death-cffccb98
 ---
 
 Claudia sat back in her

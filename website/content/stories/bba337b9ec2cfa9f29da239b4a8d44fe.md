@@ -29,6 +29,7 @@ tags:
 - cons-reluct
 - X
 date: 2019-01-12 00:00:00
+slug: call-me-mistress-bba337b9
 ---
 
 story continued from [chapter three](callmemistress3.html)

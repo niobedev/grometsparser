@@ -22,6 +22,7 @@ tags:
 - cons
 - X
 date: 2020-02-29 00:00:00
+slug: the-challenge-006e12e5
 ---
 
 Continues from [chapter two](the_challenge02.html)_

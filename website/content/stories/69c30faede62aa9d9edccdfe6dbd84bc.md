@@ -19,6 +19,7 @@ tags:
 - denial
 - cons
 - X
+slug: three-steps-69c30fae
 ---
 
 **Part One**

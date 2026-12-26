@@ -19,6 +19,7 @@ tags:
 - cons
 - X
 date: 2010-11-07 00:00:00
+slug: the-box-c984cddf
 ---
 
 Authors note: Well it has been a while since my last piece. So I figured I would write another one that is partially based in reality. It follows along the same theme as my first story “[You Wait](../storiessz/you_wait.html)”. Enjoy.
