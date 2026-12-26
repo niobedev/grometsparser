@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Therapy
 authors:
 - Schattenrose Miriam
@@ -24,6 +23,9 @@ tags:
 - cons-reluct
 - X
 date: 2014-04-28 00:00:00
+original_url: https://www.trashcanstories.net/storiessz/therapy.html
+categories:
+- Trashcan Stories
 ---
 
 It got worse. After reading a few stories about my fantasy, it got wild. By that time it was occupying my mind more often than it should be. Sure it was a hot fantasy, it made me always wet and so on, but I thought it was time to give it a break. But how? Talking with my family about it? No! Talking with my friends about it? Also no! So what should I do?

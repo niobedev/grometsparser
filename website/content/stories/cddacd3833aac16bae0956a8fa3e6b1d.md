@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Summer Project Part 11
 authors:
 - T S Fesseln
@@ -10,6 +9,12 @@ tags:
 - Sbf
 - toys
 - reluct-cons
+original_url: https://www.boundstories.net/storiessz/summer_project11.html
+categories:
+- Bound Stories
+date: 2006-11-10 00:00:00
+aliases:
+- /stories/1/01/01/the-summer-project-part-11/
 ---
 
 **Part 11**

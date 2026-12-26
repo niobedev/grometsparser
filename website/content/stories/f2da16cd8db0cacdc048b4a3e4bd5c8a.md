@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Kidnapped by a Friend; Delivered to a Stranger
 authors:
 - Jake R
@@ -19,6 +18,9 @@ tags:
 - cons-reluct
 - X
 date: 2013-05-14 00:00:00
+original_url: https://www.boundstories.net/storiesek/kidnappedbyafriend.html
+categories:
+- Bound Stories
 ---
 
 I would first like to confirm that I enjoy the company of women. They can be so soft, charming, intelligent, sensitive, and yet reduce a guy to the status of bumbling idiot with just a flutter of their eyelashes. I suppose that my respect for the opposite sex has removed from my mind any desire to engage in bondage with a member of the female gender. But men are another matter.

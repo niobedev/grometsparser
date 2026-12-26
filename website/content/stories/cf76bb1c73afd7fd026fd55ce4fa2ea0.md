@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Caught and Enslaved
 authors:
 - Subgamble
@@ -12,6 +11,9 @@ tags:
 - con
 - X
 date: 2004-07-16 00:00:00
+original_url: https://www.selfbound.net/storiesad/caught_enslaved.html
+categories:
+- Selfbound Stories
 ---
 
 In order to view this story, readers must be of legal age in the area

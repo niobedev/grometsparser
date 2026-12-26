@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Surprised by the Garbage Woman
 authors:
 - Unknown
@@ -15,6 +14,9 @@ tags:
 - cons
 - X
 date: 2009-10-09 00:00:00
+original_url: https://www.trashcanstories.net/storiessz/surprisedbythegarbagewoman.html
+categories:
+- Trashcan Stories
 ---
 
 As I am walking to the garbage room beneath my townhouse complex, I

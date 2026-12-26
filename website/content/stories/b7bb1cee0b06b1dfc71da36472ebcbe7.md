@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Homecoming 3
 authors:
 - Lobo De la Sombra
@@ -17,6 +16,12 @@ tags:
 - rescue
 - cons-nc
 - X
+original_url: https://www.boundstories.net/storiesek/homecoming3.html
+categories:
+- Bound Stories
+date: 2014-10-18 00:00:00
+aliases:
+- /stories/1/01/01/homecoming-3/
 ---
 
 (story continues from [**Homecoming 2**](homecoming2.html))

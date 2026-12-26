@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'Gai-Shift - Hotel California Chapter 1: Laundry Service'
 authors:
 - Rohana
@@ -16,6 +15,12 @@ tags:
 - insert
 - reluct-nc
 - X
+original_url: https://www.boundstories.net/storiesek/gaishift_hotelcalifornia1.html
+categories:
+- Bound Stories
+date: 2010-09-04 00:00:00
+aliases:
+- /stories/1/01/01/gai-shift-hotel-california-chapter-1-laundry-service/
 ---
 
 To understand the Gai Shift & to review the characters in this story, check out this useful guide: **[Gai-Shift Encyclopedia of Knowledge](gai_shift.html)**_

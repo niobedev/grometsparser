@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Livin’ the Mummy Dream 2
 authors:
 - Mumman
@@ -16,6 +15,9 @@ tags:
 - cons
 - X
 date: 2010-07-21 00:00:00
+original_url: https://www.mummified.net/storieslr/livingthemummydream2.html
+categories:
+- Mummified
 ---
 
 continued from [part 1](livingthemummydream.html)

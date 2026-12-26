@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Sweet Escape
 authors:
 - Gravip14
@@ -12,6 +11,9 @@ tags:
 - cons
 - X
 date: 2007-07-10 00:00:00
+original_url: https://www.selfbound.net/storiessz/sweet_escape.html
+categories:
+- Selfbound Stories
 ---
 
 (This story is purely fictional. No character in it relates to any real person. If you are disturbed by bondage or sexually explicit material please do NOT read on.)

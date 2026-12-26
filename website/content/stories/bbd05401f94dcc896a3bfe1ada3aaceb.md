@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Subspace - Emma's Fetish Cruise Adventure
 authors:
 - bentbliss
@@ -19,6 +18,9 @@ tags:
 - cons
 - XX
 date: 2023-11-09 00:00:00
+original_url: https://www.boundstories.net/storiessz/subspace_emmas_fetish_cruise_adventure14.html
+categories:
+- Bound Stories
 ---
 
 ### Part 14. Worshipers, Acquaintances, and New Faces

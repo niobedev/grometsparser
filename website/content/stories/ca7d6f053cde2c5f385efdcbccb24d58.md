@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Sculpture Of Bondage
 authors:
 - Seidenki
@@ -14,6 +13,9 @@ tags:
 - cons
 - X
 date: 2010-05-21 00:00:00
+original_url: https://www.boundstories.net/storiessz/sculptureofbondage.html
+categories:
+- Bound Stories
 ---
 
 Evan pulled out another fragment of newspaper from the glue tray and slapped it on the frame. He was almost naked and already covered in glue-splatters, but he wouldn't have it any other way. Paper-mache was inherintly a messy task, so why not enjoy that? Besides, the glue was easier to remove from skin than from clothes.

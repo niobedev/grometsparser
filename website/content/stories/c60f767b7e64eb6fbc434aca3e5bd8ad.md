@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Errant Errand
 authors:
 - Kaol
@@ -19,6 +18,9 @@ tags:
 - cons-nc
 - X
 date: 2012-10-17 00:00:00
+original_url: https://www.devouredstories.net/storiesek/erranterrand.html
+categories:
+- Devoured Stories
 ---
 
 Leigh looked around, studying the environs. She knew she was in a situation that could go badly for her with little warning, but that did not scare her. No, the chance of displeasing Holly scared her. Holly had entrusted her with this task, and while she perhaps could not call it simple, Leigh had assured her she would do as she was asked, and she did not want to let down Holly.

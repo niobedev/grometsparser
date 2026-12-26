@@ -29,6 +29,8 @@ tags:
 - reluct
 - XXX
 date: 2026-06-07 00:00:00
+categories:
+- Bound Stories
 ---
 
 ### **PART 1**

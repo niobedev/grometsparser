@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Special Order Doll
 authors:
 - Gromet
@@ -29,6 +28,9 @@ tags:
 - cons
 - X
 date: 2018-03-21 00:00:00
+original_url: https://www.dollstories.net/storiessz/specialorderdoll.html
+categories:
+- Doll Stories
 ---
 
 Working in the office as the accounts/administrator, but I also specialise in the special order dolls and getting their clothes online or via fetish wear suppliers, I then dress them and prepare them in a separate area of the factory away from the main floor where the general dolls are made. The special orders are made by one of our master craftsmen and then placed in the side room ready for me to assemble the order that the customer has requested.

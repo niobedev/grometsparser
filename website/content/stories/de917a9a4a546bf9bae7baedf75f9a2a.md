@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Centrefolds Part 2
 authors:
 - Northern Chill
@@ -10,6 +9,9 @@ tags:
 - nc
 - X
 date: 2006-10-27 00:00:00
+original_url: https://www.dollstories.net/storiesad/centrefolds2.html
+categories:
+- Doll Stories
 ---
 
 (story continues from [**Centrefolds**](centrefolds.html))

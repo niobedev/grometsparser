@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Latex Sissy, Rubber Bitch
 authors:
 - M88
@@ -30,6 +29,9 @@ tags:
 - cons-nc
 - X
 date: 2017-08-03 00:00:00
+original_url: https://www.latexstories.net/storieslr/latexsissyrubberbitch.html
+categories:
+- Latex Stories
 ---
 
 Driving through the busy early morning rush hour traffic was Emily, she was behind the wheel of a brand new black Ford van. It was a warm start to the day as she listened to the radio. She was a beautiful women in her mid 20’s and she had a well looked after body, she worked out a lot and was always eating the right things. She had both windows up and she was sweating badly, the air-con was off as her suffering was worth it. She was wearing a full black latex catsuit that flowed over her sexy body like water. Knee high black leather boots with 6’ heels completed her mistress like look. The reason her windows had been shut was to stop sounds and smells leaving the van.

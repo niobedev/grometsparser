@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Julie's Trash Time
 authors:
 - Trash Girl / 64Fordman
@@ -15,6 +14,12 @@ tags:
 - transform
 - con-nc
 - X
+original_url: https://www.trashcanstories.net/storiesek/juliestrashtime.html
+categories:
+- Trashcan Stories
+date: 2017-04-02 00:00:00
+aliases:
+- /stories/1/01/01/julies-trash-time/
 ---
 
 Julie stands in the kitchen next to the full trashcan as her roommate Audrey unleashes her anger. Not doing her chores, not contributing to the household, Julie is not listening as the tirade continues, she’s heard this all before.

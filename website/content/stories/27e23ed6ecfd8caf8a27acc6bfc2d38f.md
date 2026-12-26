@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Porn Shoot
 authors:
 - DumpsterLife
@@ -28,6 +27,9 @@ tags:
 - cons-nc
 - X
 date: 2018-11-08 00:00:00
+original_url: https://www.trashcanstories.net/storieslr/pornshoot.html
+categories:
+- Trashcan Stories
 ---
 
 For the third month running Gemma was short on her rent and in desperate need of some money. Her part time job at the supermarket wasn't enough to cover the bills, so Gemma often found herself acting in porn films to gain some extra money. She had been involved in nine films in the past so this idea was nothing new to her. In fairness the films paid her well, and it looked like she was going to have to find film number ten to get through her bills for the next few months.

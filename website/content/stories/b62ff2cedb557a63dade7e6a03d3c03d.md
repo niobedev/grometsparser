@@ -1,5 +1,7 @@
 ---
-original_url: https://grometsplaza.net/
+original_url: https://www.boundstories.net/storiessz/talesofthetinkerer.html
+categories:
+- Bound Stories
 title: Tales of the Tinkerer
 authors:
 - ZTVFemdomtales
@@ -230,4 +232,28 @@ Instead of answering she started out of the room. The machine started up and the
 
 "How is it doing this?"
 
-"Motion detectors. It will follow you wherever you go with no effort at all.
+"Motion detectors. It will follow you wherever you go with no effort at all. You can also pause it or pilot it with a remote for self-bondage or for tandem activities. The slings even water resistant for easy drying."
+
+"Why would you need that?"
+
+"Follow me and I'll show you," she teased.
+
+She led him into the bathroom where she ran a hot bath. The Tinkerer pressed a button on the wall and suddenly Colby was being lowered into the tub stopping with just his head exposed.
+
+"While you're in there let's get you all cleaned up."
+
+"Now wait a minute ..."
+
+He stopped when he saw her strip down as well. She climbed into the tub grabbing a bar of soap.
+
+"Get ready."
+
+Before he knew what was happening her hands were all over him. She took her time soaping and scrubbing every inch of his body. Every inch. Climbing back out she maneuvered him over a drain in the floor and began wiping him off. Soon the sling was nice and dry again. Grabbing a remote she climbed up onto his lap and they took off.
+
+"Where are we going?" Coby asked, already sure of the answer.
+
+"Bed."
+
+"How long do you need me to test this baby out?"
+
+"Oh Coby, I already told you. I'm not letting you get away from me ever again."

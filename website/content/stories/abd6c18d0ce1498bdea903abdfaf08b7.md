@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'The Further Training of ''S'' 8: Serving Maid'
 authors:
 - James W
@@ -20,6 +19,9 @@ tags:
 - cons
 - X
 date: 2011-01-12 00:00:00
+original_url: https://www.latexstories.net/storiesek/further_trainingofs08.html
+categories:
+- Latex Stories
 ---
 
 continued from [part 7](further_trainingofs07.html)

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Sarcophagus
 authors:
 - earlofnexus
@@ -16,6 +15,9 @@ tags:
 - cons
 - X
 date: 2022-09-15 00:00:00
+original_url: https://www.packagedstories.net/storiessz/sarcophagus.html
+categories:
+- Packaged/Encasement
 ---
 
 It was a steel sarcophagus of two inch thick steel, welded together over a number of days in the basement of their house. Just the right size to house an adult of either gender. They stood and admired it, having wanted some kind of lockable confined environment for as long as either could remember.

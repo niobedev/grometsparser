@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Operation Rubberdoll
 authors:
 - PlastiClown
@@ -21,6 +20,9 @@ tags:
 - cons-nc
 - X
 date: 2014-11-14 00:00:00
+original_url: https://www.dollstories.net/storieslr/operationrubberdoll.html
+categories:
+- Doll Stories
 ---
 
 “Bond. Jane Bond,” the pretty young woman said when the attendant asked her name. She wore her flaming red hair in a thick shag style and wore a plain white dress, visible through the transparent-blue plastic of her raincoat. She had pulled apart the magnetic patches, blue thumbnail-discs of magnetized rubber, so that the raincoat hung open. Her sensuous lips and bright blue eyes were definitely a distraction to the people around her, as she intended.

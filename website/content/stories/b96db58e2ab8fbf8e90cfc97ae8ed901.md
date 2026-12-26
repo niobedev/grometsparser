@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Who Knew?
 authors:
 - Darkraptor
@@ -14,6 +13,9 @@ tags:
 - reluct
 - X
 date: 2006-06-27 00:00:00
+original_url: https://grometsplaza.net/world/buried/storiessz/who_knew.html
+categories:
+- Buried & Sinking
 ---
 
 **Who knew? (alternate version)**

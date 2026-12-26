@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Alternative Medicine
 authors:
 - Redneck Rubber
@@ -28,6 +27,9 @@ tags:
 - cons
 - X
 date: 2018-03-10 00:00:00
+original_url: https://www.dollstories.net/storiesad/alternativemedicine.html
+categories:
+- Doll Stories
 ---
 
 After closing the final sale of my multimillion dollar petroleum engineering company to some investors in London, I stopped by the closest bar I could find to plan my retirement. After several whiskeys over ice, I figured I better head to the hotel. I turned up my glass to finish it off, but my eyes focused on this beautiful blonde coming in the door. Dressed in a tight black latex pencil skirt with a white latex blouse. She looked like someone I once knew but I could not place her. When she made the order for a glass of Chardonnay, I knew it was her. I made my way to the bar, right up behind her. "Put it on my tab barkeep."

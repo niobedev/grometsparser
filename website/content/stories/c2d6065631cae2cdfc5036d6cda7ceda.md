@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Gingerbread House
 authors:
 - Darkwolf
@@ -25,6 +24,10 @@ tags:
 - cons
 - XX
 date: 2021-07-27 00:00:00
+slug: the-gingerbread-house-c2d60656
+original_url: https://www.boundstories.net/storiesek/the_gingerbread_house05.html
+categories:
+- Bound Stories
 ---
 
 ### Part 5

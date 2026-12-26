@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Shopping for Cassie
 authors:
 - PoseMe
@@ -29,6 +28,10 @@ tags:
 - cons-reluct
 - X
 date: 2017-10-10 00:00:00
+slug: shopping-for-cassie-b97cc6d0
+original_url: https://www.maidbots.net/storiessz/shoppingforcassie.html
+categories:
+- Maid-bot Stories
 ---
 
 This story continues Cassie's life as a Cyborg from [Cassandra Cyborg's Vacation](../storiesad/cassandracyborgsvacation.html) by PoseMe

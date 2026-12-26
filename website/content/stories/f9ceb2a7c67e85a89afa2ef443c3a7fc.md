@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Industrial Espionage
 authors:
 - Midanfor
@@ -20,6 +19,9 @@ tags:
 - nc
 - X
 date: 2021-05-02 00:00:00
+original_url: https://www.boundstories.net/storiesek/industrial_espionage.html
+categories:
+- Bound Stories
 ---
 
 Her lithe body strained against the tight leather straps. Her brain strained against the tempest of sensations she was experiencing. The only part of her body she had any control over were her eyelids, she screwed them tight shut to block out her reflection in the ceiling wide concave mirror that completely filled her field of vision but that only made matters worse. Deprived of the visual distraction that gave meaning to her predicament, there was no way to stop the six digits flashing across the black screen of her minds’ eye in stark white figures as if trying to burst out through her eyelids.

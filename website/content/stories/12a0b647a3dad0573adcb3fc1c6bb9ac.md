@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'Night of the Living Dolls Chapter 10: A fight unlike any other'
 authors:
 - Northern Chill
@@ -14,6 +13,12 @@ tags:
 - sex
 - cons-nc
 - X
+original_url: https://www.dollstories.net/storieslr/nightofthelivingdolls10.html
+categories:
+- Doll Stories
+date: 2010-11-09 00:00:00
+aliases:
+- /stories/1/01/01/night-of-the-living-dolls-chapter-10-a-fight-unlike-any-other/
 ---
 
 (story continues from [**Night of the Living Dolls Chapter 9: The times, they are changing.... and so are the women...**](nightofthelivingdolls9.html))

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Leon City Stories
 authors:
 - TheLargeEmpty
@@ -16,6 +15,9 @@ tags:
 - cons
 - X
 date: 2025-01-11 00:00:00
+original_url: https://www.latexstories.net/storieslr/leon_city_stories27.html
+categories:
+- Latex Stories
 ---
 
 ### 27: A Kinky Night is a Quiet Night

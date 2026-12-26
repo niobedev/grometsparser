@@ -21,6 +21,8 @@ tags:
 - cons
 - X
 date: 2026-12-12 00:00:00
+categories:
+- Bound Stories
 ---
 
 Marcus's phone chimed, and he looked away from the TV to glance at the message from his wife.

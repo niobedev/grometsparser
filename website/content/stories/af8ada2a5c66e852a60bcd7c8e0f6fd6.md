@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Lilly's Cure
 authors:
 - Anonymous
@@ -22,6 +21,9 @@ tags:
 - cons-reluct
 - X
 date: 2014-10-18 00:00:00
+original_url: https://www.boundstories.net/storieslr/lillyscure.html
+categories:
+- Bound Stories
 ---
 
 Story

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Doll in the Corner
 authors:
 - SFT
@@ -14,6 +13,9 @@ tags:
 - cons-nc
 - X
 date: 2010-11-26 00:00:00
+original_url: https://www.dollstories.net/storiesad/dollinthecorner.html
+categories:
+- Doll Stories
 ---
 
 This story is covered by the Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported License ([https://creativecommons.org/licenses/by-nc-sa/3.0/](https://creativecommons.org/licenses/by-nc-sa/3.0/ "https://creativecommons.org/licenses/by-nc-sa/3.0/") )

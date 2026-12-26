@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: House of Servitude
 authors:
 - Edruber
@@ -17,6 +16,9 @@ tags:
 - 'true'
 - XX
 date: 2010-01-04 00:00:00
+original_url: https://www.latexstories.net/storiesek/houseofservitude.html
+categories:
+- Latex Stories
 ---
 
 **Part One**

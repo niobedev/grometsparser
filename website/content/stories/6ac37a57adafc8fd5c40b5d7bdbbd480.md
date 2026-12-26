@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Sticky Dream
 authors:
 - Ban Gozawa
@@ -20,6 +19,10 @@ tags:
 - cons
 - X
 date: 2015-09-19 00:00:00
+slug: sticky-dream-6ac37a57
+original_url: https://www.latexstories.net/storiessz/stickydream.html
+categories:
+- Latex Stories
 ---
 
 I’ve always found dreams to be an interesting thing. They creep up on you when you least expect them, whether it be in the dead of night or the clear of day. You never know what they’ll be about, who they’ll be about, or even if they’ll involve you at all. To me, the most interesting thing about dreams is the ambiguity; the blur between fantasy and real life. Some dreams can be so detached from reality it’s obvious at first glance, but it feels so real, you start to believe that it is until you wake up and realize things are the same as they’ve always been. The rare cases where the ambiguity seeps over into those waking moments, making you wonder if your dream was real all along, even if you don’t care if it was… Those are my favorite kinds of ambiguous dreams. I should know. I’ve experienced one of those very dreams myself. In fact, that dream was, to this day, the best dream I’ve ever had.

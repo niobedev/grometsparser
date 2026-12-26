@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Women's Circle
 authors:
 - Mike Silklover
@@ -10,6 +9,9 @@ tags:
 - reluct-nc
 - X
 date: 2005-10-23 00:00:00
+original_url: https://www.boundstories.net/storiessz/womens_circle.html
+categories:
+- Bound Stories
 ---
 
 Women's Circle by Mike Silklover

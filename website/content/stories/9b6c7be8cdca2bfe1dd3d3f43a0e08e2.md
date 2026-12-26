@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'Discovered in a Bad Position 2: Punishment'
 authors:
 - Ralph
@@ -16,6 +15,9 @@ tags:
 - cons-reluct
 - XX
 date: 2009-12-19 00:00:00
+original_url: https://www.selfbound.net/storiesad/discovered_badposition2.html
+categories:
+- Selfbound Stories
 ---
 
 continued from [part one](discovered_badposition.html)

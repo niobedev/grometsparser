@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: No Longer Alone
 authors:
 - Gromet
@@ -23,6 +22,9 @@ tags:
 - cons
 - X
 date: 2025-12-13 00:00:00
+original_url: https://www.maidbots.net/storieslr/no_longer_alone.html
+categories:
+- Maid-bot Stories
 ---
 
 ### Bound to Her Mistress / Chained to Her Circuitry

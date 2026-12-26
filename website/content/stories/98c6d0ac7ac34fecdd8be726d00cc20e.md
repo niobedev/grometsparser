@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Found Video Part 2
 authors:
 - Jackie Rabbit
@@ -23,6 +22,9 @@ tags:
 - cons-nc
 - XX
 date: 2011-10-13 00:00:00
+original_url: https://www.boundstories.net/storiesek/foundvideo2.html
+categories:
+- Bound Stories
 ---
 
 (story continues from [**Found Video**](foundvideo.html))

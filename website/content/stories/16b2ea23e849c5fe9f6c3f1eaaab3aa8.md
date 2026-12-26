@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Chain
 authors:
 - Budman
@@ -18,6 +17,9 @@ tags:
 - cons
 - XX
 date: 2023-12-02 00:00:00
+original_url: https://www.boundstories.net/storiesad/chain45.html
+categories:
+- Bound Stories
 ---
 
 ### Chapter 45: Crucifixion Picnic, Crux

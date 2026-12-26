@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 18 Hours of Bondage
 authors:
 - Cdsub4u
@@ -13,6 +12,9 @@ tags:
 - cons-nc
 - X
 date: 2007-10-26 00:00:00
+original_url: https://www.boundstories.net/storiesek/eighteen_hours.html
+categories:
+- Bound Stories
 ---
 
 hello:

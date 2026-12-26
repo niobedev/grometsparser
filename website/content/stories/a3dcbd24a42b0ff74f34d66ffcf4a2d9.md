@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Belated Birthday Gift
 authors:
 - lizsubintampa
@@ -19,6 +18,9 @@ tags:
 - cons
 - X
 date: 2020-06-20 00:00:00
+original_url: https://grometsplaza.net/eroticstories/storiesad/belated_birthday_gift.html
+categories:
+- Erotic Stories
 ---
 
 Belated Birthday Gift

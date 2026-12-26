@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Ms Westbury's Niece
 authors:
 - Charlotte Arabella Graham
@@ -19,6 +18,12 @@ tags:
 - hum
 - cons
 - X
+original_url: https://grometsplaza.net/world/tg/storieslr/mswestburysniece.html
+categories:
+- TG/CD Stories
+date: 2015-01-02 00:00:00
+aliases:
+- /stories/1/01/01/ms-westburys-niece/
 ---
 
 **Part One**

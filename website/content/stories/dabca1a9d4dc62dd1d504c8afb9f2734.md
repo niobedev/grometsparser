@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'The Training of Slave Selena 12: Stainless Steel Slave'
 authors:
 - James W
@@ -18,6 +17,9 @@ tags:
 - cons
 - X
 date: 2009-05-07 00:00:00
+original_url: https://www.latexstories.net/storiessz/training_slaveselena12.html
+categories:
+- Latex Stories
 ---
 
 **Chapter 12: Stainless Steel Slave**

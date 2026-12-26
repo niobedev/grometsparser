@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Thirty-Minute Challenge
 authors:
 - MrJohnSmith
@@ -19,6 +18,9 @@ tags:
 - reluct
 - X
 date: 2025-03-02 00:00:00
+original_url: https://grometsplaza.net/world/ponygirl/storiessz/thirty_minute_challenge.html
+categories:
+- Pony & Pet Girl
 ---
 
 *“Are you brave enough to take on The Challenge? Last 30 minutes and receive $500. Vanillas need not apply.”*

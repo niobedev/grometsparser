@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Pulling Strings
 authors:
 - Jay Petto
@@ -12,6 +11,9 @@ tags:
 - reluct
 - X
 date: 2007-11-03 00:00:00
+original_url: https://www.dollstories.net/storieslr/pulling_strings.html
+categories:
+- Doll Stories
 ---
 
 Disclaimer: Do not read this if you are underage, it would be illegal for other reasons or while operating heavy machinery. Don't try this at home either even if you are telepathic, which I doubt.

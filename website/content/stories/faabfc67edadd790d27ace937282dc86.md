@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: A Life Boxed Away
 authors:
 - Jordan D
@@ -13,6 +12,9 @@ tags:
 - nc
 - XX
 date: 2020-02-20 00:00:00
+original_url: https://www.packagedstories.net/storieslr/a_life_boxed_away.html
+categories:
+- Packaged/Encasement
 ---
 
 Laura’s Goods stood on the corner of 46th and 23rd Street in Indianapolis. The sex shop was quite large and very popular around the world. It made the most realistic human sex dolls in the US and most of the world as well. While being quite a large factory based shop it was almost entirely run by computers, minus Brein Gross and of course, the owner Laura.

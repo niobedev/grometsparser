@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Jenny
 authors:
 - Mikel
@@ -25,6 +24,9 @@ tags:
 - cons
 - X
 date: 2017-12-13 00:00:00
+original_url: https://www.latexstories.net/storiesek/jenny.html
+categories:
+- Latex Stories
 ---
 
 I was working one day under a truck when I heard a woman’s voice, it’s very seldom that I hear a woman actually in the shop. I couldn’t see who was talking but listening I could tell she was a real estate agent. The building’s owner was attempting to sell the property so obnoxious sales people had become common even causing some harsh words between employees and careless agents. I tried to ignore the intrusion continuing to work until I heard my name being called by the female voice. It took three times before I realized she was talking to me and I looked at the attractive woman standing in the front of the rack I was under.

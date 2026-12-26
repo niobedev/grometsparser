@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'Installation 4: Ice Queen'
 authors:
 - Cdpx
@@ -14,6 +13,9 @@ tags:
 - cons
 - X
 date: 2008-12-02 00:00:00
+original_url: https://www.latexstories.net/storiesek/installation_icequeen.html
+categories:
+- Latex Stories
 ---
 
 **Installation 4: Ice Queen**

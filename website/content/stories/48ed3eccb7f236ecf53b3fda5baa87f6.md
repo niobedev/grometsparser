@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: AdultWebOnline
 authors:
 - Canadom
@@ -26,6 +25,9 @@ tags:
 - reluct
 - XX
 date: 2023-03-25 00:00:00
+original_url: https://www.selfbound.net/storiesad/adultwebonline.html
+categories:
+- Selfbound Stories
 ---
 
 #### Part 1

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Trash Doesn't Have a Name
 authors:
 - Doctor Vader
@@ -19,6 +18,9 @@ tags:
 - cons-nc
 - XX
 date: 2011-10-03 00:00:00
+original_url: https://www.trashcanstories.net/storiessz/trashdoesnthaveaname.html
+categories:
+- Trashcan Stories
 ---
 
 She had been nervously walking up and down the street, unsure as to actually knock the door or not. She had to she thought to herself. She knocked the door. A man quickly opened the door.

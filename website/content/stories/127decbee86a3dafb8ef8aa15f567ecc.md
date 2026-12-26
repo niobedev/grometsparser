@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Mass
 authors:
 - Diplodicus
@@ -11,6 +10,9 @@ tags:
 - cons
 - X
 date: 2007-05-18 00:00:00
+original_url: https://www.packagedstories.net/storieslr/the_mass.html
+categories:
+- Packaged/Encasement
 ---
 
 The

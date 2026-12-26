@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'Letters From Kaylin Chapter 2: Journeys Part 3'
 authors:
 - RbrBill
@@ -23,6 +22,9 @@ tags:
 - reluct-cons
 - X
 date: 2012-10-17 00:00:00
+original_url: https://www.latexstories.net/storieslr/lettersfromkaylin5.html
+categories:
+- Latex Stories
 ---
 
 I have consolidated all of my stories to date on a Yahoo Adult Group. The Group has the stories and loads of free heavy rubber photo finds that I've compiled over the years. There are even a couple of photos of me enjoying my favorite material. <http://groups.yahoo.com/group/rbrbill_fans/> - Story continues from [Ch2: Journeys Part Two](lettersfromkaylin4.html)

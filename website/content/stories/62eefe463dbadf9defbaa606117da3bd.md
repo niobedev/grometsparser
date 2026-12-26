@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Instructions
 authors:
 - Chris Powell
@@ -14,6 +13,9 @@ tags:
 - cons
 - XX
 date: 2007-08-11 00:00:00
+original_url: https://www.boundstories.net/storiesek/the_instructions.html
+categories:
+- Bound Stories
 ---
 
 Slave follow the following directions.

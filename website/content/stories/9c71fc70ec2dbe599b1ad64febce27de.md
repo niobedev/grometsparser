@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Cum Sponge
 authors:
 - HungryGuy
@@ -22,6 +21,9 @@ tags:
 - cons
 - X
 date: 2016-01-11 00:00:00
+original_url: https://www.packagedstories.net/storiesad/cumsponge.html
+categories:
+- Packaged/Encasement
 ---
 
 Foreword: This is a work of fiction. None of the people in this story are real. None of these events ever happened. This story is nothing more than words that came from my imagination. Any similarity to any real people, places, or events is purely coincidental.

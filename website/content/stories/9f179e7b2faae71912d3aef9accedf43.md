@@ -1,6 +1,5 @@
 ---
 original_url: https://www.boundstories.net/storiesek/forbiddentablets.html
-subcategory: Bound Stories
 title: The Forbidden Tablets
 authors:
 - The Technician
@@ -38,6 +37,8 @@ tags:
 - cons-nc
 - XX
 date: 2016-03-20 00:00:00
+categories:
+- Bound Stories
 ---
 
 Historical, Fantasy, Non-consensual, Public Nudity, Flogging, Public Humiliation, Public Sex

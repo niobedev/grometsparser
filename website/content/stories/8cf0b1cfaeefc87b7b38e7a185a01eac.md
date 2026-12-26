@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Chateau
 authors:
 - Budman
@@ -17,6 +16,9 @@ tags:
 - cons
 - XX
 date: 2024-01-14 00:00:00
+original_url: https://www.boundstories.net/storiesad/the_chateau03.html
+categories:
+- Bound Stories
 ---
 
 ### Chapter 3 – Sex on the Beach

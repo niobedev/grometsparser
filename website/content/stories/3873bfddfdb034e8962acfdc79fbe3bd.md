@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Bondage Barbie Deluxe
 authors:
 - Jackrabbit
@@ -22,6 +21,10 @@ tags:
 - cons
 - XX
 date: 2011-01-01 00:00:00
+slug: bondage-barbie-deluxe-3873bfdd
+original_url: https://www.packagedstories.net/storiesad/bondagebarbiedeluxe.html
+categories:
+- Packaged/Encasement
 ---
 
 story continued from [Ken's Birthday Gift](../storiesek/kens_birthday_gift.html) & [Surprise Gift Box](../storiessz/surprisegiftbox.html)

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Monday Morning 2
 authors:
 - MondayMrngs
@@ -17,6 +16,12 @@ tags:
 - rom
 - cons
 - X
+original_url: https://grometsplaza.net/eroticstories/storieslr/mondaymorning2.html
+categories:
+- Erotic Stories
+date: 2014-10-05 00:00:00
+aliases:
+- /stories/1/01/01/monday-morning-2/
 ---
 
 (story continues from [**Monday Morning**](mondaymorning.html))

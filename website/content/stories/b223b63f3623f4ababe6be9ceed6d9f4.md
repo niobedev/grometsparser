@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Stable
 authors:
 - kitn
@@ -10,6 +9,9 @@ tags:
 - cons
 - X
 date: 2003-02-05 00:00:00
+original_url: https://www.boundstories.net/storiessz/stable.html
+categories:
+- Bound Stories
 ---
 
 8

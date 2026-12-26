@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Black Panties Of Submission
 authors:
 - Jackie Rabbit
@@ -17,6 +16,12 @@ tags:
 - climax
 - cons
 - X
+original_url: https://grometsplaza.net/eroticstories/storiesad/blackpantiesofsubmission.html
+categories:
+- Erotic Stories
+date: 2015-05-16 00:00:00
+aliases:
+- /stories/1/01/01/the-black-panties-of-submission/
 ---
 
 (A short intro, please let me know if this is something I should continue.)

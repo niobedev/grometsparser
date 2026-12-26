@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Fembot Roles
 authors:
 - Robowomanbot
@@ -23,6 +22,9 @@ tags:
 - cons
 - X
 date: 2019-04-04 00:00:00
+original_url: https://www.maidbots.net/storiesek/fembotroles.html
+categories:
+- Maid-bot Stories
 ---
 
 It was a lovely day as I was out with my girlfriend enjoying the first nice day we had had in a long time. The sky was bright and full of light as we walked around the downtown area. We were celebrating her promotion to a full professorship and my beginning of hormone therapy. It had been a tough road for both of us but we had stood by one another and as a result our relationship was stronger than ever. I wrapped my hand around her waist as we continued to walk along the sun kissed streets when we came across an ultra-modern storefront. Inside we could see many beautiful Fembot bodies.

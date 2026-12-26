@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Family Maid
 authors:
 - Gromet
@@ -34,6 +33,10 @@ tags:
 - cons
 - X
 date: 2017-10-30 00:00:00
+slug: the-family-maid-d1f2fa1d
+original_url: https://www.maidbots.net/storiesek/familymaid3.html
+categories:
+- Maid-bot Stories
 ---
 
 story continued from [part two](familymaid2.html)

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Bound for Vengeance
 authors:
 - Otto Dix
@@ -8,6 +7,9 @@ tags:
 - 'discovered: cons'
 - X
 date: 2003-03-26 00:00:00
+original_url: https://www.selfbound.net/storiesad/bound_for_vengence.html
+categories:
+- Selfbound Stories
 ---
 
 Bound for Vengeance

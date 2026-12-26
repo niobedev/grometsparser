@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Tan Lines
 authors:
 - Jo
@@ -13,6 +12,12 @@ tags:
 - massage
 - cons
 - X
+original_url: https://www.boundstories.net/storiessz/tanlines.html
+categories:
+- Bound Stories
+date: 2013-01-10 00:00:00
+aliases:
+- /stories/1/01/01/tan-lines/
 ---
 
 "I, uh, have kind of an odd request."

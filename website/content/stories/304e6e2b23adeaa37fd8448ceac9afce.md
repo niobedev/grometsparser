@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Bound & Distressed
 authors:
 - John Roper
@@ -13,6 +12,9 @@ tags:
 - cons
 - X
 date: 2009-09-27 00:00:00
+original_url: https://www.boundstories.net/storiesad/bound_distressed.html
+categories:
+- Bound Stories
 ---
 
 Lisa's the kind of woman who, once she sets her sights on what she wants, pulls out all the stops until she gets it. Though barely into her twenties, she's hardly what one would call a novice, where bondage and discipline are concerned.

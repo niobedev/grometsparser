@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Ariana
 authors:
 - Adegans
@@ -21,6 +20,9 @@ tags:
 - cons
 - X
 date: 2023-12-02 00:00:00
+original_url: https://grometsplaza.net/eroticstories/storiesad/ariana2.html
+categories:
+- Erotic Stories
 ---
 
 ### Submission

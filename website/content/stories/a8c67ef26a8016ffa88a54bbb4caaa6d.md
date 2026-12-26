@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Plaster Boy
 authors:
 - Neale Suddens
@@ -11,6 +10,12 @@ tags:
 - mum
 - cons
 - X
+original_url: https://www.mummified.net/storieslr/plaster_boy.html
+categories:
+- Mummified
+date: 2002-01-30 00:00:00
+aliases:
+- /stories/1/01/01/plaster-boy/
 ---
 
 It was a horrible wet Sunday morning.  Rain pelted against the

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Beach Part 2
 authors:
 - Anne Woolsey
@@ -16,6 +15,9 @@ tags:
 - cons-nc
 - X
 date: 2017-05-06 00:00:00
+original_url: https://www.boundstories.net/storiesad/beach2.html
+categories:
+- Bound Stories
 ---
 
 (story continues from [**The Beach**](beach.html))

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Perfect Evening
 authors:
 - Mikel
@@ -21,6 +20,9 @@ tags:
 - cons
 - XX
 date: 2013-11-17 00:00:00
+original_url: https://www.boundstories.net/storieslr/perfectevening.html
+categories:
+- Bound Stories
 ---
 
 This is an account of an evening spent with my favorite playmate, this happened months after our first encounter that I have previously written about ([First time shared](https://mummified.net/storiesek/firsttimeshared.html)) and was again one of the most exciting nights of my life. I would like to thank her for her patience and for sharing those times with me, if she happens to read this please contact me, my e-mail is still the same.

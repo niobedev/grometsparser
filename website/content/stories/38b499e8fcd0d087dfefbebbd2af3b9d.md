@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: In the Vice 7
 authors:
 - Rbbral
@@ -14,6 +13,9 @@ tags:
 - cons
 - X
 date: 2005-08-07 00:00:00
+original_url: https://www.latexstories.net/storiesek/in_the_vice7.html
+categories:
+- Latex Stories
 ---
 
 In the Vice by Rbbral

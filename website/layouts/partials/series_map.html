@@ -1,0 +1,18 @@
+{{- /*
+  Groups stories into series by source URL (".../art_and_pets5.html" is part 5 of
+  ".../art_and_pets"). Returns a map of series key -> list of (n, page), sorted by
+  part. Expensive: always call through partialCached.
+*/ -}}
+{{- $s := newScratch -}}
+{{- range $page := where site.RegularPages "Type" "stories" -}}
+  {{- with partial "series_key.html" $page -}}
+    {{- $s.Add .key (slice (dict "n" .n "page" $page)) -}}
+  {{- end -}}
+{{- end -}}
+{{- $series := newScratch -}}
+{{- range $key, $parts := $s.Values -}}
+  {{- if gt (len $parts) 1 -}}
+    {{- $series.Set $key (sort $parts "n") -}}
+  {{- end -}}
+{{- end -}}
+{{- return $series.Values -}}

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: How Did I End Up in This Box?
 authors:
 - Vaughan
@@ -25,6 +24,9 @@ tags:
 - cons
 - X
 date: 2018-12-09 00:00:00
+original_url: https://www.packagedstories.net/storiesek/howdidiendupinthisbox.html
+categories:
+- Packaged/Encasement
 ---
 
 How did I end up in this box? I don’t know.

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Looking for Love
 authors:
 - Northern Chill
@@ -12,6 +11,9 @@ tags:
 - nc
 - X
 date: 2008-08-26 00:00:00
+original_url: https://www.dollstories.net/storieslr/lookingforlove.html
+categories:
+- Doll Stories
 ---
 
 Janice walked up and down the aisles of the flea

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Drone House
 authors:
 - Lckdnrbbr
@@ -15,6 +14,9 @@ tags:
 - cons
 - X
 date: 2026-01-10 00:00:00
+original_url: https://www.latexstories.net/storiesad/drone_house19.html
+categories:
+- Latex Stories
 ---
 
 ### Part 19

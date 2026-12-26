@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Statue
 authors:
 - Restricted
@@ -11,6 +10,9 @@ tags:
 - reluct
 - X
 date: 2006-05-10 00:00:00
+original_url: https://www.dollstories.net/storiessz/the_statue.html
+categories:
+- Doll Stories
 ---
 
 Dave and Cherie planned to get married. Dave was an amateur mime act who had the knack of becoming a statue by remaining perfectly still for hours. Cherie was a computer programmer. She earned a lot more than Dave. His main job as self employed was as an electrician.

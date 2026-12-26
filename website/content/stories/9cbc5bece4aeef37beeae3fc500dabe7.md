@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Rbrbill's Last Solo
 authors:
 - rbrbill
@@ -22,6 +21,9 @@ tags:
 - cons
 - X
 date: 2014-04-09 00:00:00
+original_url: https://www.latexstories.net/storieslr/rbrbillslastsolo.html
+categories:
+- Latex Stories
 ---
 
 I have reached the point in life when I am really alone. There is a sadness as I consider my future. I am still pretty healthy, though I do require a fair amount of meds to remain that way. My family is gone. I look forward to visiting my son in Washington but even his kids are no longer kids. Maybe I will have a chance to see and hold a Great Grandchild in about ten years but until then not much is happening.

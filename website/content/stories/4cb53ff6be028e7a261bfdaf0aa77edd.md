@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: A Very Special Delivery
 authors:
 - Snap
@@ -27,6 +26,10 @@ tags:
 - cons-reluct
 - X
 date: 2015-04-29 00:00:00
+slug: a-very-special-delivery-4cb53ff6
+original_url: https://www.packagedstories.net/storiessz/veryspecialdelivery.html
+categories:
+- Packaged/Encasement
 ---
 
 Patricia had been nagging her boyfriend for months. He had brought a porn video over one evening and they had proceeded to watch it together. They had only been dating for a few months, but James had been able to key in on her latent kinkiness, and seemed to know every trick in the book on how to exploit that knowledge.

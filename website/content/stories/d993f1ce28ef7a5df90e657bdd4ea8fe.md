@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: How I Became Just Another Meatgirl
 authors:
 - Gromet
@@ -24,6 +23,9 @@ tags:
 - cons
 - X
 date: 2023-10-14 00:00:00
+original_url: https://www.packagedstories.net/storiesek/how_i_became_just_another_meatgirl1.html
+categories:
+- Packaged/Encasement
 ---
 
 ### Part One

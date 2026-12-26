@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Art & Craft
 authors:
 - Barretthunter
@@ -15,6 +14,9 @@ tags:
 - cons
 - X
 date: 2010-11-15 00:00:00
+original_url: https://www.boundstories.net/storiesad/artandcraft.html
+categories:
+- Bound Stories
 ---
 
 Vanessa finally managed to wrench the long conversation with the man in the brown fleece to a conclusion, and before he thought of another stupid question to ask, said: “Fine! Great! Have a nice time!” and turned away as if very busy. She was discomfited to encounter the eyes of a plump, fiftyish balding man who had clearly been staring very hard at her bum. “Can I help you?” she asked quickly.

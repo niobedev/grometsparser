@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: An Interesting Turn of Events
 authors:
 - Canlock
@@ -14,6 +13,9 @@ tags:
 - cons
 - X
 date: 2008-07-06 00:00:00
+original_url: https://www.boundstories.net/storiesad/aninterestingturnofevents.html
+categories:
+- Bound Stories
 ---
 
 I would like to say that we meet routinely but our meetings are never routine. Sometimes we can meet only for a short while, for a short hour or two, but at other times we can spend the day together. Those longer times are my favourite as I do love spending time with my Princess.

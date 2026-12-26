@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Lounge Act
 authors:
 - Dawes
@@ -19,6 +18,9 @@ tags:
 - reluct
 - XXX
 date: 2026-04-12 00:00:00
+original_url: https://www.boundstories.net/storieslr/lounge_act.html
+categories:
+- Bound Stories
 ---
 
 Lillian found herself lying atop a round table, completely naked with her legs spread as far as she could make them go. She was vaguely aware that this was wrong. She shouldn't be doing this--had never done anything this brazen, just…dirty. But she also knew she had to stay right where she was. She didn't know why and found it impossible to even think about why. The man had told her to lay here, so she did. Looking around Lillian could see that other women apparently had the same thought. Two that she could see without altering her position (which she must not do without being told to!) were in chairs watching her and a woman on the next table: human centerpieces.

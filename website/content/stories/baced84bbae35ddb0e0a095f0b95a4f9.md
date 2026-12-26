@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'Kate''s Going to Sea 2: Still Afloat'
 authors:
 - Druid5
@@ -39,6 +38,9 @@ tags:
 - cons
 - X
 date: 2018-02-01 00:00:00
+original_url: https://www.latexstories.net/storiesek/katesgoingtosea2.html
+categories:
+- Latex Stories
 ---
 
 story continued from [part one](katesgoingtosea.html)

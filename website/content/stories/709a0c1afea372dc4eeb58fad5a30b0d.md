@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'The Investigative Reporter 4: Observations'
 authors:
 - Jackie Rabbit
@@ -19,6 +18,12 @@ tags:
 - voy
 - cons-reluct
 - X
+original_url: https://grometsplaza.net/world/ponygirl/storiesek/investigativereporter4.html
+categories:
+- Pony & Pet Girl
+date: 2014-03-11 00:00:00
+aliases:
+- /stories/1/01/01/the-investigative-reporter-4-observations/
 ---
 
 (story continues from [**The Investigative Reporter 3: Discoveries**](investigativereporter3.html))

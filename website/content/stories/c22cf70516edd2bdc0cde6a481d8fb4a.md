@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Half Dollar
 authors:
 - Jack Peacock
@@ -14,6 +13,9 @@ tags:
 - cons
 - X
 date: 2024-09-22 00:00:00
+original_url: https://www.boundstories.net/storiesek/half_dollar2.html
+categories:
+- Bound Stories
 ---
 
 ### **Dime In Change**

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: A Simple Plan
 authors:
 - Adeline
@@ -13,6 +12,10 @@ tags:
 - cons-nc
 - X
 date: 2007-09-30 00:00:00
+slug: a-simple-plan-d553d09a
+original_url: https://www.devouredstories.net/storiessz/simple_plan.html
+categories:
+- Devoured Stories
 ---
 
 John Crawford spat the bilious taste from his mouth as he struggled for a handhold. Slowly, agonizingly, he pulled himself up from the hot churning pool that waited to consume him, the events of the past month running through his mind. He satisfied himself that there was no way he could have foreseen this turn of events. Sure, there were many ways his plan could have gone wrong but being swallowed alive was not one that he had thought of. John’s throat and lungs burned, each breath he gasped drawing in a mist of stomach acid and digestive enzymes that would only hasten his end. As he struggled to maintain consciousness, he thought again about the bizarre string of events that would soon end here…

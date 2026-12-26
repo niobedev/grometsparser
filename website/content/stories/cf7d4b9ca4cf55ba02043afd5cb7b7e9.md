@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Mime In The Box
 authors:
 - Rubberbando
@@ -22,6 +21,9 @@ tags:
 - cons-reluct
 - X
 date: 2014-04-25 00:00:00
+original_url: https://grometsplaza.net/world/transformation/storieslr/mimeinthebox.html
+categories:
+- Transformation
 ---
 
 Charlie was on his usual jog through the park and decided to try out a new trail. It was one that he hadn't noticed before. It seemed to go deep into the woods, an area he explored before. Eventually, he came upon a clearing. To his surprise, there was a young woman in a mime costume. She had platinum blonde hair, pale white skin, and bright red lips. She was wearing a tight black unitard, black tennis shoes, white gloves, and a black beret. She was the most gorgeous woman he had ever seen.

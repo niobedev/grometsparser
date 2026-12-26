@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Sin_dy’s Surprise
 authors:
 - sin_dy
@@ -11,6 +10,9 @@ tags:
 - cons
 - X
 date: 2007-05-28 00:00:00
+original_url: https://www.selfbound.net/storiessz/sindy_surprise.html
+categories:
+- Selfbound Stories
 ---
 
 We had been going out for over three months.  Kissed on the second

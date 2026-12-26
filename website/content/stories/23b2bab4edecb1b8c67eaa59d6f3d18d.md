@@ -1,10 +1,14 @@
 ---
-original_url: https://grometsplaza.net/
 title: Unexpected Mind Blower
 authors:
 - Sean Dunne
 tags:
 - n-a
+slug: unexpected-mind-blower-23b2bab4
+original_url: https://www.selfbound.net/storiessz/unexpected_mind_blower.html
+categories:
+- Selfbound Stories
+date: 2001-04-01 00:00:00
 ---
 
 In all my years visiting professional dominatrixes, rather ironically,

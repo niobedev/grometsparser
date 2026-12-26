@@ -24,6 +24,8 @@ tags:
 - cons
 - X
 date: 2026-10-18 00:00:00
+categories:
+- Selfbound Stories
 ---
 
 I'm not a BDSM follower. Not really. I do enjoy my share of internet porn, and when I occasionally catch something hot that is of, or from, the BDSM world, I usually go there and am rarely disappointed. Enough said.

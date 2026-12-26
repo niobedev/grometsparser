@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: M.E.R.G.E
 authors:
 - Dreamweaver
@@ -19,6 +18,9 @@ tags:
 - cons
 - XX
 date: 2002-12-20 00:00:00
+original_url: https://www.latexstories.net/storieslr/merge.html
+categories:
+- Latex Stories
 ---
 
 Joint UN/DEA Merge Task Force. Victim debriefing transcript.

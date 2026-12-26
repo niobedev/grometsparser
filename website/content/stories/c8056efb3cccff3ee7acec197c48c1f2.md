@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Amy's Old Latex Dolly
 authors:
 - Worzel
@@ -17,6 +16,9 @@ tags:
 - cons
 - X
 date: 2010-06-16 00:00:00
+original_url: https://www.latexstories.net/storiesad/amysoldlatexdolly.html
+categories:
+- Latex Stories
 ---
 
 Walking through the streets in town looking for a particular place was getting Amy down, Dispirited she turned another corner of another street, glancing at her watch. She didn’t have long to find the club, if it even existed.

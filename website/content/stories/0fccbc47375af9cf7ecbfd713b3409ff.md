@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: No Good Deed Goes Unpunished
 authors:
 - Steff
@@ -20,6 +19,9 @@ tags:
 - cons
 - XX
 date: 2023-07-02 00:00:00
+original_url: https://www.boundstories.net/storieslr/no_good_deed_goes_unpunished.html
+categories:
+- Bound Stories
 ---
 
 I just got to my little apartment after a long day of work. I was walking out to my car when I heard a commotion in the street next to the apartment. By the time I got around the bushes that block the view I saw two people standing over a guy laying on the ground. They were laughing and kicking him. There was another guy setting fire to a car. I ran up to the two guys and after a short verbal exchange the three guys left. I then helped the guy they were beating on up and took him into my apartment to check out his injuries.

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Mr. Williams Loves a Good Cliffhanger
 authors:
 - Anonymous in NYC
@@ -17,6 +16,9 @@ tags:
 - reluct
 - X
 date: 2024-08-04 00:00:00
+original_url: https://www.boundstories.net/storieslr/mr_williams_loves_a_good_cliffhanger.html
+categories:
+- Bound Stories
 ---
 
 #### “The Maid”

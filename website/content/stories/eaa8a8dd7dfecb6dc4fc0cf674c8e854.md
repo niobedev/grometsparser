@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Close Your Eyes
 authors:
 - J.M.
@@ -15,6 +14,9 @@ tags:
 - nc-reluct
 - X
 date: 2008-02-22 00:00:00
+original_url: https://www.mummified.net/storiesad/closeyoureyes.html
+categories:
+- Mummified
 ---
 
 It had been a very long year. Sarah had just closed the deal on a huge merger with TSO Inc. for her company and was awarded with two months in the Caribbean paid vacation. Not to mention the 0.4% of the profits to her company which turned out to be about four million dollars in her pocket. No more talk about mergers or transactions or dividends, all she wanted was to just sit on her couch and vegetate for a week.

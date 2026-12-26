@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Sex Dolly Factory
 authors:
 - Vleight
@@ -24,6 +23,9 @@ tags:
 - cons-nc
 - X
 date: 2019-03-06 00:00:00
+original_url: https://www.dollstories.net/storiessz/sexdollyfactory5.html
+categories:
+- Doll Stories
 ---
 
 (story continues from [**The Sex Dolly Factory 4**](sexdollyfactory4.html))

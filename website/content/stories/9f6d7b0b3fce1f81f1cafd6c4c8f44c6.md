@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Slippery Hairdresser
 authors:
 - SilkSJMan
@@ -15,6 +14,9 @@ tags:
 - reluct
 - X
 date: 2020-01-20 00:00:00
+original_url: https://www.boundstories.net/storiessz/slippery_hairdresser3.html
+categories:
+- Bound Stories
 ---
 
 Continues from [part two](slippery_hairdresser2.html)

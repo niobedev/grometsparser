@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Serving Ro-an
 authors:
 - OutCast
@@ -25,6 +24,9 @@ tags:
 - nc-cons
 - X
 date: 2016-10-12 00:00:00
+original_url: https://www.packagedstories.net/storiessz/servingroan.html
+categories:
+- Packaged/Encasement
 ---
 
 How different things would have been if I hadn’t decided to stop for a drink: a small bar on a small square in a small village in the remote French countryside that is La Creuze. I had parked my motorbike on the square and sat down on the terrace for a glass of cool beer.

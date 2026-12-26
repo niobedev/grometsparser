@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: June’s Self Bondage Mistake 8
 authors:
 - ChgoBinder
@@ -20,6 +19,9 @@ tags:
 - cons
 - X
 date: 2011-10-07 00:00:00
+original_url: https://www.selfbound.net/storiesek/junessbmistake8.html
+categories:
+- Selfbound Stories
 ---
 
 continued from [part 7](junessbmistake7.html)

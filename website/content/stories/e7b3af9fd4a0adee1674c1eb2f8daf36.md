@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'Take it Like a Sheep! 2: Julia on a Stick'
 authors:
 - Riptieron
@@ -24,6 +23,12 @@ tags:
 - climax
 - cons
 - X
+original_url: https://grometsplaza.net/world/machine/storiessz/takeitlikeasheep2.html
+categories:
+- Machine
+date: 2016-06-16 00:00:00
+aliases:
+- /stories/1/01/01/take-it-like-a-sheep-2-julia-on-a-stick/
 ---
 
 (story continues from [**Take it Like a Sheep!**](takeitlikeasheep.html))

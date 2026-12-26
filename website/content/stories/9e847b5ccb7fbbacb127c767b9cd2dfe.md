@@ -18,6 +18,8 @@ tags:
 - nc
 - XX
 date: 2026-05-09 00:00:00
+categories:
+- Bound Stories
 ---
 
 ### 7: The Vines of Lust

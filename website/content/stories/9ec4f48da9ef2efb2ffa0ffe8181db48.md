@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Misfortune's Bracelet
 authors:
 - Baubleheadz
@@ -16,6 +15,9 @@ tags:
 - cons
 - X
 date: 2020-02-06 00:00:00
+original_url: https://www.boundstories.net/storieslr/misfortunes_bracelet.html
+categories:
+- Bound Stories
 ---
 
 ### Part 1 - Introduction

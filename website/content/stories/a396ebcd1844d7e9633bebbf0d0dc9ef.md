@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Seduction
 authors:
 - Jo
@@ -14,6 +13,9 @@ tags:
 - reluct
 - X
 date: 2012-02-25 00:00:00
+original_url: https://grometsplaza.net/eroticstories/storiessz/the_seduction.html
+categories:
+- Erotic Stories
 ---
 
 The night was dark, a million stars twinkled overhead. As she crested a hill there was the moon, brilliantly full, hanging low in the sky. Carolyn glanced at Lee Anne. Her soft, white sweater, stretched tight across her tits fairly glowed in the moonlight. Carolyn resisted the urge to cop a feel.

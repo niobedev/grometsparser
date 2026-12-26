@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Keeping Kelly Busy
 authors:
 - MindSplinter
@@ -18,6 +17,9 @@ tags:
 - reluct
 - X
 date: 2010-12-11 00:00:00
+original_url: https://www.boundstories.net/storiesek/keepingkellybusy.html
+categories:
+- Bound Stories
 ---
 
 (C) Copyright 2010 - MindSplinter - Published under Creative Commons License (Attribution-NonCommercial-ShareAlike) 3.0 Unported (https://creativecommons.org/licenses/by-nc-sa/3.0/)

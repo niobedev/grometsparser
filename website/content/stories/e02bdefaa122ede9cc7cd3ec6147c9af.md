@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Lacey Is Just A Fish Now
 authors:
 - Garsponlin
@@ -13,6 +12,9 @@ tags:
 - reluct
 - XXX
 date: 2019-12-28 00:00:00
+original_url: https://grometsplaza.net/world/transformation/storieslr/lacey_is_just_a_fish_now.html
+categories:
+- Transformation
 ---
 
 “I really wish you would stop looking at mermaid stuff Lacey”

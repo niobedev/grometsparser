@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: An Untangling of Strings
 authors:
 - Eris Lobo
@@ -17,6 +16,9 @@ tags:
 - cons
 - X
 date: 2023-07-09 00:00:00
+original_url: https://www.dollstories.net/storiessz/an_untangling_of_strings.html
+categories:
+- Doll Stories
 ---
 
 Once upon a time there was a slave named Brianna.

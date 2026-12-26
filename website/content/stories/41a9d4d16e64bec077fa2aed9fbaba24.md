@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: My Personal Trainer
 authors:
 - Jackie Rabbit
@@ -18,6 +17,9 @@ tags:
 - cons
 - XX
 date: 2022-11-19 00:00:00
+original_url: https://grometsplaza.net/world/machine/storieslr/mypersonaltrainer4.html
+categories:
+- Machine
 ---
 
 …My body shook and vibrated, and it certainly hurt to be sure, although this too was doable. I was right on the edge of something, although what exactly was not entirely clear to me. I could hardly catch my breath, wailing out lungs-full of precious air with every stroke, certainly something like this couldn't possibly be doing THAT to me. It was like I was both here, and someplace else, all at the same time.

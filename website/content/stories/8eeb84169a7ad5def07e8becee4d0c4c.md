@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Genetic Manipulated Cocoon
 authors:
 - Steff
@@ -25,6 +24,9 @@ tags:
 - cons-reluct
 - X
 date: 2016-05-14 00:00:00
+original_url: https://www.mummified.net/storiesek/geneticmanipulatedcocoon.html
+categories:
+- Mummified
 ---
 
 My name is Yana and I am 19 years old. I got an internship at a genetics laboratory right out of high school. My best friend’s dad is high up in the company and he pulled some strings. The company does all kinds of genetic manipulation on animal and plants in an effort to understand how genetics work. One the good side of being an intern I get to work a little all over the facility. On the flip side I get stuck working all the strange and unwanted hours “monitoring” the experiment. That means I walk around and make sure the animal experiments are still in their enclosures.

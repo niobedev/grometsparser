@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Rubber Bondage Slave 7
 authors:
 - rbp818
@@ -17,6 +16,9 @@ tags:
 - cons
 - XX
 date: 2007-10-12 00:00:00
+original_url: https://www.latexstories.net/storieslr/rubber_bondage_slave07.html
+categories:
+- Latex Stories
 ---
 
 **Part Seven**

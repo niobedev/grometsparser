@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Married to the Maid
 authors:
 - Ningyou Macher
@@ -26,6 +25,10 @@ tags:
 - nc
 - XX
 date: 2020-08-16 00:00:00
+slug: married-to-the-maid-c3d52e37
+original_url: https://www.maidbots.net/storieslr/married_to_the_maid4.html
+categories:
+- Maid-bot Stories
 ---
 
 ### Chapter 4 - ...It Might Come True

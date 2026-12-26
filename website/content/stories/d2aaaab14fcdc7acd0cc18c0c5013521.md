@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Arrested
 authors:
 - Cuffmate
@@ -10,6 +9,13 @@ tags:
 - imprisonment
 - n-c
 - XX
+original_url: https://www.boundstories.net/storiesad/arrested.html
+categories:
+- Bound Stories
+date: 2003-01-01 00:00:00
+date_precision: year
+aliases:
+- /stories/1/01/01/arrested/
 ---
 
 His hands almost shook when he read the letter. The letterhead was

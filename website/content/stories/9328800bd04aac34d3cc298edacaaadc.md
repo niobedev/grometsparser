@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Stilettos of the Languished Arches
 authors:
 - Tanya Sanguine
@@ -29,6 +28,10 @@ tags:
 - reluct
 - XXX
 date: 2025-10-28 00:00:00
+slug: stilettos-of-the-languished-arches-9328800b
+original_url: https://www.latexstories.net/storiessz/stilettos_of_the_languished_arches148.html
+categories:
+- Latex Stories
 ---
 
 ### Part 48

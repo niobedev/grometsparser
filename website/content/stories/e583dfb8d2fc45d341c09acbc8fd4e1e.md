@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Smoking Issues 4
 authors:
 - Mumman
@@ -22,6 +21,12 @@ tags:
 - climax
 - cons-reluct
 - X
+original_url: https://www.boundstories.net/storiessz/smoking_issues4.html
+categories:
+- Bound Stories
+date: 2012-01-23 00:00:00
+aliases:
+- /stories/1/01/01/smoking-issues-4/
 ---
 
 (story continues from [**Smoking Issues 3**](smoking_issues3.html))_

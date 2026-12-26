@@ -1,10 +1,15 @@
 ---
-original_url: https://grometsplaza.net/
 title: A Lot of Bull
 authors:
 - Nickerlas
 tags:
 - n-a
+original_url: https://www.selfbound.net/storieslr/lot_of_bull.html
+categories:
+- Selfbound Stories
+date: 2001-11-12 00:00:00
+aliases:
+- /stories/1/01/01/a-lot-of-bull/
 ---
 
 **A Lot of Bull**

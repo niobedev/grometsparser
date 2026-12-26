@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Our Aruban Vacation
 authors:
 - Polarbear
@@ -20,6 +19,9 @@ tags:
 - cons
 - X
 date: 2011-08-26 00:00:00
+original_url: https://www.boundstories.net/storieslr/our_aruban_vacation.html
+categories:
+- Bound Stories
 ---
 
 **Our Aruban Vacation….one happy island!**

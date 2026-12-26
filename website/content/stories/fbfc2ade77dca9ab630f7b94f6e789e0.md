@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Controlled Experiment
 authors:
 - sfmaster@att.net
@@ -13,6 +12,10 @@ tags:
 - cons
 - X
 date: 2021-04-17 00:00:00
+slug: controlled-experiment-fbfc2ade
+original_url: https://www.boundstories.net/storiesad/controlled_experiment02.html
+categories:
+- Bound Stories
 ---
 
 ### Chapter 2: Tammy Gets Belted

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'Trisha – Finding My Way Chapter 3: Halloween'
 authors:
 - Pat Kole
@@ -12,6 +11,12 @@ tags:
 - toys
 - cons
 - X
+original_url: https://www.boundstories.net/storiessz/trisha3.html
+categories:
+- Bound Stories
+date: 2008-10-23 00:00:00
+aliases:
+- /stories/1/01/01/trisha-finding-my-way-chapter-3-halloween/
 ---
 
 (story continues from [**Trisha – Finding My Way Chapter 2 – The Rain Date**](trisha2.html))

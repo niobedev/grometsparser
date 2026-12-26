@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Return to Sender
 authors:
 - Jo
@@ -15,6 +14,9 @@ tags:
 - nc
 - X
 date: 2011-03-21 00:00:00
+original_url: https://www.packagedstories.net/storieslr/return_sender.html
+categories:
+- Packaged/Encasement
 ---
 
 That Vinny is a sick bastard.

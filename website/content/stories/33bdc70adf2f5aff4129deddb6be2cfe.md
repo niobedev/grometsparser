@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Magic Panties
 authors:
 - Mikel
@@ -23,6 +22,9 @@ tags:
 - reluct
 - XX
 date: 2023-04-23 00:00:00
+original_url: https://www.latexstories.net/storieslr/magic_panties.html
+categories:
+- Latex Stories
 ---
 
 Amanda was an attractive twenty something with a firm body, long red hair and pert breasts that were very sensitive. She loved exploring old buildings. She had always thought it was because she was fascinated by architecture and the way things were built but secretly she loved the idea of finding something exciting.

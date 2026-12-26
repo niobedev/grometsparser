@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Basement 1
 authors:
 - Sabina
@@ -11,6 +10,13 @@ tags:
 - furry
 - reluct-cons
 - XX
+original_url: https://www.boundstories.net/storiesad/basement1.html
+categories:
+- Bound Stories
+date: 2006-01-01 00:00:00
+date_precision: year
+aliases:
+- /stories/1/01/01/the-basement-1/
 ---
 
 **Part One**

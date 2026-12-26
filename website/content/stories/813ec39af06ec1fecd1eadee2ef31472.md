@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Extreme Equestrienne
 authors:
 - Paul Lovelace
@@ -19,6 +18,9 @@ tags:
 - cons
 - X
 date: 2015-03-13 00:00:00
+original_url: https://grometsplaza.net/world/tg/storiesek/extremeequestrienne.html
+categories:
+- TG/CD Stories
 ---
 
 **Chapter 1**

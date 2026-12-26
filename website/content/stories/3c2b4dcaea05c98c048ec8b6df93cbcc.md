@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Boots
 authors:
 - Aka Thoth
@@ -11,6 +10,9 @@ tags:
 - reluct
 - X
 date: 2004-03-20 00:00:00
+original_url: https://www.latexstories.net/storiesad/boots.html
+categories:
+- Latex Stories
 ---
 
 The Boots by Aka Thoth

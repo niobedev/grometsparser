@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'Oberon  1: Fresh From Auction'
 authors:
 - Ron McIngle
@@ -22,6 +21,12 @@ tags:
 - punish
 - cons-reluct
 - X
+original_url: https://www.boundstories.net/storieslr/oberon.html
+categories:
+- Bound Stories
+date: 2014-08-14 00:00:00
+aliases:
+- /stories/1/01/01/oberon-1-fresh-from-auction/
 ---
 
 **Part 1: Fresh From Auction**

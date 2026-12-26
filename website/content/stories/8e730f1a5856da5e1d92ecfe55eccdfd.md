@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Perverse Rubber Weekend
 authors:
 - Latexx
@@ -16,6 +15,9 @@ tags:
 - cons
 - X
 date: 2008-03-12 00:00:00
+original_url: https://www.latexstories.net/storieslr/perverse_rubber_weekend.html
+categories:
+- Latex Stories
 ---
 
 Friday, 7 p.m.

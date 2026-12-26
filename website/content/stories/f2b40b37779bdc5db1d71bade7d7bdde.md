@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: A Beautiful Friendship
 authors:
 - Igor Stravinsky
@@ -34,6 +33,9 @@ tags:
 - cons-reluct
 - X
 date: 2019-05-20 00:00:00
+original_url: https://www.selfbound.net/storiesad/abeautifulfriendship.html
+categories:
+- Selfbound Stories
 ---
 
 It was Saturday, around 10:00 a.m., and Emily Walker sat on the couch of the small house she rented watching television and drinking coffee. She was dressed in loose light-gray workout pants with thick pink socks. She wore a sky-blue t-shirt that came to just above her navel, exposing her flat stomach. The tight t-shirt hugged body like a second skin, emphasizing her breasts, making it obvious that she wore no bra. She had her long legs pulled up in front of her on the couch, and she peered over them at the television. She shook her head a bit to clear her bangs from her eyes, setting her blond, asymmetrical bob in motion.

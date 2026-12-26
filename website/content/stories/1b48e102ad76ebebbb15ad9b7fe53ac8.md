@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Final Trek
 authors:
 - Knotty Master
@@ -33,6 +32,11 @@ tags:
 - startrek
 - cons-reluct
 - XX
+slug: the-final-trek-1b48e102
+original_url: https://www.boundstories.net/storiesek/finaltrek4.html
+categories:
+- Bound Stories
+date: 2016-05-01 00:00:00
 ---
 
 (story continues from [**The Final Trek**](finaltrek3.html))

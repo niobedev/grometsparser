@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Smart Duct Tape 2
 authors:
 - Jessica
@@ -16,6 +15,9 @@ tags:
 - cons-nc
 - X
 date: 2001-11-18 00:00:00
+original_url: https://grometsplaza.net/world/machine/storiessz/smartducttape2.html
+categories:
+- Machine
 ---
 
 The story of the \*smart\* duct tape. - The SEQUEL!

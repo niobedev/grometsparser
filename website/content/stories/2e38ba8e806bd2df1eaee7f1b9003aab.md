@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'Sweet Caroline 2: More Caroline'
 authors:
 - iamacdtom
@@ -20,6 +19,9 @@ tags:
 - reluct-cons
 - X
 date: 2010-03-05 00:00:00
+original_url: https://www.boundstories.net/storiessz/sweet_caroline2.html
+categories:
+- Bound Stories
 ---
 
 (story continues from [**Sweet Caroline**](sweet_caroline.html))

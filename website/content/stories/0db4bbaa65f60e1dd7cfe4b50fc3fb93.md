@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Gorg
 authors:
 - Garsponlin
@@ -15,6 +14,9 @@ tags:
 - cons
 - X
 date: 2019-11-28 00:00:00
+original_url: https://www.latexstories.net/storiesek/the_gorg.html
+categories:
+- Latex Stories
 ---
 
 It's the summer of 2081 and the Gorg have become established in society. It's been twenty years since they first appeared.

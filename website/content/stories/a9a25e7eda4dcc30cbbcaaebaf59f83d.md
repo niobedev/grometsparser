@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Controlling Pauline
 authors:
 - Peter
@@ -14,6 +13,9 @@ tags:
 - cons
 - X
 date: 2009-03-30 00:00:00
+original_url: https://www.boundstories.net/storiesad/controlling_pauline.html
+categories:
+- Bound Stories
 ---
 
 Inspire by The Art of Escape by Tyjord - Dedicated to Laura Feline (now retired from the scene)

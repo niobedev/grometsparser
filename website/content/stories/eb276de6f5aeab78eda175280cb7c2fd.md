@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Wrong Mail
 authors:
 - Miss Stacey
@@ -24,6 +23,10 @@ tags:
 - cons
 - X
 date: 2013-03-20 00:00:00
+slug: the-wrong-mail-eb276de6
+original_url: https://www.mummified.net/storiessz/wrongmail.html
+categories:
+- Mummified
 ---
 
 Sheila Greenberg was appalled when she saw her next door neighbor Sybil Grant leave her house yet again dressed like, for all intents and purposes, a brazen slut in her opinion. Sybil was in her early twenties and a newcomer to the neighborhood having just moved in a four months ago. They were about the same age build but that was where their similarities stopped. Sybil was very flashy, outgoing, and constantly on the go while Sheila was more home grown sort and very conservative. Sybil had attempted to begin a friendship many times but it was Sheila who kept was unreceptive and distant. Now certainly in this day and age, people are free to dress as they want but Sheila wouldn’t dream of going out in public dressed so provocatively as Sybil does. She knew it wasn’t fair avoiding Sybil based solely on her appearance lifestyle but she couldn’t help it.

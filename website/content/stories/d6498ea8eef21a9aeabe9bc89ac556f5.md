@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'Smart Duct tape: The robot'
 authors:
 - Darkraptor
@@ -11,6 +10,9 @@ tags:
 - cons-nc
 - X
 date: 2006-07-23 00:00:00
+original_url: https://grometsplaza.net/world/machine/storiessz/smart_tape_robot.html
+categories:
+- Machine
 ---
 
 *A re-imagining of the original story

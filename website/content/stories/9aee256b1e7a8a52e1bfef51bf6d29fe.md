@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Foaming
 authors:
 - Jenny
@@ -17,6 +16,9 @@ tags:
 - cons
 - X
 date: 2002-11-04 00:00:00
+original_url: https://www.mummified.net/storiesek/foaming.html
+categories:
+- Mummified
 ---
 
 **Warning:**

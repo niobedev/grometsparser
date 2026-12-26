@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: House of Slime
 authors:
 - Jack130
@@ -27,6 +26,9 @@ tags:
 - cons
 - X
 date: 2017-09-12 00:00:00
+original_url: https://www.latexstories.net/storiesek/houseofslime.html
+categories:
+- Latex Stories
 ---
 
 **Part 1**

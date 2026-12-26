@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Invention Part 2
 authors:
 - Lobo De la Sombra
@@ -19,6 +18,9 @@ tags:
 - cons
 - X
 date: 2011-01-28 00:00:00
+original_url: https://grometsplaza.net/world/machine/storiesek/the_invention2.html
+categories:
+- Machine
 ---
 
 (story continues from [**The Invention**](the_invention.html))

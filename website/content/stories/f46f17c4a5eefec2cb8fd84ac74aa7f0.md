@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Bound by Love
 authors:
 - DarkStar
@@ -19,6 +18,9 @@ tags:
 - cons-reluct
 - X
 date: 2002-12-20 00:00:00
+original_url: https://grometsplaza.net/world/tg/storiesad/bound_by_love.html
+categories:
+- TG/CD Stories
 ---
 
 SATURDAY 10:00AM

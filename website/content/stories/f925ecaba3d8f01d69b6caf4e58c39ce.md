@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Tourist Trap
 authors:
 - ZTVFemdomtales
@@ -24,6 +23,9 @@ tags:
 - cons-nc
 - X
 date: 2016-07-27 00:00:00
+original_url: https://www.boundstories.net/storiessz/touristtrap.html
+categories:
+- Bound Stories
 ---
 
 "Thanks for calling Tourist Trap, how may I help you today?"

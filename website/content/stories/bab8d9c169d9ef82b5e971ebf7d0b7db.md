@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Landfill
 authors:
 - Trashydiaperedman
@@ -18,6 +17,9 @@ tags:
 - cons
 - XX
 date: 2015-08-23 00:00:00
+original_url: https://www.trashcanstories.net/storieslr/thelandfill.html
+categories:
+- Trashcan Stories
 ---
 
 Transcribed from actual conversations with a real scale-house attendant who works at the local landfill named Ramona. A realistic and hypothetical account of how my actual disposal could actually go if the local landfill accepted me as trash. I decided to write this story, featuring parts from real telephone conversations.

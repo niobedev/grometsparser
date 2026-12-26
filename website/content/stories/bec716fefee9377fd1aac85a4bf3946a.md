@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Not Just a Walk in the Park
 authors:
 - Ralph
@@ -23,6 +22,9 @@ tags:
 - cons-nc
 - XX
 date: 2008-12-31 00:00:00
+original_url: https://www.selfbound.net/storieslr/notjustawalk.html
+categories:
+- Selfbound Stories
 ---
 
 This was bad. Really bad. And the worst part was knowing it was my own fault. Have a backup release, went the advice. Be careful. But no, I had to do it all wrong. No backup release. In a public place, or at least not a controlled location. I liked trees, and being tied to them. And being naked. Yeah, I got all that, and better get used to it.

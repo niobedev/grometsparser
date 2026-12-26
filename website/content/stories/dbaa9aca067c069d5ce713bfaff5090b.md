@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'Paradice Lost 9: Supplicants'
 authors:
 - A Pensive Pen
@@ -31,6 +30,9 @@ tags:
 - cons
 - X
 date: 2017-05-15 00:00:00
+original_url: https://www.boundstories.net/storieslr/paradicelost9.html
+categories:
+- Bound Stories
 ---
 
 (story continues from [**Paradice Lost 8: Bait and Switch**](paradicelost8.html))

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Self Suspension Gone Wrong
 authors:
 - Susan C
@@ -16,6 +15,9 @@ tags:
 - cons
 - X
 date: 2013-10-04 00:00:00
+original_url: https://www.selfbound.net/storiessz/selfsuspensiongonewrong.html
+categories:
+- Selfbound Stories
 ---
 
 WARNING

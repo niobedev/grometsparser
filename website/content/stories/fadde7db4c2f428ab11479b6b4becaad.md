@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Consultants 4.17
 authors:
 - Charlotte Arabella Graham
@@ -13,6 +12,12 @@ tags:
 - revenge
 - cons
 - X
+original_url: https://grometsplaza.net/world/tg/storiesad/consultants417.html
+categories:
+- TG/CD Stories
+date: 2013-06-28 00:00:00
+aliases:
+- /stories/1/01/01/the-consultants-4.17/
 ---
 
 (story continues from [**The Consultants 4.16**](consultants416.html))

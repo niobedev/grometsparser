@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Just Good Friends
 authors:
 - Jay Jansen
@@ -19,6 +18,10 @@ tags:
 - cons-reluct
 - X
 date: 2006-08-23 00:00:00
+slug: just-good-friends-a9931aa9
+original_url: https://www.selfbound.net/storiesek/just_good_friends.html
+categories:
+- Selfbound Stories
 ---
 
 So I’ll start off by saying that I’m not just a closet bondage enthusiast. Not at all. I’m to the point where I can barely say the words “tied” and “up” even when referring to a sporting event. Believe me, if I could make my own way out, I would, and I am trying. Sometimes it’s baby steps, sometimes it’s a BIG leap.

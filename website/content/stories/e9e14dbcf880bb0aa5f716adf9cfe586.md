@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: A Visit from a Rubber Friend
 authors:
 - Rubberking
@@ -10,6 +9,9 @@ tags:
 - cons
 - XX
 date: 2006-12-30 00:00:00
+original_url: https://www.latexstories.net/storiessz/visit_from_rubber_friend.html
+categories:
+- Latex Stories
 ---
 
 *This is a true story about a rubber friend i met on the internet and who has become a regular friend on line.*

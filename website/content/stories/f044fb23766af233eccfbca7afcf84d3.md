@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Experiment 3
 authors:
 - Lobo De la Sombra
@@ -22,6 +21,9 @@ tags:
 - cons-reluct
 - X
 date: 2014-09-06 00:00:00
+original_url: https://www.latexstories.net/storiesek/theexperiment3.html
+categories:
+- Latex Stories
 ---
 
 story continues from [part two](theexperiment2.html)

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Ladies Westward
 authors:
 - Uto
@@ -24,6 +23,9 @@ tags:
 - cons
 - X
 date: 2018-06-24 00:00:00
+original_url: https://www.boundstories.net/storieslr/ladieswestward.html
+categories:
+- Bound Stories
 ---
 
 The scene was a comfortable middle class home in a well to do city suburb. The time, late afternoon on a cold Autumn day. Grace Lesage was sitting in her lounge room idly looking through a weekly magazine. She was in her mid fifties with a still trim, firm figure with an attractive oval face framed with short straight brown hair. She had a pleasant manner and smiled frequently. She had been widowed for eighteen years but had never remarried. Instead, she had concentrated on raising and educating her single daughter Tania. This young lady had had a troubled schooling and Grace had some difficulty putting her through university, but in the end had done it successfully.

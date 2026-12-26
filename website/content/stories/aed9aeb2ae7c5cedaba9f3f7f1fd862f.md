@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Wheel of Fortune
 authors:
 - Ultraprene
@@ -11,6 +10,10 @@ tags:
 - cons
 - X
 date: 2002-03-11 00:00:00
+slug: wheel-of-fortune-aed9aeb2
+original_url: https://www.latexstories.net/storiessz/wheel_fortune2.html
+categories:
+- Latex Stories
 ---
 
 Disclaimer: The

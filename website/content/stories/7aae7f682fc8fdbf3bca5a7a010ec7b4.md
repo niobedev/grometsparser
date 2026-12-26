@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: A Sound And Some Fury
 authors:
 - Rubberking
@@ -10,6 +9,9 @@ tags:
 - cons
 - XX
 date: 2004-10-22 00:00:00
+original_url: https://www.latexstories.net/storiessz/sound_and_fury.html
+categories:
+- Latex Stories
 ---
 
 Warning!: if you are underage, under eighteen or the legal age of consent

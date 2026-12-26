@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: A Woman's Role
 authors:
 - Shyguy
@@ -11,6 +10,9 @@ tags:
 - cons
 - X
 date: 2025-05-22 00:00:00
+original_url: https://www.boundstories.net/storiessz/a_womans_role.html
+categories:
+- Bound Stories
 ---
 
 ### Ch.1 It Starts With a Slutty Selfie

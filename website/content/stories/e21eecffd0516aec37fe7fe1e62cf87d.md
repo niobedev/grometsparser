@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Sucking for Freedom
 authors:
 - Sir Psycho
@@ -10,6 +9,9 @@ tags:
 - cons
 - X
 date: 2006-01-05 00:00:00
+original_url: https://www.selfbound.net/storiessz/sucking_for_freedom.html
+categories:
+- Selfbound Stories
 ---
 
 Sucking for Freedom by Sir Psycho Sbm; Mm; bond; cons; X

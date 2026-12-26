@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Sleep Sack
 authors:
 - Mikel
@@ -22,6 +21,9 @@ tags:
 - cons
 - XX
 date: 2022-05-09 00:00:00
+original_url: https://www.boundstories.net/storiessz/sleep_sack.html
+categories:
+- Bound Stories
 ---
 
 Olivia got a phone call to schedule the next fitting for the sleep sack she and Brian had ordered. Brian had found the craftsman on line and placed an order for her first leather skirt three years ago. The skirt had been made to his specifications meaning it was very long, very tight and could be locked like everything she wore.

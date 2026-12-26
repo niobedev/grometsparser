@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Attack of the Arachno-Bots
 authors:
 - Papa Palpatine
@@ -15,6 +14,9 @@ tags:
 - nc
 - X
 date: 2021-11-11 00:00:00
+original_url: https://www.mummified.net/storiesad/attack_of_the_arachnobots4.html
+categories:
+- Mummified
 ---
 
 ### Part 4: New Leads

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Finding Lori
 authors:
 - Mikel
@@ -29,6 +28,9 @@ tags:
 - cons
 - X
 date: 2017-12-04 00:00:00
+original_url: https://www.boundstories.net/storiesek/findinglori.html
+categories:
+- Bound Stories
 ---
 
 I am walking quickly through the large hallways of a state run mental facility surrounded by surly interns who are very unhappy people made even unhappier by the confusion and determination my presence has caused. The ordeal started two months ago when I was told my dear friend and fellow bondage enthusiast Lori had been committed by the state into the mental facility. After an extensive search I found her location and bluffed my way to be told the particulars of her incarceration. I knew Lori well and her deep seated desire to experience the most stringent bondage she could. She had worked for several years as a nurse at two different mental facilities until she was found wearing a tight straight jacket and leg binder locked in a “quiet” room.

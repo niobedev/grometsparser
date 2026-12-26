@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: A Visit to the Rubber House
 authors:
 - Latexx
@@ -12,6 +11,9 @@ tags:
 - cons
 - X
 date: 2007-03-02 00:00:00
+original_url: https://www.latexstories.net/storiessz/visit_rubber_house.html
+categories:
+- Latex Stories
 ---
 
 I paid the cab driver, lifted the bag and took Fran's arm. We both had been looking forward to this weekend, although we didn't quite know what was in store. We walked up the stair and rang the doorbell. Underneath the button was a sign which read: "Members and Guests Only."

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'The Medic Class 2: The Potter''s  Wheel'
 authors:
 - Lancer175
@@ -16,6 +15,9 @@ tags:
 - cons
 - X
 date: 2010-05-22 00:00:00
+original_url: https://www.mummified.net/storieslr/medic_class2.html
+categories:
+- Mummified
 ---
 
 continued from [part one](medic_class1.html)

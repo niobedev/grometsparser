@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Restaurant Meeting
 authors:
 - Rubber Devotee
@@ -22,6 +21,9 @@ tags:
 - cons
 - X
 date: 2014-07-06 00:00:00
+original_url: https://www.latexstories.net/storieslr/restaurantmeeting.html
+categories:
+- Latex Stories
 ---
 
 As Red drove home from work, thoughts of loneliness filled

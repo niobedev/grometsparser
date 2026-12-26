@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Bob and Carol and Alice
 authors:
 - Racer & Rick
@@ -14,6 +13,12 @@ tags:
 - toys
 - cons
 - X
+original_url: https://www.boundstories.net/storiesad/bob_carol_alice.html
+categories:
+- Bound Stories
+date: 2008-11-20 00:00:00
+aliases:
+- /stories/1/01/01/bob-and-carol-and-alice/
 ---
 
 (Racer and Rick are a relatively normal(?) heterosexual 30 something

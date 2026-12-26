@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: I Want to be a Dominatrix
 authors:
 - Lady Tressa
@@ -21,6 +20,9 @@ tags:
 - cons-reluct
 - X
 date: 2014-01-14 00:00:00
+original_url: https://www.boundstories.net/storiesek/iwanttobeadominatrix.html
+categories:
+- Bound Stories
 ---
 
 In the course of my twenty plus year dominatrix career, I have received numerous inquiries from females seeking to be a dominatrix, with the expectation that I will provide a submissive for them to practice upon.

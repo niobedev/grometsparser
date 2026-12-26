@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: My First Leotard and Tights
 authors:
 - Leotardspank
@@ -21,6 +20,9 @@ tags:
 - cons
 - X
 date: 2017-10-12 00:00:00
+original_url: https://grometsplaza.net/spandex/storieslz/myfirstleotard.html
+categories:
+- Spandex
 ---
 
 I was eighteen years old when I moved out of my parent’s

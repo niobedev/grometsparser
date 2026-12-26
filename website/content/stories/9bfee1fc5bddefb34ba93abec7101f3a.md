@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Keyholder Demoness
 authors:
 - syrynsmyth
@@ -21,6 +20,9 @@ tags:
 - cons
 - XXX
 date: 2022-12-05 00:00:00
+original_url: https://www.boundstories.net/storiesek/keyholder_demoness1.html
+categories:
+- Bound Stories
 ---
 
 ### Book 1

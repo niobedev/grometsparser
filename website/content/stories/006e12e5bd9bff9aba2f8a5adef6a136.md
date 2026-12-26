@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Challenge
 authors:
 - sfmaster@att.net
@@ -22,6 +21,10 @@ tags:
 - cons
 - X
 date: 2020-02-29 00:00:00
+slug: the-challenge-006e12e5
+original_url: https://www.boundstories.net/storiesad/the_challenge03.html
+categories:
+- Bound Stories
 ---
 
 Continues from [chapter two](the_challenge02.html)_

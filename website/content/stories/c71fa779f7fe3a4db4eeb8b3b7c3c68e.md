@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: A Debt Paid in Steel
 authors:
 - James Strictland
@@ -12,6 +11,9 @@ tags:
 - cons
 - X
 date: 2008-12-11 00:00:00
+original_url: https://www.boundstories.net/storiesad/debtpaidinsteel.html
+categories:
+- Bound Stories
 ---
 
 This story was originally an entry into the S(A)X Leather 2008 Bondage Stories Contest

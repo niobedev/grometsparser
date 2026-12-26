@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Help Wanted
 authors:
 - Mythik
@@ -14,6 +13,9 @@ tags:
 - cons
 - X
 date: 2023-02-27 00:00:00
+original_url: https://grometsplaza.net/eroticstories/storiesek/help_wanted.html
+categories:
+- Erotic Stories
 ---
 
 | Help Wanted!Multiple Positions Available – Companion Bed Warmer | **Duties include**:   * Ensuring bed warmth both prior to and during sleeping periods * Ensuring bodily warmth during sleeping periods * Providing comfort in times of stress * General upkeep of bed and related materials. Tidying, cleaning, etc.   **Job Type**: Full time, permanent  **Classification**: Entry level  **Previous Experience**: None required | **Essential Skills**:   * Open mindedness * Works well as member of a team * Takes direction well * All other required skills will be provided as on the job training   **Remuneration**:   * Access to a generous package * Full room and board * Inner Fulfilment Julie gazed at the ad thoughtfully. She’d been kicked out – again – and didn’t want to face the social workers at the shelter – again – for their pity or their judgement. Her parents just didn’t understand that she was an adult now. She didn’t need a curfew; she didn’t need to be treated like a child, like she couldn’t take care of herself. She was a woman grown – all of 19 – and she didn’t need her parents to be curbing everything she did. They always said she should get a job, and if it came with room and board as well so she could get out from under their controlling influence? So much the better.

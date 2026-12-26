@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Happy Couple
 authors:
 - Darkraptor1
@@ -18,6 +17,9 @@ tags:
 - cons
 - X
 date: 2005-07-31 00:00:00
+original_url: https://www.mummified.net/storiesek/happy_couple.html
+categories:
+- Mummified
 ---
 
 *Thanks to members of the Gromets

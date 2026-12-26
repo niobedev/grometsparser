@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Recycled 3
 authors:
 - Carnaj
@@ -10,6 +9,12 @@ tags:
 - dumped
 - cons-reluct
 - XX
+original_url: https://www.trashcanstories.net/storieslr/recycled3.html
+categories:
+- Trashcan Stories
+date: 2007-01-12 00:00:00
+aliases:
+- /stories/1/01/01/recycled-3/
 ---
 
 (story continues from [**Recycled 2**](recycled2.html))

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Leon City Side Stories 2025
 authors:
 - TheLargeEmpty
@@ -20,6 +19,10 @@ tags:
 - reluct
 - X
 date: 2026-04-12 00:00:00
+slug: leon-city-side-stories-2025-d84bf7d0
+original_url: https://www.latexstories.net/storieslr/leon_city_side_stories14.html
+categories:
+- Latex Stories
 ---
 
 ### **Chloe and C&T**

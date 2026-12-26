@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Black Amoeba & the Holy Grail
 authors:
 - Ataraxia
@@ -16,6 +15,13 @@ tags:
 - climax
 - cons
 - X
+original_url: https://www.latexstories.net/storiesad/black_amoeba.html
+categories:
+- Latex Stories
+date: 2001-01-01 00:00:00
+date_precision: year
+aliases:
+- /stories/1/01/01/black-amoeba-the-holy-grail/
 ---
 
 As always, she arrives at about 8 a.m.

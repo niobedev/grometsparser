@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Feliformia
 authors:
 - Tigerstretch
@@ -20,6 +19,9 @@ tags:
 - cons
 - X
 date: 2020-03-30 00:00:00
+original_url: https://grometsplaza.net/world/ponygirl/storiesek/feliformia8.html
+categories:
+- Pony & Pet Girl
 ---
 
 Continues from [chapter seven](feliformia7.html)

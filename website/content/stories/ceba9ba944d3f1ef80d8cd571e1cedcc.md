@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Rules are Rules
 authors:
 - Anne Gray
@@ -17,6 +16,9 @@ tags:
 - cons
 - X
 date: 2009-09-06 00:00:00
+original_url: https://www.boundstories.net/storieslr/rulesarerules.html
+categories:
+- Bound Stories
 ---
 
 A rainwear fetish story

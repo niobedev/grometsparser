@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'Click 2: Who''s Counting?'
 authors:
 - Secretive1
@@ -14,6 +13,12 @@ tags:
 - mast
 - cons
 - X
+original_url: https://www.boundstories.net/storiesad/click2.html
+categories:
+- Bound Stories
+date: 2009-04-11 00:00:00
+aliases:
+- /stories/1/01/01/click-2-whos-counting/
 ---
 
 (story continues from [**Click**](click.html))

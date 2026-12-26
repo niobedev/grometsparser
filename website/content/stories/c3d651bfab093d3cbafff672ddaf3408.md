@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: A Friend in Deed
 authors:
 - T S Fesslen
@@ -10,6 +9,12 @@ tags:
 - toys
 - cons
 - X
+original_url: https://www.boundstories.net/storiesek/friend_in_deed.html
+categories:
+- Bound Stories
+date: 2006-09-14 00:00:00
+aliases:
+- /stories/1/01/01/a-friend-in-deed/
 ---
 
 **A Friend in Deed**

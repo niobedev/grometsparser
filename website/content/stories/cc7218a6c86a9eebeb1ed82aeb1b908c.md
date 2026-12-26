@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Birthday Present
 authors:
 - Miss's Pet
@@ -22,6 +21,9 @@ tags:
 - reluct
 - X
 date: 2020-10-20 00:00:00
+original_url: https://www.boundstories.net/storiesad/the_birthday_present.html
+categories:
+- Bound Stories
 ---
 
 Diane woke to find she had the bed to herself; she could hear the bath running and sounds from the kitchen. It was her birthday and Anton obviously had something special planned so she closed her eyes and tried to think of what it might be. After a few minutes Anton came into the room, kissed her gently on the lips, “Happy Birthday Sweetheart” he said whilst taking her by the hand and leading her to the bathroom. The bathroom was lit by scented candles and the aromatic perfumes filled her senses. She stepped into the bath and settled down. This was a good start to the day; she thought. “You relax, I‘ll be back soon” he said leaning over and softly caressing her neck with his lips. As she soaked in the bath she sensed that today was going to be very special indeed.

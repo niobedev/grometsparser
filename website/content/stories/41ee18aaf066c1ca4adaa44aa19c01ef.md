@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Cassie's Curses
 authors:
 - ZTVFemdomtales
@@ -14,6 +13,9 @@ tags:
 - reluct
 - X
 date: 2021-11-04 00:00:00
+original_url: https://grometsplaza.net/special/halloween21/cassies_curses.html
+categories:
+- Halloween Specials
 ---
 
 ### Goth Curious

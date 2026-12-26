@@ -1,0 +1,41 @@
+{{- /* Previous/next part and a part list for series; neighbouring stories otherwise. */ -}}
+{{- $page := . -}}
+{{- $prev := false -}}
+{{- $next := false -}}
+{{- $parts := slice -}}
+{{- with partial "series_key.html" . -}}
+  {{- $parts = index (partialCached "series_map.html" site) .key | default slice -}}
+{{- end -}}
+{{- if $parts -}}
+  {{- $pos := 0 -}}
+  {{- range $i, $p := $parts -}}{{- if eq $p.page $page -}}{{- $pos = $i -}}{{- end -}}{{- end -}}
+  {{- if gt $pos 0 -}}{{- $prev = (index $parts (sub $pos 1)).page -}}{{- end -}}
+  {{- if lt (add $pos 1) (len $parts) -}}{{- $next = (index $parts (add $pos 1)).page -}}{{- end }}
+<details class="series-parts">
+  <summary>All {{ len $parts }} parts in this series</summary>
+  <ol>
+    {{- range $i, $p := $parts }}
+    <li>{{ if eq $i $pos }}<strong aria-current="page">{{ partial "display_title.html" $p.page }}</strong>{{ else }}<a href="{{ $p.page.RelPermalink }}">{{ partial "display_title.html" $p.page }}</a>{{ end }}</li>
+    {{- end }}
+  </ol>
+</details>
+{{- else if eq .Type "stories" -}}
+  {{- $prev = .NextInSection -}}
+  {{- $next = .PrevInSection -}}
+{{- end -}}
+{{- if or $prev $next }}
+<nav class="paginav" aria-label="{{ if $parts }}Series{{ else }}Stories{{ end }}">
+  {{- with $prev }}
+  <a class="prev" href="{{ .RelPermalink }}" rel="prev">
+    <span class="title">« {{ if $parts }}Previous part{{ else }}Newer story{{ end }}</span>
+    <span>{{ partial "display_title.html" . }}</span>
+  </a>
+  {{- end }}
+  {{- with $next }}
+  <a class="next" href="{{ .RelPermalink }}" rel="next">
+    <span class="title">{{ if $parts }}Next part{{ else }}Older story{{ end }} »</span>
+    <span>{{ partial "display_title.html" . }}</span>
+  </a>
+  {{- end }}
+</nav>
+{{- end }}

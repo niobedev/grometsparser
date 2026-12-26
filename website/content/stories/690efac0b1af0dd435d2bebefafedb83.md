@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Friends Like These
 authors:
 - Doctor Vader
@@ -20,6 +19,10 @@ tags:
 - cons-nc
 - XX
 date: 2012-06-10 00:00:00
+slug: friends-like-these-690efac0
+original_url: https://www.packagedstories.net/storiesek/friendslikethese.html
+categories:
+- Packaged/Encasement
 ---
 
 Georgia had been having a good evening with her friend Susan. Nothing special, a nice simple night in at Susan’s house after work, a few bottles of wine, some girly chat and relaxing. They had made themselves comfortable on the sofa and were idly chatting. Georgia had noticed a shinny black bag, clumsily hidden between the armchair and the sofa a short time after getting comfortable. She was intrigued and now she was itching to get a sneaky peek inside.

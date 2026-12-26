@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'Trouble in Fairyland 4: Snow White Turned'
 authors:
 - Cropsncuffs
@@ -18,6 +17,12 @@ tags:
 - climax
 - reluct-cons
 - X
+original_url: https://www.boundstories.net/storiessz/troubleinfairyland4.html
+categories:
+- Bound Stories
+date: 2012-10-08 00:00:00
+aliases:
+- /stories/1/01/01/trouble-in-fairyland-4-snow-white-turned/
 ---
 
 (story continues from [**Trouble in Fairyland 3: Handed to the Wheel**](troubleinfairyland3.html))

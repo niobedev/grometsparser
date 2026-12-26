@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: How to mix Football & Bondage
 authors:
 - TS
@@ -15,6 +14,9 @@ tags:
 - cons
 - X
 date: 2009-06-08 00:00:00
+original_url: https://www.boundstories.net/storiesek/howtomixfootballbondage.html
+categories:
+- Bound Stories
 ---
 
 The day of the match arrived and Mike & Lisa were at our house for lunch.  My husband, Tom is an avid Manchester United fan and his friend Mike supports Manchester City.  For today’s big city derby we had all decided to mix bondage and football.  Although Lisa and I aren’t big football fans we were both up for the idea !

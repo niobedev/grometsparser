@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Reprogramming
 authors:
 - Darkraptor1
@@ -17,6 +16,9 @@ tags:
 - nc
 - X
 date: 2010-08-10 00:00:00
+original_url: https://www.boundstories.net/storieslr/reprogramming.html
+categories:
+- Bound Stories
 ---
 
 “Eighteen!”

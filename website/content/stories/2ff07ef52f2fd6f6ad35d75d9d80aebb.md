@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Chateau
 authors:
 - Budman
@@ -15,6 +14,9 @@ tags:
 - cons
 - X
 date: 2024-01-21 00:00:00
+original_url: https://www.boundstories.net/storiesad/the_chateau04.html
+categories:
+- Bound Stories
 ---
 
 ### Chapter 4 – A Talk with the Slut

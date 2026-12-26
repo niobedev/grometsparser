@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Willing to be a Mistress
 authors:
 - Enclosed Lady
@@ -12,6 +11,9 @@ tags:
 - cons
 - X
 date: 2005-06-07 00:00:00
+original_url: https://www.latexstories.net/storiessz/willing_to_be_a_mistress.html
+categories:
+- Latex Stories
 ---
 
 Willing to be a Mistress

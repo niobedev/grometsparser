@@ -1,12 +1,20 @@
 #!/usr/bin/env python3
-import requests
 import json
 import hashlib
 import os
 import sys
 import subprocess
+import traceback
 from datetime import datetime
 from bs4 import BeautifulSoup
+
+import http_client
+
+
+# Exit codes, read by hourly-sync.yml and docker-run-quick.sh
+EXIT_NO_CHANGES = 0
+EXIT_NEW_STORIES = 1
+EXIT_ERROR = 2
 
 
 def url_to_filename(url):
@@ -33,11 +41,11 @@ def extract_updates_from_main_page():
     print("Fetching main page...")
 
     try:
-        response = requests.get("https://grometsplaza.net/main.html")
+        response = http_client.get("https://grometsplaza.net/main.html")
         response.raise_for_status()
     except Exception as e:
         print(f"Error fetching main page: {e}")
-        return []
+        return None
 
     soup = BeautifulSoup(response.text, "html.parser")
 
@@ -45,7 +53,7 @@ def extract_updates_from_main_page():
     updates_dl = soup.find("dl", {"class": "updates"})
     if not updates_dl:
         print("Could not find updates section on main page")
-        return []
+        return None
 
     stories = []
 
@@ -102,6 +110,11 @@ def add_new_urls_to_file(new_stories):
     print(f"Updated story_urls.json with {len(new_urls)} new URLs")
 
 
+def is_converted(story):
+    name = url_to_filename(story["url"])
+    return os.path.exists(f"website/content/stories/{name}.md")
+
+
 def run_command(cmd, cwd=None):
     """Run a shell command and return result"""
     result = subprocess.run(
@@ -126,9 +139,11 @@ def main():
 
     # Extract updates from main page
     updates = extract_updates_from_main_page()
+    if updates is None:
+        return EXIT_ERROR
     if not updates:
-        print("No updates found or error fetching updates")
-        return 0
+        print("Updates section is empty")
+        return EXIT_NO_CHANGES
 
     print(f"Found {len(updates)} stories in updates section")
 
@@ -141,7 +156,7 @@ def main():
 
     if not new_stories:
         print("No new stories found in updates section")
-        return 0
+        return EXIT_NO_CHANGES
 
     print(f"Found {len(new_stories)} new stories to download")
 
@@ -160,7 +175,7 @@ def main():
 
     if rc != 0:
         print(f"Error downloading stories: {stderr}")
-        return
+        return EXIT_ERROR
 
     # Convert to markdown using existing convert_to_markdown.py
     print("\nConverting to markdown...")
@@ -168,6 +183,16 @@ def main():
 
     if rc != 0:
         print(f"Error converting to markdown: {stderr}")
+        return EXIT_ERROR
+
+    # Only announce stories that really made it into the archive
+    for story in new_stories:
+        if not is_converted(story):
+            print(f"Warning: {story['url']} could not be downloaded or converted")
+    new_stories = [story for story in new_stories if is_converted(story)]
+    if not new_stories:
+        print("None of the new stories could be added")
+        return EXIT_NO_CHANGES
 
     stories_info = []
     for story in new_stories:
@@ -183,7 +208,7 @@ def main():
     # Commit changes if any
     print("\nCommitting changes...")
     rc, stdout, stderr = run_command(
-        "git add stories/ website/content/stories/ story_urls.json"
+        "git add stories/ website/content/stories/ story_urls.json new_stories_info.json"
     )
 
     if rc == 0:
@@ -214,7 +239,7 @@ def main():
                 print("Pushed to origin.")
             else:
                 print(f"Warning: git push failed: {stderr}")
-        elif "nothing to commit" in stderr:
+        elif "nothing to commit" in stdout:
             print("No changes to commit.")
         else:
             print(f"Warning: git commit failed: {stderr}")
@@ -225,9 +250,14 @@ def main():
     print("Quick sync completed successfully")
     print("=" * 60)
 
-    return 1
+    return EXIT_NEW_STORIES
 
 
 if __name__ == "__main__":
-    exit_code = main()
+    try:
+        exit_code = main()
+    except Exception:
+        # An uncaught exception would exit with 1, which means "new stories"
+        traceback.print_exc()
+        exit_code = EXIT_ERROR
     sys.exit(exit_code)

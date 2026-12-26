@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Contract
 authors:
 - Jo
@@ -21,6 +20,9 @@ tags:
 - cons
 - X
 date: 2016-09-08 00:00:00
+original_url: https://grometsplaza.net/world/ponygirl/storiesad/contract.html
+categories:
+- Pony & Pet Girl
 ---
 
 The wagon makes its slow steady progress along the hard pack road. The horse is moving at a pace somewhere between a walk and a trot. The man at the reins and the woman beside him stare blankly ahead as people tend to do when on a long journey. Behind are four, fresh mares, all young, fit. One of them is seventeen today, although she is unaware of it. Mares have no sense of time, nor day. Weeks, months, years mean nothing. They are under contract and the days pass, pass without noting.

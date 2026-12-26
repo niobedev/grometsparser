@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Reunion
 authors:
 - AmyAmy
@@ -26,6 +25,9 @@ tags:
 - cons-reluct
 - X
 date: 2014-10-30 00:00:00
+original_url: https://grometsplaza.net/world/transformation/storieslr/reunion.html
+categories:
+- Transformation
 ---
 
 It happened a few years ago. I had walked past the shop many times. I preferred to pass by on the opposite side of the street. It would be in my view for longer that way. The whole time, my eyes would be glued to the window. I could see better close up, but I daren’t stop in front of it. If I walked on the same side of the road I would only get an instant to stare.

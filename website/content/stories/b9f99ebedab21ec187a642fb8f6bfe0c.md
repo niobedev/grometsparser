@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Pet Correction
 authors:
 - ForeverAltered
@@ -15,6 +14,9 @@ tags:
 - cons
 - X
 date: 2024-01-21 00:00:00
+original_url: https://grometsplaza.net/world/ponygirl/storieslr/pet_correction6.html
+categories:
+- Pony & Pet Girl
 ---
 
 ### Part 6

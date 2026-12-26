@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Gentleman's Delemma
 authors:
 - Cynthia Harder
@@ -11,6 +10,9 @@ tags:
 - cons-nc
 - XX
 date: 2008-12-10 00:00:00
+original_url: https://www.boundstories.net/storiesek/gentlemans_delemma.html
+categories:
+- Bound Stories
 ---
 
 Darcy Trumbrill danced down the wide steps of Bermondsley Plantation and headed down the path towards the Dark Swamp.

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Phoenix
 authors:
 - Alcatraz
@@ -29,6 +28,10 @@ tags:
 - cons-reluct
 - X
 date: 2019-03-10 00:00:00
+slug: phoenix-ae321b1f
+original_url: https://www.latexstories.net/storieslr/phoenix5.html
+categories:
+- Latex Stories
 ---
 
 story continued from [part four](phoenix4.html)

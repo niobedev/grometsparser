@@ -1,10 +1,15 @@
 ---
-original_url: https://grometsplaza.net/
 title: Wendy
 authors:
 - Sir Stephen
 tags:
 - n-a
+slug: wendy-eaf907bf
+original_url: https://www.boundstories.net/storiessz/wendy5.html
+categories:
+- Bound Stories
+date: 2001-01-01 00:00:00
+date_precision: year
 ---
 
 (story continues from [**Wendy**](wendy4.html))

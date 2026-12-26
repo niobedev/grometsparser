@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'Jane''s Story 8: The Wedding Day'
 authors:
 - Jo
@@ -19,6 +18,12 @@ tags:
 - anal
 - cons
 - X
+original_url: https://www.boundstories.net/storiesek/janes_story08.html
+categories:
+- Bound Stories
+date: 2012-11-08 00:00:00
+aliases:
+- /stories/1/01/01/janes-story-8-the-wedding-day/
 ---
 
 (story continues from [**Jane's Story 7: Transition**](janes_story07.html))_

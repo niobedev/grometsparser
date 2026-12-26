@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'The Leather Twins Part 11: It Never Rains but It Pours'
 authors:
 - Anne Gray
@@ -15,6 +14,12 @@ tags:
 - outdoors
 - nc
 - X
+original_url: https://www.boundstories.net/storieslr/leather_twins11.html
+categories:
+- Bound Stories
+date: 2006-05-15 00:00:00
+aliases:
+- /stories/1/01/01/the-leather-twins-part-11-it-never-rains-but-it-pours/
 ---
 
 (story continues from [**The Leather Twins Part 10: Masterpiece**](leather_twins10.html))_

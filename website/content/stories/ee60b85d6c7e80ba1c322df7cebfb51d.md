@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Institute for Complete Rubber Immersion
 authors:
 - Jane D'oh
@@ -20,6 +19,9 @@ tags:
 - cons
 - XX
 date: 2020-12-24 00:00:00
+original_url: https://www.latexstories.net/storiesek/institute_for_complete_rubber_immersion10.html
+categories:
+- Latex Stories
 ---
 
 Continues from [chapter twenty](institute_for_complete_rubber_immersion9.html)

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Limbo
 authors:
 - Darkraptor1
@@ -17,6 +16,9 @@ tags:
 - cons
 - X
 date: 2010-08-09 00:00:00
+original_url: https://www.mummified.net/storieslr/limbo.html
+categories:
+- Mummified
 ---
 
 I’m awoken as the wind blows through the trees, making my sack sway gently.  

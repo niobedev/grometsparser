@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Samantha's Burial
 authors:
 - Cynthia Trusscot
@@ -15,6 +14,10 @@ tags:
 - cons
 - X
 date: 2012-01-11 00:00:00
+slug: samanthas-burial-22fffec0
+original_url: https://www.packagedstories.net/storiessz/samanthasburial.html
+categories:
+- Packaged/Encasement
 ---
 
 “Shhh!”

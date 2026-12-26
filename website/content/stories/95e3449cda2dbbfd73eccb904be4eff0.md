@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Ella's Vacation Chapter 1
 authors:
 - William
@@ -15,6 +14,13 @@ tags:
 - toys
 - cons-reluct
 - X
+original_url: https://www.latexstories.net/storiesek/ella.html
+categories:
+- Latex Stories
+date: 2001-01-01 00:00:00
+date_precision: year
+aliases:
+- /stories/1/01/01/ellas-vacation-chapter-1/
 ---
 
 **Chapter One

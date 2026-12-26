@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: My Bondage Adventure
 authors:
 - Joe D
@@ -16,6 +15,9 @@ tags:
 - cons-reluct
 - X
 date: 2011-08-12 00:00:00
+original_url: https://www.boundstories.net/storieslr/mybondageadventure.html
+categories:
+- Bound Stories
 ---
 
 I am a 46 year old guy that enjoys dressing in women’s clothes and getting tied and gagged. One of my main problems is when I get the itch I don’t care what happens to me as long as I get tied and gagged. I have more than once found myself tied and gagged in a seedy motel room wearing satin panties heels and stockings.

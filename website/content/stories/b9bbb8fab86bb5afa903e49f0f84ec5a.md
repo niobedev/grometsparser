@@ -1,5 +1,7 @@
 ---
 original_url: https://www.boundstories.net/storiesad/bdsm_boot_camp19.html
+categories:
+- Bound Stories
 title: BDSM Boot Camp
 authors:
 - The Technician
@@ -14,7 +16,28 @@ tags:
 - cons
 - X
 date: 2026-10-17 00:00:00
+slug: bdsm-boot-camp-b9bbb8fa
 ---
+
+Continues from [part 18](bdsm_boot_camp18.html)
+
+*= = = = = = = = = = = = = = = = = = = =*
+
+_**Slut gerard escapes, slut aina submits, and Bootcamp continues.***_**Two office girls, Julie Jo Johansson and Marcie Dumont, embark on a great adventure at Box M Ranch, which offers a BDSM Boot Camp. The advertisements say the camp is for anyone who wants to totally experience true master-slave relationships– from either side._**_
+
+_***I originally published this twenty-two-chapter book in 2016. These two chapters follow the events at the BDSM Boot Camp as slut gerard is rescued by an overwhelming force, slut aina submits herself to an Arab prince, and slut jj teaches slut marcie something about orgasm control…_**
+
+*= = = = = = = = = = = = = = = = = = = =*
+
+*WARNING! All of my writing is intended for adults over the age of 18 ONLY. Stories may contain strong or even extreme sexual content. All people and events depicted are fictional and any resemblance to persons living or dead is purely coincidental. Actions, situations, and responses are fictional ONLY and should not be attempted in real life.*
+
+*All characters involved in sexual activity in this story are over the age of 18. If you are under the age or 18 or do not understand the difference between fantasy and reality or if you reside in any state, province, nation, or tribal territory that prohibits the reading of acts depicted in these stories, please stop reading immediately and move to somewhere that exists in the twenty-first century.*
+
+*Archiving and reposting of this story is permitted, but only if acknowledgment of copyright and statement of limitation of use is included with the article. This story is copyright (c) 2026 by The Technician (*[*TheTechnician1001@yahoo.com*](mailto:TheTechnician1001@yahoo.com)*).*
+
+*Individual readers may archive and/or print single copies of this story for personal, non-commercial use. Production of multiple copies of this story on paper, disk, or other fixed format is expressly forbidden.*
+
+*= = = = = = = = = = = = = = = = = = = =*
 
 ### Chapter Nineteen: A Week of Control
 
@@ -69,3 +92,9 @@ Slut jj told slut marcie before bed, “It’s just too tempting sitting there a
 Slut marcie laughed slightly and said, “Welcome to my world.”
 
 On each of the remaining five days, the Sybians were turned up until on the seventh day they were running at normal speeds. It wasn’t maximum, but it was heavy enough that in order to drain off the sexual energy, all ten of the sluts were in a state of almost constant mini-orgasm. Even so, each of them endured the lightning at least once.
+
+*= = = = = = = = = = = = = = = = = = = =*
+
+_**The true rulers of this world, the credit card companies, have made it almost impossible to sell books with true BDSM themes. Erotic publishers will soon be a thing of the past. So I have pulled all of my books from the one publisher that I had left, and have decided to post new ones such as this with my on-line followers.***_= = = = = = = = = = = = = = = = = = = =*
+
+17.10.2026

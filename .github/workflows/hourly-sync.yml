@@ -1,4 +1,4 @@
-name: Hourly Sync and Release
+name: Hourly Sync
 
 on:
   schedule:
@@ -7,8 +7,6 @@ on:
 
 permissions:
   contents: write
-  pages: write
-  id-token: write
   actions: write
 
 jobs:
@@ -66,110 +64,39 @@ jobs:
           new_stories="${{ steps.sync.outputs.new_stories }}"
           echo "New stories status: $new_stories"
           if [ "$new_stories" = "false" ]; then
-            echo "No new stories to process - skipping build"
-            echo "skip_build=true" >> $GITHUB_OUTPUT
+            echo "No new stories to process - skipping deploy"
+            echo "skip_deploy=true" >> $GITHUB_OUTPUT
           elif [ "$new_stories" = "true" ]; then
-            echo "New stories found - proceeding with build"
-            echo "skip_build=false" >> $GITHUB_OUTPUT
+            echo "New stories found - proceeding with deploy"
+            echo "skip_deploy=false" >> $GITHUB_OUTPUT
           else
             echo "Error determining story status - exiting"
             exit 1
           fi
 
-      - name: Get new story titles for release
-        id: stories_info
-        if: steps.check_stories.outputs.skip_build != 'true'
-        run: |
-          # Get the list of new stories from the last commit
-          STORY_TITLES=$(git log -1 --pretty=format:"%B" | head -20)
-          echo "story_titles=$STORY_TITLES" >> $GITHUB_OUTPUT
-
-      - name: Setup Hugo
-        uses: peaceiris/actions-hugo@v3
-        with:
-          hugo-version: '0.146.6'
-          extended: true
-
-      - name: Build website
-        if: steps.check_stories.outputs.skip_build != 'true'
-        run: |
-          cd website
-          hugo --minify --gc --cleanDestinationDir
-
-      - name: Verify build output
-        if: steps.check_stories.outputs.skip_build != 'true'
-        run: |
-          HTML_COUNT=$(find website/public -name "*.html" | wc -l)
-          echo "Built $HTML_COUNT HTML files"
-          if [ "$HTML_COUNT" = "0" ]; then
-            echo "Error: No HTML files generated"
-            exit 1
-          fi
-
-      - name: Create archive
-        if: steps.check_stories.outputs.skip_build != 'true'
-        run: |
-          cd website
-          tar -czf website-archive.tar.gz public/
-
       - name: Commit and push changes
-        if: steps.check_stories.outputs.skip_build != 'true'
+        if: steps.check_stories.outputs.skip_deploy != 'true'
         run: |
           git status --short
           git add -A
           git diff --cached --quiet || git commit -m "Sync: Add new stories from updates"
           git push origin main
 
-      - name: Generate tag name
-        id: tag
-        if: steps.check_stories.outputs.skip_build != 'true'
-        run: |
-          TAG_NAME="sync-$(date +'%Y%m%d-%H%M%S')"
-          RELEASE_NAME="Website Update $(date +'%Y-%m-%d %H:%M')"
-          echo "tag_name=$TAG_NAME" >> $GITHUB_OUTPUT
-          echo "release_name=$RELEASE_NAME" >> $GITHUB_OUTPUT
-          echo "Generated tag: $TAG_NAME"
-
-      - name: Create release
-        uses: softprops/action-gh-release@v1
-        if: steps.check_stories.outputs.skip_build != 'true' && success()
-        with:
-          tag_name: ${{ steps.tag.outputs.tag_name }}
-          name: ${{ steps.tag.outputs.release_name }}
-          body: |
-            Automated hourly sync - New stories added
-
-            **New Stories:**
-            ${{ steps.stories_info.outputs.story_titles }}
-
-            ### How to Deploy
-
-            ```bash
-            # Download and deploy
-            wget https://github.com/${{ github.repository }}/releases/download/${{ steps.tag.outputs.tag_name }}/website-archive.tar.gz
-            tar -xzf website-archive.tar.gz
-            cp -r public/* /var/www/gromets/
-            ```
-          files: website/website-archive.tar.gz
-          draft: false
-          prerelease: false
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Trigger site rebuild and deploy
-        if: steps.check_stories.outputs.skip_build != 'true'
+      # Builds, releases and deploys the site; building here too would do it all twice
+      - name: Trigger site build, release and deploy
+        if: steps.check_stories.outputs.skip_deploy != 'true'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: gh workflow run build-and-publish.yml --ref main
 
       - name: Format Matrix message
         id: matrix_msg
-        if: steps.check_stories.outputs.skip_build != 'true'
+        if: steps.check_stories.outputs.skip_deploy != 'true'
         run: |
           python3 format_matrix_message.py
 
       - name: Notify Matrix
-        if: steps.check_stories.outputs.skip_build != 'true'
+        if: steps.check_stories.outputs.skip_deploy != 'true'
         env:
           MATRIX_URL: matrix.housetoral.uk
           MATRIX_TOKEN: ${{ secrets.MATRIX_TOKEN }}
@@ -183,6 +110,6 @@ jobs:
             -d @matrix_message.json
 
       - name: No new stories - success
-        if: steps.check_stories.outputs.skip_build == 'true'
+        if: steps.check_stories.outputs.skip_deploy == 'true'
         run: |
           echo "✓ No new stories found - workflow completed successfully (skipped)"

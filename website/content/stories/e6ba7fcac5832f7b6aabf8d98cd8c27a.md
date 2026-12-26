@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Replacing the Rubber Dolly
 authors:
 - Gromet
@@ -20,6 +19,9 @@ tags:
 - reluct
 - X
 date: 2023-03-04 00:00:00
+original_url: https://www.dollstories.net/storieslr/replacing_the_rubber_dolly.html
+categories:
+- Doll Stories
 ---
 
 It was a typical Friday in the office, and I have been working for Dr Stones for nearly a year now as his receptionist, doing the filing, typing letters and invoices and general office stuff, while also arranging his list of clients. His office is generally busy at the beginning of the week but tails off at the end, and usually, by Friday most of the work is done before lunchtime, so the afternoon is generally quiet.

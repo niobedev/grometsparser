@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Caught 2
 authors:
 - Don
@@ -12,6 +11,9 @@ tags:
 - cons
 - X
 date: 2009-01-15 00:00:00
+original_url: https://www.selfbound.net/storiesad/caught_by_don2.html
+categories:
+- Selfbound Stories
 ---
 
 [continues from part one](caught_by_don.html)

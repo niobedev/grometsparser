@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Test
 authors:
 - mrdoogles
@@ -11,6 +10,9 @@ tags:
 - reluct
 - X
 date: 2007-02-28 00:00:00
+original_url: https://www.mummified.net/storiessz/the_test.html
+categories:
+- Mummified
 ---
 
 Gromet what’s up how are you I have just created my first story and

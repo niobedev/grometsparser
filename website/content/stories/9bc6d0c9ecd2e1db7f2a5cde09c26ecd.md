@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'Away On  Business 4: No Escape'
 authors:
 - Adam N. Eaves
@@ -19,6 +18,12 @@ tags:
 - climax
 - cons
 - X
+original_url: https://grometsplaza.net/eroticstories/storiesad/awayonbusiness4.html
+categories:
+- Erotic Stories
+date: 2011-12-11 00:00:00
+aliases:
+- /stories/1/01/01/away-on-business-4-no-escape/
 ---
 
 (story continues from [**Away On Business 3: Come again Baby**](awayonbusiness3.html))

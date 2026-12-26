@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Latex Prisoner
 authors:
 - Gwendoline
@@ -11,6 +10,9 @@ tags:
 - nc
 - X
 date: 2007-06-09 00:00:00
+original_url: https://www.latexstories.net/storieslr/latexprisoner.html
+categories:
+- Latex Stories
 ---
 
 Kate was 22 years old, who had just completed her degree in Biology at Durham University in England. Kate had been accepted onto the prestigious GSK graduate scheme, and she had high hopes of pursuing a career in Metabolic Diseases. In the mean time, Kate and her two good friends - Sarah and Sophie had decided to go back packing across Europe.

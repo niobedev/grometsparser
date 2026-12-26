@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'Another Saturday Morning 3: Still Another Saturday Morning'
 authors:
 - Cindy
@@ -19,6 +18,9 @@ tags:
 - cons
 - X
 date: 2014-04-06 00:00:00
+original_url: https://www.boundstories.net/storiesad/anothersaturdaymorning3.html
+categories:
+- Bound Stories
 ---
 
 (story continues from [**Another Saturday Morning 2: Yet Another Saturday Morning**](anothersaturdaymorning2.html))

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Servitium Amoris
 authors:
 - TransAmy
@@ -28,6 +27,10 @@ tags:
 - nc
 - XXX
 date: 2021-06-20 00:00:00
+slug: servitium-amoris-ea9b1fdc
+original_url: https://www.boundstories.net/storiessz/servitium_amoris16.html
+categories:
+- Bound Stories
 ---
 
 ### Chapter 16 – The Dungeon of Horrors

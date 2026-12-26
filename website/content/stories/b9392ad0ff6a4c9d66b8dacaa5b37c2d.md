@@ -1,6 +1,5 @@
 ---
 original_url: https://www.boundstories.net/storiesek/imasochist.html
-subcategory: Bound Stories
 title: 'I, Masochist - Chapter 1: Performance Art'
 authors:
 - The Technician
@@ -20,6 +19,11 @@ tags:
 - climax
 - cons
 - X
+categories:
+- Bound Stories
+date: 2014-01-24 00:00:00
+aliases:
+- /stories/1/01/01/i-masochist-chapter-1-performance-art/
 ---
 
 **Chapter 1: Performance Art**

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'True Dreams Part 2: Too Good to be True'
 authors:
 - Alice
@@ -20,6 +19,12 @@ tags:
 - climax
 - cons-nc
 - XX
+original_url: https://www.boundstories.net/storiessz/truedreams2.html
+categories:
+- Bound Stories
+date: 2012-07-08 00:00:00
+aliases:
+- /stories/1/01/01/true-dreams-part-2-too-good-to-be-true/
 ---
 
 (story continues from [**True Dreams Part 1: Vacation**](truedreams.html))

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Jim and Christina
 authors:
 - Lobo De la Sombra
@@ -14,6 +13,9 @@ tags:
 - cons-nc
 - X
 date: 2010-04-28 00:00:00
+original_url: https://grometsplaza.net/world/transformation/storiesek/jim_christina.html
+categories:
+- Transformation
 ---
 
 For the past year, they had been the most unlikely of couples. Christina, child of wealth and privilege, with her mansion and her Jaguars, and Jim, with his apartment, his old Chevy, and his job as a customer care agent. In spite of their differences, or maybe because of them, the two had hit it off almost from the moment they met. And while Christina could never really understand it, she gladly accepted the fact that Jim had absolutely no interest in her money. She had offered him a new car, his own house; she had even suggested he quit his job and live with her. Jim had gently declined each time, leaving Christina to ponder something she had never before encountered, a man who wanted her only for herself.

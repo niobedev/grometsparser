@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'Four Play 3: Decision Time'
 authors:
 - Rbbral
@@ -24,6 +23,9 @@ tags:
 - cons
 - X
 date: 2015-05-21 00:00:00
+original_url: https://www.latexstories.net/storiesek/fourplay3.html
+categories:
+- Latex Stories
 ---
 
 story continues from [part two](fourplay2.html)

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Mind & Body
 authors:
 - Doctor Vader
@@ -19,6 +18,9 @@ tags:
 - reluct-nc
 - X
 date: 2012-07-20 00:00:00
+original_url: https://www.trashcanstories.net/storieslr/mindandbody.html
+categories:
+- Trashcan Stories
 ---
 
 Georgia slumped back onto her sofa and lit a cigarette. It had been a long day at work and she puffed away on her smoke, trying to relax. She drew on her cigarette and as she exhaled she laughed to herself, knowing that giving up smoking had to be done with willpower and there was no easy way, like that hypnosis nonsense. She thought back to her trip to the hypnotist a few days ago, and what a waste of time it had been. She was just about to flick the TV on and settle down in front of some rubbish programme or other when the doorbell rang. Georgia huffed to herself as she got up to see who it was. The doorbell rang out again as she was nearing the door.

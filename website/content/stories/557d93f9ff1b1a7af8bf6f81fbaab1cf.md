@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Balltied Belinda
 authors:
 - selfbound_2000
@@ -8,6 +7,13 @@ tags:
 - toys
 - cons
 - X
+original_url: https://www.selfbound.net/storiesad/balltied_belinda.html
+categories:
+- Selfbound Stories
+date: 2001-01-01 00:00:00
+date_precision: year
+aliases:
+- /stories/1/01/01/balltied-belinda/
 ---
 
 Belinda

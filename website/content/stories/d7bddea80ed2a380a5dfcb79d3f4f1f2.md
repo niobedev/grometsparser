@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'My Bondage 5: Under New Management'
 authors:
 - Richard
@@ -25,6 +24,12 @@ tags:
 - climax
 - cons-nc
 - XX
+original_url: https://www.boundstories.net/storieslr/mybondage5.html
+categories:
+- Bound Stories
+date: 2015-01-01 00:00:00
+aliases:
+- /stories/1/01/01/my-bondage-5-under-new-management/
 ---
 
 (story continues from [**My Bondage 4: On Loan and Escape**](mybondage4.html))

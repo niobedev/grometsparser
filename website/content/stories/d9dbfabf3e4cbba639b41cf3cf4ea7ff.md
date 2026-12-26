@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Spring Break Discovery
 authors:
 - JC
@@ -11,6 +10,9 @@ tags:
 - cons
 - X
 date: 2003-04-14 00:00:00
+original_url: https://www.selfbound.net/storiessz/spring_break_discovery.html
+categories:
+- Selfbound Stories
 ---
 
 Spring Break Discovery

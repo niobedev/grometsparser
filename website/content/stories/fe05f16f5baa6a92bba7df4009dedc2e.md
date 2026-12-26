@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 4 Lessons on how not to be a good Submissive
 authors:
 - Morgan Le Fe
@@ -20,6 +19,9 @@ tags:
 - cons
 - X
 date: 2012-07-24 00:00:00
+original_url: https://www.boundstories.net/storiesek/fourlessons_goodsubmissive.html
+categories:
+- Bound Stories
 ---
 
 The rope bites into my skin. I know I will have marks on my arms, wrist, legs and ankles for several hours after Master unbinds me and sets me free. The leather ball gag is so tight I feel like I resemble the Joker with my lips and mouth parted to extreme measures. My six inch stilettos are starting to really hurt my feet but Master has tied my shoes to the rope around my ankles so I cannot kick my shoes off for even just a quick minute. I am made to stand at the foot of our four poster king size bed. I have been here for no longer than five minutes but it feels like an hour. If I am really good, if I don’t whine or try to talk back, like that’s even possible with a ball gag in my mouth, then I will only have to be here for just 20 minutes.

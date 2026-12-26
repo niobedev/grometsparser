@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Tasha
 authors:
 - Lobo De la Sombra
@@ -19,6 +18,9 @@ tags:
 - cons-reluct
 - X
 date: 2014-06-30 00:00:00
+original_url: https://www.boundstories.net/storiessz/tasha.html
+categories:
+- Bound Stories
 ---
 
 Softly humming a favorite tune, Walter Goodman strode slowly across his back yard. A tall, slim man in his late forties, Walt was well known in the small town for his quiet, friendly ways. He was equally well known for his steely will. This combination had earned him widespread respect in town, and there were many who proudly called him friend. Today, he was on his way to visit his newest friend.

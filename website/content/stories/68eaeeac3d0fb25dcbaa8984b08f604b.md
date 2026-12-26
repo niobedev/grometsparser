@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'American Dream 6: Together Again'
 authors:
 - Andy Le Strange
@@ -14,6 +13,12 @@ tags:
 - fantasy
 - cons-reluct
 - X
+original_url: https://www.boundstories.net/storiesad/americandream6.html
+categories:
+- Bound Stories
+date: 2012-10-08 00:00:00
+aliases:
+- /stories/1/01/01/american-dream-6-together-again/
 ---
 
 (story continues from [**American Dream 5: Pick Up**](americandream5.html))

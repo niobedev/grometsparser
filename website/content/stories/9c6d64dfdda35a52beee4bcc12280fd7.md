@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Chateau
 authors:
 - Budman
@@ -14,6 +13,9 @@ tags:
 - cons
 - X
 date: 2024-03-23 00:00:00
+original_url: https://www.boundstories.net/storiesad/the_chateau13.html
+categories:
+- Bound Stories
 ---
 
 ### Chapter 13 – Lucija Takes Charge of Tim

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Winners & Losers
 authors:
 - New Guy
@@ -11,6 +10,9 @@ tags:
 - con
 - X
 date: 2003-10-12 00:00:00
+original_url: https://www.selfbound.net/storiessz/winners_losers.html
+categories:
+- Selfbound Stories
 ---
 
 Both of us were eagerly counting our money hoping to win but in a way,

@@ -1,6 +1,5 @@
 ---
 original_url: https://www.boundstories.net/storiessz/twelvedaysaslave.html
-subcategory: Bound Stories
 title: Twelve Days a Slave
 authors:
 - The Technician
@@ -23,6 +22,11 @@ tags:
 - cell
 - reluct-cons
 - X
+categories:
+- Bound Stories
+date: 2016-01-13 00:00:00
+aliases:
+- /stories/1/01/01/twelve-days-a-slave/
 ---
 
 = = = = = = = = = = = = = = = = = = = =

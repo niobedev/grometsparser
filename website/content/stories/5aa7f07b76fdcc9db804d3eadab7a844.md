@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Fantasy
 authors:
 - Kimberley Witchey
@@ -17,6 +16,9 @@ tags:
 - cons-reluct
 - X
 date: 2011-12-20 00:00:00
+original_url: https://www.boundstories.net/storiesek/fantasy.html
+categories:
+- Bound Stories
 ---
 
 "Crap! Nuthin' to do 'round here."

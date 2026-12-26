@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: A Dave Annis Night
 authors:
 - Jenny Bonici
@@ -20,6 +19,9 @@ tags:
 - cons
 - X
 date: 2017-07-21 00:00:00
+original_url: https://www.boundstories.net/storiesad/daveannisnight.html
+categories:
+- Bound Stories
 ---
 
 Attendance at the Bondage Club was usually down in mid-winter as people preferred to stay in the warmth of their homes rather than braving the cold, wet and windy winter weather. But this year it was different and just about everybody turned up for Marissa’s ‘Dave Annis Night.’ She had promised that girls were going to be tied up just as they were in Dave Annis’s drawings

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Trainer 4
 authors:
 - Milagros317
@@ -20,6 +19,9 @@ tags:
 - cons-reluct
 - XX
 date: 2011-12-04 00:00:00
+original_url: https://www.boundstories.net/storiessz/the_trainer4.html
+categories:
+- Bound Stories
 ---
 
 (story continues from [**The Trainer 3**](the_trainer3.html))

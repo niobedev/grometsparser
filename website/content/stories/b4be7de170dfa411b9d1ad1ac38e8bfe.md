@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Metamorphosis
 authors:
 - Khail_Lin
@@ -15,6 +14,9 @@ tags:
 - cons
 - X
 date: 2023-10-06 00:00:00
+original_url: https://grometsplaza.net/eroticstories/storieslr/the_metamorphosis.html
+categories:
+- Erotic Stories
 ---
 
 #### **The Foundation**

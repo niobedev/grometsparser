@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Selfbondage for Two
 authors:
 - Tantalis
@@ -18,6 +17,13 @@ tags:
 - oral
 - cons
 - X
+original_url: https://www.selfbound.net/storiessz/sb_for_two.html
+categories:
+- Selfbound Stories
+date: 2001-01-01 00:00:00
+date_precision: year
+aliases:
+- /stories/1/01/01/selfbondage-for-two/
 ---
 
 Hello all, Have you ever wanted to have

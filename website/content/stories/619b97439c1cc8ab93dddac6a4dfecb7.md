@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Lion's Mouth
 authors:
 - T S Fesslen
@@ -8,6 +7,12 @@ tags:
 - bond
 - cons
 - XX
+original_url: https://www.boundstories.net/storieslr/lions_mouth.html
+categories:
+- Bound Stories
+date: 2006-12-16 00:00:00
+aliases:
+- /stories/1/01/01/the-lions-mouth/
 ---
 
 The drive through the late October countryside was singularly dreary.  The rain had started as Olivia left her London motel room and it seemed to thicken the further she drove into the rural fields of the south.  She had her maps and the excellent sense of direction a former military career had given her, but the numerous narrow lanes and unmarked roads gave even a seasoned map-reader like her seem navigationally challenged.

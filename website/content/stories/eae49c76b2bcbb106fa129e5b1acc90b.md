@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Institute
 authors:
 - Observer
@@ -25,6 +24,9 @@ tags:
 - cons
 - XX
 date: 2024-08-29 00:00:00
+original_url: https://www.latexstories.net/storiesek/the_institute.html
+categories:
+- Latex Stories
 ---
 
 ### Chapter 1: The New Job

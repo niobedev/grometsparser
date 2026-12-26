@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Car Wash 2
 authors:
 - Jackie Rabbit
@@ -24,6 +23,9 @@ tags:
 - cons
 - X
 date: 2013-06-27 00:00:00
+original_url: https://grometsplaza.net/world/machine/storiesad/carwash3.html
+categories:
+- Machine
 ---
 
 (story continues from [**The Car Wash 2**](carwash2.html))

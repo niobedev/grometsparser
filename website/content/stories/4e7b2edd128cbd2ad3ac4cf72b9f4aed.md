@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Silent Auction
 authors:
 - Baubleheadz
@@ -12,6 +11,9 @@ tags:
 - cons
 - X
 date: 2020-02-10 00:00:00
+original_url: https://grometsplaza.net/eroticstories/storiessz/silent_auction.html
+categories:
+- Erotic Stories
 ---
 
 Brian was a little surprised about the party he was at, for once he was actually at a loss for why he was even attending. It was not the price tag, though even that number would have been impressive to see; there must have been a wait staff of at least twenty caring to the needs of the guests. That was not even considering the poolside area had three separate bars staffed with a bartender or two at each, there was a BBQ run by some expensive chef that Brian had actually not heard of. Everywhere you looked there was food, drinks, and live entertainment. Brian himself had funded parties like this for birthdays and such, but this was supposed to be some kind of poolside auction.

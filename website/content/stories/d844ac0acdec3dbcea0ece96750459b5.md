@@ -1,10 +1,15 @@
 ---
-original_url: https://grometsplaza.net/
 title: Leather & Lace
 authors:
 - The White Knight
 tags:
 - n-a
+original_url: https://www.boundstories.net/storieslr/leather_lace1.html
+categories:
+- Bound Stories
+date: 2002-01-16 00:00:00
+aliases:
+- /stories/1/01/01/leather-lace/
 ---
 
 \*

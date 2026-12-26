@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Emma's Irish 8's
 authors:
 - Emma Bond
@@ -19,6 +18,9 @@ tags:
 - cons
 - X
 date: 2013-09-09 00:00:00
+original_url: https://www.boundstories.net/storiesek/emmasirisheights.html
+categories:
+- Bound Stories
 ---
 
 For Rob at Ropedreams:- “hope the leg is getting better and your crazy golf is less eventful next time” lol

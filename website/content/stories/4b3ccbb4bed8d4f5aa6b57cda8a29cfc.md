@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Barbarian Way
 authors:
 - Lobo De La Sombra
@@ -15,6 +14,9 @@ tags:
 - cons-reluct
 - X
 date: 2017-05-06 00:00:00
+original_url: https://www.boundstories.net/storiesad/barbarianway.html
+categories:
+- Bound Stories
 ---
 
 “Halt!”

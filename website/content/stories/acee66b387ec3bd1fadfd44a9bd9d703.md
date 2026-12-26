@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Secretary
 authors:
 - Tr_veller
@@ -18,6 +17,9 @@ tags:
 - cons-reluct
 - X
 date: 2003-07-10 00:00:00
+original_url: https://www.packagedstories.net/storiessz/secretary.html
+categories:
+- Packaged/Encasement
 ---
 
 Becky was an 18-year-old clerical assistant working

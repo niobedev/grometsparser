@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Janet in Training
 authors:
 - sfmaster
@@ -26,6 +25,10 @@ tags:
 - reluct
 - XX
 date: 2020-02-14 00:00:00
+slug: janet-in-training-9e0bdfde
+original_url: https://www.boundstories.net/storiesek/janet_in_training05.html
+categories:
+- Bound Stories
 ---
 
 Continues from [chapter four](janet_in_training04.html)

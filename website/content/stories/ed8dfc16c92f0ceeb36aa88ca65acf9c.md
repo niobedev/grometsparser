@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Melissa & Jeff
 authors:
 - Ardvark
@@ -9,6 +8,9 @@ tags:
 - cons
 - X
 date: 2003-08-25 00:00:00
+original_url: https://www.boundstories.net/storieslr/melissa2.html
+categories:
+- Bound Stories
 ---
 
 (story continues from [**Melissa: The Peasant Maiden**](melissa.html))

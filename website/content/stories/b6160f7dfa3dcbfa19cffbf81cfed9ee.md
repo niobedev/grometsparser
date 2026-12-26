@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Box
 authors:
 - Selene
@@ -21,6 +20,9 @@ tags:
 - cons-nc
 - XX
 date: 2015-10-04 00:00:00
+original_url: https://www.packagedstories.net/storiesad/box.html
+categories:
+- Packaged/Encasement
 ---
 
 Consciousness returned slowly, seeping back into my senses as the effects of the drug began to wear off. For a long time I lay there in the darkness, half-aware, marshalling my forces, as yet ignorant of my situation. I was alive, and sensation reminded me cruelly of this as I became more and more aware of my physical envelope. Returning consciousness was reborn in me on a rising tide of pain. Lying there unmoving I could feel occasional sharp stabbing pains in my anus; a lingering dull ache in my cunt; acute tenderness in my breasts and nipples; a general sensitising of the flesh over my entire body, as if it had been sandpapered... I tried to come to terms with these sensations, wondering why I should feel these things.

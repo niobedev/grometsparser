@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Subterranean Sally 3
 authors:
 - Wingco
@@ -30,6 +29,10 @@ tags:
 - cons-reluct
 - XX
 date: 2015-02-05 00:00:00
+original_url: https://www.packagedstories.net/storiessz/subterraneansally3.html
+categories:
+- Packaged/Encasement
+slug: subterranean-sally-3-6d86ea3f
 ---
 
 story continued from [part two](subterraneansally2.html)

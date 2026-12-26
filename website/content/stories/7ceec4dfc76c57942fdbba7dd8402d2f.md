@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: After Work Dolly
 authors:
 - Northern Chill
@@ -11,6 +10,9 @@ tags:
 - reluct
 - X
 date: 2006-05-31 00:00:00
+original_url: https://www.dollstories.net/storiesad/after_work_dolly.html
+categories:
+- Doll Stories
 ---
 
 It was a fairly quiet day at MNBC Construction Limited's main office and Eileen,

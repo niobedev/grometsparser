@@ -1,6 +1,5 @@
 ---
 original_url: https://www.boundstories.net/storieslr/our_only_hope2.html
-subcategory: Bound Stories
 title: Our Only Hope
 authors:
 - The Technician
@@ -14,6 +13,8 @@ tags:
 - nc
 - XX
 date: 2019-12-08 00:00:00
+categories:
+- Bound Stories
 ---
 
 Continues from [part one](our_only_hope.html)

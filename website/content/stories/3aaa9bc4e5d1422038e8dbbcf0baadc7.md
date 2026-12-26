@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'Silk: A Game of Peril'
 authors:
 - Sensual Robert
@@ -12,6 +11,9 @@ tags:
 - cons
 - X
 date: 2020-09-02 00:00:00
+original_url: https://grometsplaza.net/world/tg/storiessz/silk_a_game_of_peril.html
+categories:
+- TG/CD Stories
 ---
 
 The SilkMan punishes all men and women who have done wrong to others. His victims are placed in erotic, perilous situations. All victims wake up in different locations, sometimes by themselves and sometimes with others. They all wake up with an earpiece that has a pre-recorded message with instructions on how to play the SILK game and what the consequences are of failing.

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Robots and the Secretary
 authors:
 - Turboman87
@@ -20,6 +19,9 @@ tags:
 - cons-reluct
 - X
 date: 2013-10-05 00:00:00
+original_url: https://grometsplaza.net/world/machine/storieslr/robotsandthesecretary.html
+categories:
+- Machine
 ---
 
 Some secretaries come and go, and that’s the problem. As a young women with limited experience, just coming out of college, I had to take what I could get. My degree in ‘women's studies’ did little to open doors, and with the economy as poor as it was, I was starting to get desperate. I had gotten an interview at a robot manufacturer as a secretary for the CEO. A very good position for a fresh college graduate. The complex was a little far away, but they said they had their own apartment complex nearby just for them.

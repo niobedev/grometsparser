@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Corner Bar Dominatrix
 authors:
 - Lady Tressa
@@ -22,6 +21,9 @@ tags:
 - cons-nc
 - XX
 date: 2016-05-17 00:00:00
+original_url: https://www.boundstories.net/storiesad/cornerbardominatrix.html
+categories:
+- Bound Stories
 ---
 
 Synopsis: a sadistic mean spirited dominatrix ruthlessly exploits her clientele

@@ -16,6 +16,8 @@ tags:
 - cons
 - XX
 date: 2026-07-05 00:00:00
+categories:
+- Pony & Pet Girl
 ---
 
 ### Chapter 6

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Erin & Eleanor
 authors:
 - Lobo De la Sombra
@@ -18,6 +17,9 @@ tags:
 - cons-nc
 - X
 date: 2011-03-10 00:00:00
+original_url: https://www.packagedstories.net/storiesek/erin_eleanor.html
+categories:
+- Packaged/Encasement
 ---
 
 “Please!” she begged, “have mercy!”

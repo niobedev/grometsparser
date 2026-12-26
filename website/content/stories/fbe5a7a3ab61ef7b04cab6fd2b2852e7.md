@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Slave Wife's La Domaine Experience
 authors:
 - Jon Deets
@@ -17,6 +16,9 @@ tags:
 - cons
 - X
 date: 2021-01-07 00:00:00
+original_url: https://www.boundstories.net/storiessz/slave_wifes_la_domaine_experience.html
+categories:
+- Bound Stories
 ---
 
 I finally convinced my wife to book a stay at La Domaine, a BDSM-friendly hotel with all of the necessary equipment and even a training academy. We are long-time kinksters but my wife was adamantly opposed to being naked in front of anyone but me. However, on one particular night of frenzied lust and passion she agreed to go, and not only that, she agreed to be “dressed” in nothing more than her collar and a basic black strapped harness leaving her breasts and pussy fully exposed.

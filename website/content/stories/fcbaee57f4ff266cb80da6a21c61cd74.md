@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'Visiting my Rubber Mistresses 3: Mistress Terri'
 authors:
 - Rb6009
@@ -25,6 +24,9 @@ tags:
 - cons
 - XX
 date: 2013-09-29 00:00:00
+original_url: https://www.latexstories.net/storiessz/visitingmyrubbermistresses3.html
+categories:
+- Latex Stories
 ---
 
 story continues from [part two](visitingmyrubbermistresses2.html)

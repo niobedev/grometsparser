@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Jamie’s Day
 authors:
 - Cynthia Harder
@@ -12,6 +11,9 @@ tags:
 - reluct
 - X
 date: 2008-11-20 00:00:00
+original_url: https://www.boundstories.net/storiesek/jamies_day.html
+categories:
+- Bound Stories
 ---
 
 Jamie ducked her head over her keyboard and, from the corner of her eye, snuck another look at her office mate. Cynthia looked especially attractive that day. She was wearing a pretty powder blue skirted suit, with a silk scarf encircled her throat and filled her plunging décolletage. Cynthia caught her looking, and smiled to herself as she continued typing--a task made difficult by her long pink fingernails. She extended her great legs past her desk, showing off her sheer stockings and beige high heeled pumps Jamie glanced down at herself, glad that she had worn her sexy grey business dress and patent high heels.

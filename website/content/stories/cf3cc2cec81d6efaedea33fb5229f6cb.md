@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: It Had To Happen One Day
 authors:
 - John Hammond
@@ -16,6 +15,9 @@ tags:
 - cons
 - X
 date: 2022-05-28 00:00:00
+original_url: https://grometsplaza.net/world/tg/storiesek/it_had_to_happen_one_day.html
+categories:
+- TG/CD Stories
 ---
 
 For years I have been playing games in my country cottage without getting seen,then one very wet friday afternoon it happened.

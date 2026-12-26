@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'Jane''s Story 6: Epilogue'
 authors:
 - Jo
@@ -17,6 +16,12 @@ tags:
 - oral
 - cons
 - X
+original_url: https://www.boundstories.net/storiesek/janes_story06.html
+categories:
+- Bound Stories
+date: 2012-10-08 00:00:00
+aliases:
+- /stories/1/01/01/janes-story-6-epilogue/
 ---
 
 (story continues from [**Jane's Story 5: Weird and Wonderful**](janes_story05.html))_

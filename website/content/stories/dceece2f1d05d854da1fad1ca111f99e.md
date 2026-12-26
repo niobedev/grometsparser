@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: I Love Wearing Leotards for Halloween
 authors:
 - Leotardspank
@@ -25,6 +24,9 @@ tags:
 - cons
 - X
 date: 2017-10-12 00:00:00
+original_url: https://grometsplaza.net/spandex/storiesak/ilovewearingleotardsforhalloween.html
+categories:
+- Spandex
 ---
 
 I have always had a long tradition of wearing leotards and tights for Halloween. This started when I was 12 years old and continued every year. I would wear a costume that used a leotard and tights as a foundation and then my sisters and sometimes my mom would design a costume around that leotard and tights base that they had given me. I was several traditional costumes. When I was 12 it was the alien costume in a green leotard and green tights. When I was 13 I wore a yellow leotard and yellow tights for a banana costume. When I was 14 I wore a black leotard and black tights for a dice costume with a cardboard box covered with white paper and black paper dots. When I was 15 I wore the same black leotard and tights for an executioner costume. When I was 16 I wore the same black leotard and tights for a monster costume which was actually just the executioner costume with a monster mask instead of a black hood. When I was 17 I wore a royal blue leotard and royal blue tights with red cheer briefs over them for my superman costume. When I was 18 is when things really started to change. I had been very excited when I was wearing all those costumes and I think I masturbated in every leotard and tights I had ever worn. But the year I was 18 started something completely different.

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: A Day on the Lake
 authors:
 - Jon Deets
@@ -17,6 +16,9 @@ tags:
 - cons-reluct
 - X
 date: 2013-02-26 00:00:00
+original_url: https://www.boundstories.net/storiesad/dayonthelake.html
+categories:
+- Bound Stories
 ---
 
 Hot sun. Bikinis. Wakeboards, laughter, music and beer. Its hard to beat a day on the lake! My wife and I were having a normal weekend day on the lake: wake up late, eat a leisurely breakfast, throw on some sunscreen, jump in the boat and go. We took a mid-afternoon siesta to get ready for the evening. Then a friend called and said, "Come over for some cocktails and dinner, we are having a spontaneous party"!

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Blackmailed For The First Time
 authors:
 - sissykelli92
@@ -17,6 +16,9 @@ tags:
 - reluct
 - XX
 date: 2023-05-21 00:00:00
+original_url: https://grometsplaza.net/world/tg/storiesad/blackmailed_for_the_first_time.html
+categories:
+- TG/CD Stories
 ---
 
 The year was 2011, I had been 18 for a couple of months, a senior at a relatively small town high school and a starter on the varsity soccer team. I had friends in almost every group there was but didn’t really consider myself a part of any of those cliques. I regularly had a new girlfriend every couple of weeks and was an outgoing and extroverted person in my day to day life. What no one knew was that behind closed doors and online I was an attention seeking sissy whore who loved to dress up, tie myself up and chat with men and women online.

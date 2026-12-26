@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Echoes of Barking
 authors:
 - Rubberwolf
@@ -13,6 +12,12 @@ tags:
 - cell
 - reluct-nc
 - X
+original_url: https://www.boundstories.net/storiesek/echoesofbarking.html
+categories:
+- Bound Stories
+date: 2009-08-29 00:00:00
+aliases:
+- /stories/1/01/01/echoes-of-barking/
 ---
 
 Emma arrived a half an hour early for the viewing.  It was always best to arrive before the client.  It also allowed her to make sure that everything was presentable and that there were no unexpected surprises, like burst pipes or collapsed plaster.  Although the property was maintained by an agency, it never hurt to check.

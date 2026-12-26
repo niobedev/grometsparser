@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'Bitgirl Part 2: Bitgirl'
 authors:
 - Jo
@@ -20,6 +19,12 @@ tags:
 - sex
 - cons
 - X
+original_url: https://grometsplaza.net/world/ponygirl/storiesad/bitgirl2.html
+categories:
+- Pony & Pet Girl
+date: 2011-10-22 00:00:00
+aliases:
+- /stories/1/01/01/bitgirl-part-2-bitgirl/
 ---
 
 (story continues from [**Bitgirl Part 1: Deerefield House**](bitgirl.html))

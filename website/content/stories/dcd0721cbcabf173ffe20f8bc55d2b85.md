@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Who Dares...?
 authors:
 - Greyrose
@@ -13,6 +12,9 @@ tags:
 - cons
 - X
 date: 2002-12-20 00:00:00
+original_url: https://www.latexstories.net/storiessz/who_dares.html
+categories:
+- Latex Stories
 ---
 
 Ann eased herself into the steaming hot bath,

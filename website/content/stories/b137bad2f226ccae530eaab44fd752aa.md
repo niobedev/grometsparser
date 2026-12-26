@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Field Survey
 authors:
 - Zack
@@ -10,6 +9,12 @@ tags:
 - slave
 - n-c
 - X
+original_url: https://www.boundstories.net/storiesek/field_survey01.html
+categories:
+- Bound Stories
+date: 2002-06-16 00:00:00
+aliases:
+- /stories/1/01/01/field-survey/
 ---
 
 \*

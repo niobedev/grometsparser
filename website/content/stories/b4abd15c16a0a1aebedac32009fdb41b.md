@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Distress Call
 authors:
 - Ralph
@@ -15,6 +14,9 @@ tags:
 - cons
 - X
 date: 2009-08-16 00:00:00
+original_url: https://www.selfbound.net/storiesad/distress_call.html
+categories:
+- Selfbound Stories
 ---
 
 Jeff got home from work on Tuesday evening, opened the apartment door, walked in and dropped his shopping bag on the couch.  It held 100 feet of rope and he was already excited just thinking about the possibilities of the evening.  He fixed some dinner and cleaned up, then set about getting things ready.

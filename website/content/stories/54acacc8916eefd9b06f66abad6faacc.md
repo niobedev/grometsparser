@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Too Clever By Half
 authors:
 - Guy le Bouc
@@ -22,6 +21,9 @@ tags:
 - cons
 - XX
 date: 2024-09-22 00:00:00
+original_url: https://www.boundstories.net/storiessz/too_clever_by_half.html
+categories:
+- Bound Stories
 ---
 
 # **Too Clever by Half**

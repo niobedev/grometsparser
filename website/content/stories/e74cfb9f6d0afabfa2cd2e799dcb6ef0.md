@@ -12,6 +12,8 @@ tags:
 - cons
 - X
 date: 2026-07-18 00:00:00
+categories:
+- Bound Stories
 ---
 
 #### Campus Canteen

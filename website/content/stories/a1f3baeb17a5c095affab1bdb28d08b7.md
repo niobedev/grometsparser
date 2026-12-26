@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Exit Interview
 authors:
 - Kitsune71
@@ -22,6 +21,9 @@ tags:
 - nc
 - XXX
 date: 2023-09-17 00:00:00
+original_url: https://www.boundstories.net/storiesek/the_exit_interview.html
+categories:
+- Bound Stories
 ---
 
 "Today was definitely not going like I'd hoped it would," I thought to myself as I left my boss's office.

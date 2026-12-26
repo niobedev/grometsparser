@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Sunday Morning Surprise
 authors:
 - Dil Apsus
@@ -15,6 +14,9 @@ tags:
 - cons
 - X
 date: 2012-10-14 00:00:00
+original_url: https://www.selfbound.net/storiessz/sundaymorningsurprise.html
+categories:
+- Selfbound Stories
 ---
 
 She awoke early, listening to him softly snore beside her. Memories of last night flooding through her mind ensuring no more sleep would come.

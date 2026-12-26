@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Garden Tub Bondage
 authors:
 - '"z"'
@@ -18,6 +17,9 @@ tags:
 - cons
 - X
 date: 2010-09-26 00:00:00
+original_url: https://www.boundstories.net/storiesek/gardentubbondage.html
+categories:
+- Bound Stories
 ---
 
 My partner and I are always looking for a new exciting way for me to be tied up, and some predictiment bondage in the tub seemed ideal. After all I have spent many hours in our garden tub with a vibe in-between my legs and wishing i was tied up so why not actually do it. I talked to my partner about this and she smiled and after voicing a few minor concerns agreed to tie me in a hogtie in our garden tub then go watch TV for a few hours.

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Lucky Fun Novelty Company
 authors:
 - Jo
@@ -17,6 +16,9 @@ tags:
 - cons
 - X
 date: 2011-11-14 00:00:00
+original_url: https://www.latexstories.net/storieslr/luckyfunnoveltycompany.html
+categories:
+- Latex Stories
 ---
 
 Mei spooned the last of the eggs into her mouth and took a sip of coffee. She refilled her cup, sat on the bed, and surveyed her world. The apartment was small, only one room with a tiny enclosure in the corner for the toilet and shower. She used the kitchen sink for everything. It wasn't much, but it was cheap and it allowed her to send money home to her parents.

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Pond
 authors:
 - Jo
@@ -17,6 +16,9 @@ tags:
 - cons
 - X
 date: 2011-11-09 00:00:00
+original_url: https://grometsplaza.net/world/buried/storieslr/the_pond.html
+categories:
+- Buried & Sinking
 ---
 
 I held the spoon up to Patti's lips. She slurped, swallowed.

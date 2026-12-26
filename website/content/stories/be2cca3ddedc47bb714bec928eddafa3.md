@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Snow Bound
 authors:
 - Jo
@@ -19,6 +18,9 @@ tags:
 - cons-reluct
 - X
 date: 2012-12-24 00:00:00
+original_url: https://www.selfbound.net/storiessz/snow_bound.html
+categories:
+- Selfbound Stories
 ---
 
 The blue marquis scrolled across the bottom of the TV screen. **Severe winter weather warning in effect until 6.a.m. for the following counties ...**

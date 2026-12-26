@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Absolute Trust
 authors:
 - Mistress Melinda
@@ -24,6 +23,9 @@ tags:
 - cons
 - X
 date: 2006-05-29 00:00:00
+original_url: https://www.selfbound.net/storiesad/absolute_trust.html
+categories:
+- Selfbound Stories
 ---
 
 Writer’s Note. I am a practicing Bondage Domina living in Brisbane, Australia. My adventures in Bondage Domination are recorded elsewhere

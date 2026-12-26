@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Stern Manor
 authors:
 - Rbbral
@@ -19,6 +18,10 @@ tags:
 - reluct
 - X
 date: 2007-06-14 00:00:00
+slug: stern-manor-ccda1b4a
+original_url: https://www.latexstories.net/storiessz/stern_manor3.html
+categories:
+- Latex Stories
 ---
 
 ### **Number 3**

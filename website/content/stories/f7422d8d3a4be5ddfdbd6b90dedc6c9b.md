@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Late Night Library Fantasy
 authors:
 - Miss Trussed
@@ -21,6 +20,12 @@ tags:
 - mast
 - cons-reluct
 - X
+original_url: https://www.boundstories.net/storieslr/latenightlibraryfantasy.html
+categories:
+- Bound Stories
+date: 2013-10-07 00:00:00
+aliases:
+- /stories/1/01/01/late-night-library-fantasy/
 ---
 
 ![](latenightlibraryfantasy/image001.jpg)

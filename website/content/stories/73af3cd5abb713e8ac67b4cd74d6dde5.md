@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'Installation 6: Puppet'
 authors:
 - Cdpx
@@ -13,6 +12,9 @@ tags:
 - cons
 - X
 date: 2008-12-02 00:00:00
+original_url: https://www.latexstories.net/storiesek/installation_puppet.html
+categories:
+- Latex Stories
 ---
 
 **Installation 6: Puppet**

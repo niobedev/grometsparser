@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Burglar
 authors:
 - Jo
@@ -16,6 +15,9 @@ tags:
 - cons
 - X
 date: 2012-08-07 00:00:00
+original_url: https://www.selfbound.net/storiesad/burglar.html
+categories:
+- Selfbound Stories
 ---
 
 Haley called out sick. She wasn't sick, but her car was acting up and she decided she needed a mental health day anyway. She drove to the shop, caught a cab back to her apartment. Inside she stripped and took a long hot shower. She shaved her legs, shaved her bush. Hairless, it was unbelievably sensitive down there and she felt a thrill of anticipation. In front of the mirror she ran the drier through her long blonde hair until it was dry. Normally she wouldn't do this, but she was stalling. She brushed her teeth - twice. She went to the kitchen and poured a glass of wine. She glanced at the clock: 8:30. (Hey. It's five o'clock somewhere.) She padded into the bedroom to make the preparations.

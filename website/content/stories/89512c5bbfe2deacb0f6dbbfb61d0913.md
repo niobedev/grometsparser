@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Vicky’s Mistake
 authors:
 - James Ellis
@@ -14,6 +13,9 @@ tags:
 - cons
 - X
 date: 2007-01-18 00:00:00
+original_url: https://www.selfbound.net/storiessz/vickis_mistake.html
+categories:
+- Selfbound Stories
 ---
 
 Vicky and I had been together for nine or ten months and we shared an interest in tight, inescapable bondage. As we both enjoyed being bound we had agreed set days as gaoler and prisoner. Vicky had been introduced to bondage by a previous boyfriend and had only ever been the helpless prisoner. I had to teach her how to cinch ropes and tie knots, so we used a lot of leather restraints and handcuffs. I had been practicing self bondage for years and had built up quite a collection of bondage gear and gags. Vicky jealously guarded ‘her’ days, and would not tie me on those days no matter how hard I pleaded. I on the other hand was delighted to truss her up while I took breaks on ‘my’ days. As Vicky worked she needed to keep up with the ‘soaps’ to maintain the office chit chat, so I often chair tied her in front of the TV with a posture collar and headphones to ensure she paid attention. This let me sneak off for short solo sessions without her knowing (or so I thought).

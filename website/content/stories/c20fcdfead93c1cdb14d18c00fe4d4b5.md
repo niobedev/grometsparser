@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Finishing School 7
 authors:
 - Rbbral
@@ -12,6 +11,13 @@ tags:
 - fem
 - cons
 - X
+original_url: https://www.latexstories.net/storiesek/finishing_school7.html
+categories:
+- Latex Stories
+date: 2006-01-01 00:00:00
+date_precision: year
+aliases:
+- /stories/1/01/01/finishing-school-7/
 ---
 
 **Part Seven**

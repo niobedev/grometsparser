@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: My Sealed Girlfriend
 authors:
 - Kinky in B
@@ -13,6 +12,9 @@ tags:
 - cons
 - X
 date: 2026-01-26 00:00:00
+original_url: https://grometsplaza.net/eroticstories/storieslr/my_sealed_girlfriend.html
+categories:
+- Erotic Stories
 ---
 
 #### Prologue

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: My Fantasy Come True
 authors:
 - Gromet
@@ -27,6 +26,9 @@ tags:
 - cons
 - X
 date: 2018-11-20 00:00:00
+original_url: https://www.devouredstories.net/storieslr/myfantasycometrue3.html
+categories:
+- Devoured Stories
 ---
 
 Story continued from [part two](myfantasycometrue2.html)

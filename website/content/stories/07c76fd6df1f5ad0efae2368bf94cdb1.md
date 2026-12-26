@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'Dream Weaver: A Week in Plastic'
 authors:
 - Shaded Sun
@@ -19,6 +18,12 @@ tags:
 - climax
 - cons
 - X
+original_url: https://www.dollstories.net/storiesad/dreamweaver01.html
+categories:
+- Doll Stories
+date: 2013-01-11 00:00:00
+aliases:
+- /stories/1/01/01/dream-weaver-a-week-in-plastic/
 ---
 
 **Dream Weaver: A Week in Plastic**

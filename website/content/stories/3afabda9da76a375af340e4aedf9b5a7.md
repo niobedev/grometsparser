@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Chloe
 authors:
 - MasterKGray
@@ -16,6 +15,9 @@ tags:
 - cons
 - X
 date: 2020-07-14 00:00:00
+original_url: https://www.boundstories.net/storiesad/chloe4.html
+categories:
+- Bound Stories
 ---
 
 Continues from [part three](chloe3.html)

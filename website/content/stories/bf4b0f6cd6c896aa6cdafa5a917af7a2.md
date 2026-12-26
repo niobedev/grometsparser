@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Detectives And The Dominatrix
 authors:
 - Rbbral
@@ -30,6 +29,9 @@ tags:
 - cons
 - X
 date: 2018-08-30 00:00:00
+original_url: https://www.latexstories.net/storiesad/detectivesandthedominatrix9.html
+categories:
+- Latex Stories
 ---
 
 Story continued from [part eight](detectivesandthedominatrix8.html)

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'Gai-Shift - Thermocline Chapter 1: Coming of the Norsewomen'
 authors:
 - Rohana
@@ -13,6 +12,12 @@ tags:
 - bagged
 - reluct
 - X
+original_url: https://www.boundstories.net/storiesek/gaishift_thermocline1.html
+categories:
+- Bound Stories
+date: 2011-12-20 00:00:00
+aliases:
+- /stories/1/01/01/gai-shift-thermocline-chapter-1-coming-of-the-norsewomen/
 ---
 
 To understand the Gai Shift & to review the characters in this story, check out this useful guide: **[Gai-Shift Encyclopedia of Knowledge](gai_shift.html)**_

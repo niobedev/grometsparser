@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Dungeon
 authors:
 - Claudia
@@ -14,6 +13,9 @@ tags:
 - cons
 - XX
 date: 2007-07-21 00:00:00
+original_url: https://www.selfbound.net/storiesad/claudias_dungeon.html
+categories:
+- Selfbound Stories
 ---
 
 I had read a story about a woman who bound herself including a hood that concealed her identity and then was carried helpless into a fetish club for anyone to use for the night.  This really turned me on, it excited me to the point of bliss.  You see, I know a couple who have a home out in the country and they converted their cellar into a fully equipped dungeon.  They are known for their play parties that occur maybe once a quarter.  With their help, I could be this woman and no one except them would know.

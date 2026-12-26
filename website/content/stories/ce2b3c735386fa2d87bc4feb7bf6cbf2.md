@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Natural Slave
 authors:
 - MasterKGray
@@ -29,6 +28,9 @@ tags:
 - reluct
 - XX
 date: 2020-06-14 00:00:00
+original_url: https://www.boundstories.net/storieslr/the_natural_slave4.html
+categories:
+- Bound Stories
 ---
 
 Continues from [chapter three](the_natural_slave3.html)

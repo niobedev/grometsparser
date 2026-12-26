@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Chair
 authors:
 - Jo
@@ -17,6 +16,9 @@ tags:
 - climax, cons-reluct
 - X
 date: 2012-09-01 00:00:00
+original_url: https://www.boundstories.net/storiesad/thechair.html
+categories:
+- Bound Stories
 ---
 
 The prisoner is nervous, fidgety. She glances at the man outside the cage. He looks down at her with a steady gaze. She looks at the guard. She's standing, arms crossed, with her back to the woman.

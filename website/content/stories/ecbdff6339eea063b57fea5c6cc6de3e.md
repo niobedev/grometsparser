@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Frustration
 authors:
 - Mikel
@@ -24,6 +23,9 @@ tags:
 - cons
 - X
 date: 2018-04-12 00:00:00
+original_url: https://www.selfbound.net/storiesek/frustration.html
+categories:
+- Selfbound Stories
 ---
 
 Lori had no idea that when Mark locked her in the leather chastity belt three days ago what frustration really was. Lori sat thinking about when she designed the belt and asked to have it made how delicious she had thought it would be to wear it. The idea of being locked in the thick leather unable to access her pussy for however long Mark decided to leave her in it was exciting. Now she sat wishing she had not thought of it as she strained against the extra wide belt that acted more like a corset than a belt. The strap that ran in between her legs pulling harder on her pussy making it ache not only to be touched but also was hurting her since she had cinched everything up too tight.

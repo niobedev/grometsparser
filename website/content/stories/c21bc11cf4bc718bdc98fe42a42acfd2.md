@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Manniquinization of Lindsey Stirling
 authors:
 - LatexSuperGirl
@@ -12,6 +11,9 @@ tags:
 - nc
 - XX
 date: 2020-01-12 00:00:00
+original_url: https://www.dollstories.net/storieslr/manniquinization_of_lindsey_stirling.html
+categories:
+- Doll Stories
 ---
 
 Lindsey Stirling had just landed San Francisco, totally exhausted and ready to get back home after a worldwide tour she had just completed. But first, she had to pick up something she had purchased on eBay, for whatever reason the seller had told her he wouldn’t ship it, so she would be required to personally pick it up. Considering how rare the violin he was selling was, Lindsey was more than willing to personally pick it up.

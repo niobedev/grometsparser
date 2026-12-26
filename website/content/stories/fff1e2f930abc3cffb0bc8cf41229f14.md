@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Fifty Litres
 authors:
 - Jeza
@@ -18,6 +17,9 @@ tags:
 - cons
 - X
 date: 2014-12-30 00:00:00
+original_url: https://www.selfbound.net/storiesek/fiftylitres.html
+categories:
+- Selfbound Stories
 ---
 
 I found the heavy duty white nylon container at an auction; it was approx. 50 litres 2ft in diameter and probably 3ft deep with two handles built into it on the top. On seeing it my thoughts instantly turned to self-bondage applications. At the bottom was a nylon tap. I waited impatiently at the auction for the container to come round; it went for only a few pounds, I paid for it and rushed it home.

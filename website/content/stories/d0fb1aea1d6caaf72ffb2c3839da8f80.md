@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Kitten
 authors:
 - Napoleon Leopold
@@ -22,6 +21,9 @@ tags:
 - cons-reluct
 - X
 date: 2014-06-30 00:00:00
+original_url: https://www.boundstories.net/storiesek/kitten.html
+categories:
+- Bound Stories
 ---
 
 The high school teen paused with her hand on the door knob before entering the unique shop. She had been here a week before with several of her girl friends as they spent the day walking, talking and shopping. One of them spotted the shop tucked down the alley way and the gaggle of girls walked in. They didn't spend more than five minutes in the shop after realizing what it sold and all had left giggling. But, the seventeen year old's eyes had widen after a few minutes of looking around at the wares and decided that she would come back when she was alone. Turning the knob she opened the door and entered.

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: New Year's Eve Gift
 authors:
 - Jon Deets
@@ -24,6 +23,9 @@ tags:
 - cons-reluct
 - X
 date: 2015-01-09 00:00:00
+original_url: https://www.boundstories.net/storieslr/newyearsevegift.html
+categories:
+- Bound Stories
 ---
 
 “I have a very special gift for you for New Year’s” my wife told me. “I will be yourslave for the evening: no-limits, no safe-word, just your absolute and complete slave.” “Are you sure?” I asked.“You realize we will be going out?” She shivered a bit, averted eye contact with me, and said “yes, I am sure.”

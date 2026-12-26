@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Danielle
 authors:
 - Anonymous
@@ -16,6 +15,10 @@ tags:
 - nc
 - XX
 date: 2005-10-19 00:00:00
+slug: danielle-6decb25b
+original_url: https://www.devouredstories.net/storiesad/danielle.html
+categories:
+- Devoured Stories
 ---
 
 As Danielle lead me to her dorm room, I was overcome with excitement.

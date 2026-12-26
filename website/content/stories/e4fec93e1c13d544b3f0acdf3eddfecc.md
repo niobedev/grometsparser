@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: First Session Nightmare
 authors:
 - SissyJayla
@@ -22,6 +21,9 @@ tags:
 - cons-nc
 - X
 date: 2018-12-16 00:00:00
+original_url: https://grometsplaza.net/world/tg/storiesek/firstsessionnightmare.html
+categories:
+- TG/CD Stories
 ---
 
 'Hi! I'm Jayla, a 20-something passable crossdresser looking for a fun night in bondage'. That's pretty much how I started most of the ads I posted on several online personals sites over the last couple years. Along with a photo of me dressed and all made up of course. And like most people on those sites I never actually carried through with going to meet up with anyone, because they were either too aggressive right off the bat or just didn't have the same interests.

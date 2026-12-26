@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Big Night
 authors:
 - Dana Sauter
@@ -12,6 +11,10 @@ tags:
 - cons
 - X
 date: 2001-09-12 00:00:00
+slug: the-big-night-ae70b7ba
+original_url: https://www.selfbound.net/storiesad/big_night.html
+categories:
+- Selfbound Stories
 ---
 
 It’s not often that I get the place to myself for a weekend. So when

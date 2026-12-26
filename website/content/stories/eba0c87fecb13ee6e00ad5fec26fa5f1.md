@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Mary Shelley's Monster
 authors:
 - Daviddrb6
@@ -17,6 +16,9 @@ tags:
 - nc
 - X
 date: 2012-01-19 00:00:00
+original_url: https://grometsplaza.net/world/machine/storieslr/maryshelleysmonster.html
+categories:
+- Machine
 ---
 
 Lake Diodati, Switzerland, June 1816

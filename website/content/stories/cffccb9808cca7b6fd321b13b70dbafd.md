@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Claudia’s Exquisite Death
 authors:
 - Michael Knight
@@ -17,6 +16,10 @@ tags:
 - futuristic
 - X
 date: 2002-06-25 00:00:00
+slug: claudias-exquisite-death-cffccb98
+original_url: https://www.latexstories.net/storiesad/claudias_exquisite_death.html
+categories:
+- Latex Stories
 ---
 
 Claudia sat back in her

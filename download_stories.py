@@ -5,6 +5,8 @@ import time
 import argparse
 import hashlib
 
+import http_client
+
 
 def url_to_filename(url):
     hash_obj = hashlib.md5(url.encode("utf-8"))
@@ -50,7 +52,7 @@ def download_stories(retry_failed=False):
         for i, (url, filename) in enumerate(to_process, 1):
             try:
                 print(f"[{i}/{total}] Downloading {url}...", end="\r", flush=True)
-                response = requests.get(url)
+                response = http_client.get(url)
 
                 if response.status_code == 404:
                     print(f"\n[404] {url} not found. Marking as failed.")

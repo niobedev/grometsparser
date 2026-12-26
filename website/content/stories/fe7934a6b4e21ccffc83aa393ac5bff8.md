@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: A Christmas Gift
 authors:
 - ZM
@@ -18,6 +17,9 @@ tags:
 - cons-reluct
 - X
 date: 2011-12-21 00:00:00
+original_url: https://www.latexstories.net/storiesad/christmas_gift.html
+categories:
+- Latex Stories
 ---
 
 It happened again, 3 more days until Christmas and Anita doesn´t have a gift for her boyfriend. She thought about it for weeks what is the right gift for him. Every year the same dilemma. Last year she had given him a voucher, which had not pleased him very much because it was very impersonal he thought. This year it had to be overwhelming, but Anita was late once again. So she is on the way to the city with an intent "Today I find something, I don´t go back home without something!"

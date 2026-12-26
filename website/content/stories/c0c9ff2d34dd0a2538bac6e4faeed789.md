@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Sara, Christina & Lynn
 authors:
 - Voodoo
@@ -15,6 +14,13 @@ tags:
 - chast
 - cons
 - X
+original_url: https://www.selfbound.net/storiessz/sara_christina_lynn1.html
+categories:
+- Selfbound Stories
+date: 2001-01-01 00:00:00
+date_precision: year
+aliases:
+- /stories/1/01/01/sara-christina-lynn/
 ---
 
 This story merges 'A Nice Surprise' 'Going Out' & 'Lottery'

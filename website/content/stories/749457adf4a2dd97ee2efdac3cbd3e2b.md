@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Lady Bella
 authors:
 - Worzel
@@ -19,6 +18,9 @@ tags:
 - nc
 - XX
 date: 2010-08-30 00:00:00
+original_url: https://www.latexstories.net/storieslr/ladybella.html
+categories:
+- Latex Stories
 ---
 
 The click clack of high heels could be heard as the maid walked into the Den, off the main hall. The maid, dressed, head to toe black latex stooped to offer the ladies their drinks. The ladies didn’t acknowledge the maid, but continued their conversation regardless. The ladies were sat on a half moon

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Bus Ride
 authors:
 - Riche
@@ -14,6 +13,9 @@ tags:
 - cons
 - X
 date: 2008-04-20 00:00:00
+original_url: https://www.selfbound.net/storiesad/busride.html
+categories:
+- Selfbound Stories
 ---
 
 My heart beat quickened as the bus pulled away for the final time before my stop. This journey had started three months ago when I began chatting on an internet site with a lady called Susan, she was really easy to talk to and for the first time in my life had confessed to another human being my love of cross-dressing and self bondage, she was extremely understanding and over months leading up to me being on this bus asked lots of questions and even offered advice on how to dress. She also told me that she had a secret desire to be dominant and the thought of having a man dressed as a woman bound for her pleasure turned her on.

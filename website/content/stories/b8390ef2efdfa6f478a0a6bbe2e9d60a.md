@@ -1,6 +1,5 @@
 ---
 original_url: https://www.maidbots.net/storieslr/maidbotinme4.html
-subcategory: Pony & Pet Girl
 title: The Maid-bot in Me
 authors:
 - Gromet
@@ -32,6 +31,9 @@ tags:
 - cons
 - X
 date: 2017-11-27 00:00:00
+slug: the-maid-bot-in-me-b8390ef2
+categories:
+- Maid-bot Stories
 ---
 
 sstory continued from [part three](maidbotinme3.html)

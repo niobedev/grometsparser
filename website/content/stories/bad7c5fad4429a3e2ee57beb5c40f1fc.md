@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Midnight
 authors:
 - sin_dy
@@ -12,6 +11,9 @@ tags:
 - cons
 - X
 date: 2007-05-28 00:00:00
+original_url: https://www.selfbound.net/storieslr/midnight.html
+categories:
+- Selfbound Stories
 ---
 
 By now I had experienced enough "selfbondage" to know what really feels

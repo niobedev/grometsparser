@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Fantastic Lava Cake
 authors:
 - Kristjan
@@ -24,6 +23,9 @@ tags:
 - cons
 - X
 date: 2018-12-10 00:00:00
+original_url: https://www.boundstories.net/storiesek/fantasticlavacake.html
+categories:
+- Bound Stories
 ---
 
 "I have heard you have a fantastic lava cake."

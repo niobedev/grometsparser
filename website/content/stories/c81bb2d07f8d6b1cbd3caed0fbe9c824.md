@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Package Deal
 authors:
 - The Sweet Count
@@ -21,6 +20,10 @@ tags:
 - cons
 - X
 date: 2004-03-01 00:00:00
+slug: package-deal-c81bb2d0
+original_url: https://www.packagedstories.net/storieslr/package_deal.html
+categories:
+- Packaged/Encasement
 ---
 
 “mmmmphh….mmmpphhh  MMmmmmPHHH!!”  Muffled grunts were all

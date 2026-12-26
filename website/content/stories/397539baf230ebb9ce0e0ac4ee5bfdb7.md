@@ -1,6 +1,5 @@
 ---
 original_url: https://grometsplaza.net/special/halloween22/the_party_bus.html
-subcategory: TG/CD Stories
 title: The Party Bus
 authors:
 - The Technician
@@ -20,6 +19,8 @@ tags:
 - cons
 - XX
 date: 2022-10-29 00:00:00
+categories:
+- Halloween Specials
 ---
 
 Darin groggily lifted his head and looked around him. “Whoa!” he said loudly. “I must have really gotten wasted at that Halloween party.” He quickly checked to make sure that his costume, a large cloth leaf, was still in place.

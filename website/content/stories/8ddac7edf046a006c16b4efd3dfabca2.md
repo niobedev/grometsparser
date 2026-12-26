@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Seige
 authors:
 - Jackie Rabbit
@@ -17,6 +16,9 @@ tags:
 - cons
 - X
 date: 2012-12-08 00:00:00
+original_url: https://grometsplaza.net/world/ponygirl/storiessz/siege.html
+categories:
+- Pony & Pet Girl
 ---
 
 I had been in command of the forward garrison for only the last few weeks, having been rushed in with the sudden demise of my predecessor, a man infamous for his maltreatment of the neighboring tribes women. I was a distant cousin to the ruling Duke and in this aged castle with my new young wife because nobody else wanted this remote posting. Indeed if he had cared more about the region he would have committed more resources to it's defense. The tribes in question obviously had a grievance with my predecessor and his men, and perhaps it was even justified, but their probing raids into the surrounding villages and the taking of some of the local women for their sport had to stop.

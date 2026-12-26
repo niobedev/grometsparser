@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Bodystocking
 authors:
 - William
@@ -11,6 +10,9 @@ tags:
 - cons
 - X
 date: 2017-05-06 00:00:00
+original_url: https://www.boundstories.net/storiesad/bodystocking.html
+categories:
+- Bound Stories
 ---
 
 Since having broken up with what was the most sensual woman I have ever

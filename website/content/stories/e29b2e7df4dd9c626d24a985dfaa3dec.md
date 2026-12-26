@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Janie
 authors:
 - The Storyteller
@@ -21,6 +20,9 @@ tags:
 - cons-reluct
 - X
 date: 2015-07-21 00:00:00
+original_url: https://www.selfbound.net/storiesek/janie.html
+categories:
+- Selfbound Stories
 ---
 
 I'm Jake. I'm 32, single, living in Lincoln, Nebraska. For as long as I can recall I've been interested in bound sexual play, tied up sex. In my relationships I've always been quick to ask about interest in bondage. Any relationship where my girlfriend didn't want to be tied didn't last long - on to the next girl. My bondage has always been agreed to, a consensual exchange of control. My ideal sweet spot is willing beforehand, nonconsensual/reluctant/forced during, happy & glowing after. I've had an interest in girls doing selfbondage, but until recently I'd only read stories about it.

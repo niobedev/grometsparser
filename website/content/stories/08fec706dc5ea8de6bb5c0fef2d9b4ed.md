@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Holiday Hogtie
 authors:
 - Wishful Husband
@@ -20,6 +19,9 @@ tags:
 - cons
 - X
 date: 2013-01-04 00:00:00
+original_url: https://www.selfbound.net/storiesek/holiday_hogtie.html
+categories:
+- Selfbound Stories
 ---
 
 Our traditional at home holiday plans had changed, and we were obligated to travel to my in-laws. My Husband and I were quite disappointed since our past Christmas were very enjoyable (see past stories). We decided we would exchange our gifts and have our own celebration when we returned.

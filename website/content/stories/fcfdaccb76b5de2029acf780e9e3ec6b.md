@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Machine Part 4
 authors:
 - Darkraptor1
@@ -17,6 +16,10 @@ tags:
 - cons
 - X
 date: 2005-08-06 00:00:00
+slug: the-machine-part-4-fcfdaccb
+original_url: https://www.mummified.net/storieslr/machine4.html
+categories:
+- Mummified
 ---
 
 It's probably a good idea to read

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'Erotic Disclosure Chapter 6: Decadence'
 authors:
 - Wiccedwoman
@@ -12,6 +11,12 @@ tags:
 - massage
 - cons
 - X
+original_url: https://grometsplaza.net/eroticstories/storiesek/erotic_disclosure6.html
+categories:
+- Erotic Stories
+date: 2006-11-08 00:00:00
+aliases:
+- /stories/1/01/01/erotic-disclosure-chapter-6-decadence/
 ---
 
 (story continues from [**Erotic Disclosure Chapter 5: Sexy Memories**](erotic_disclosure5.html))_

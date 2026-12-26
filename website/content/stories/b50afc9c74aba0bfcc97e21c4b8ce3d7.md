@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Latex and Chains
 authors:
 - Mikel
@@ -20,6 +19,9 @@ tags:
 - cons
 - X
 date: 2015-03-08 00:00:00
+original_url: https://www.latexstories.net/storieslr/latexandchains.html
+categories:
+- Latex Stories
 ---
 
 (This story is dedicated to one of the most beautiful bondage models I have ever seen and the first bondage beauty I ever watched, I would like to thank her for her performances, her exquisite body and dedication to the positions she allowed herself to be put into, Thanks “Brandy” )

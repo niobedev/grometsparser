@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Rubber Fairy Tale
 authors:
 - Darqside
@@ -12,6 +11,9 @@ tags:
 - cons-nc
 - X
 date: 2007-03-27 00:00:00
+original_url: https://www.latexstories.net/storieslr/rubber_fairy_tale.html
+categories:
+- Latex Stories
 ---
 
 There is an old legend that spans the fabric of time itself, well not really that old actually, but it will be around for a long time at the very least.

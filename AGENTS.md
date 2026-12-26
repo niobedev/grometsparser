@@ -60,6 +60,7 @@ sync.py               # Full sync script (all story sites)
 quick_sync.py         # Quick sync script (Updates section only)
 convert_to_markdown.py # Bridge: raw data → Hugo format
 download_stories.py   # Scraping engine with 404 tracking
+repair_stories.py    # Backfills missing URLs/categories/dates/slugs on converted stories (re-runnable)
 extract_urls.py      # URL discovery (not in Makefile - run manually)
 story_urls.json       # Story URL database (committed)
 failed_urls.json     # Tracks 404s to avoid redundant requests

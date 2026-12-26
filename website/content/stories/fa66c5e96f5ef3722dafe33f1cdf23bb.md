@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Rack
 authors:
 - Cynthia Trusscot
@@ -15,6 +14,9 @@ tags:
 - cons
 - X
 date: 2008-06-25 00:00:00
+original_url: https://grometsplaza.net/world/tg/storieslr/therack.html
+categories:
+- TG/CD Stories
 ---
 
 I am a transvestite who enjoys BDSM.  Many years ago, I built an automatic rack for self torment.  The device consisted of a 1 x 10 inch plank, nine feet long, that was supported by bookshelves along one wall of my apartment.  At the foot end a piece of one by three pine was bolted to the plank longwise, set on edge.  I cut notches in this piece about 1-1/2 inches deep.  It looked somewhat like a sawblade parallel to the plank.

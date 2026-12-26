@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Angie’s Fix
 authors:
 - Master Ties
@@ -15,6 +14,9 @@ tags:
 - cons
 - X
 date: 2010-04-29 00:00:00
+original_url: https://www.selfbound.net/storiesad/angies_fix.html
+categories:
+- Selfbound Stories
 ---
 
 Angie was in a serious fix, and she knew there was nothing she was going to be able to do about it until she was caught. She didn’t want to be found in her current condition but she had to figure a way out of her current situation and the only way was to have someone help her get loose.

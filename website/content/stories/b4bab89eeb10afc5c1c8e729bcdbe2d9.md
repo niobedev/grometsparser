@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Trainer
 authors:
 - Captain Lance
@@ -15,6 +14,9 @@ tags:
 - cons
 - X
 date: 2010-09-04 00:00:00
+original_url: https://www.boundstories.net/storiessz/trainer.html
+categories:
+- Bound Stories
 ---
 
 Saturday started as always, a regular day of house work and yard stuff, got the pool cover off and the pumps started for the season as well. Bobbi-jo was very helpful, and cooperative in the yard, as always. Both of us knowing about the ensuing night, we elected to break early to give her time to rest and get ready. About 4pm she took her shower, and then went out to get her nails done, and her hair trimmed.  I never understood the statement that a girl was ‘just getting the ends cut’.

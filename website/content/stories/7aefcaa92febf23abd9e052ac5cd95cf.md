@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'Widow, Corset, Ropes, Submission Part 4: Vibrators from Heaven and Hell'
 authors:
 - Margaret M
@@ -20,6 +19,12 @@ tags:
 - 'true'
 - cons
 - X
+original_url: https://www.boundstories.net/storiessz/widowcorsetropessubmission4.html
+categories:
+- Bound Stories
+date: 2012-04-15 00:00:00
+aliases:
+- /stories/1/01/01/widow-corset-ropes-submission-part-4-vibrators-from-heaven-and-hell/
 ---
 
 (story continues from [**Widow, Corset, Ropes, Submission Part 3: Waist Knot Want Knot**](widowcorsetropessubmission3.html))

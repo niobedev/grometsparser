@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Bronze Horse 9
 authors:
 - Jar
@@ -18,6 +17,12 @@ tags:
 - climax
 - cons
 - X
+original_url: https://grometsplaza.net/world/ponygirl/storiesad/bronzehorse9.html
+categories:
+- Pony & Pet Girl
+date: 2011-05-04 00:00:00
+aliases:
+- /stories/1/01/01/the-bronze-horse-9/
 ---
 
 (story continues from [**The Bronze Horse 8**](bronzehorse8.html))

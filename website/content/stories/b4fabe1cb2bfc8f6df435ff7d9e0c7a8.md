@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Hole in my Bag
 authors:
 - Thomas Denny
@@ -11,6 +10,13 @@ tags:
 - stuck
 - cons
 - X
+original_url: https://www.selfbound.net/storiesek/hole_bag.html
+categories:
+- Selfbound Stories
+date: 2001-01-01 00:00:00
+date_precision: year
+aliases:
+- /stories/1/01/01/hole-in-my-bag/
 ---
 
 Nothing to do tonight. I've been divorced so

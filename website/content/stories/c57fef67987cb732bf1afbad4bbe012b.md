@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'Alice & Amanda 2: Living Together'
 authors:
 - Alina Aamu
@@ -11,6 +10,12 @@ tags:
 - oral
 - cons
 - X
+original_url: https://www.boundstories.net/storiesad/alice_amanda2.html
+categories:
+- Bound Stories
+date: 2008-06-11 00:00:00
+aliases:
+- /stories/1/01/01/alice-amanda-2-living-together/
 ---
 
 (story continues from [**Alice & Amanda 1: The First Night**](alice_amanda.html))_

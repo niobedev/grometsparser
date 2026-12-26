@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Automart
 authors:
 - 64Fordman
@@ -20,6 +19,9 @@ tags:
 - nc
 - x
 date: 2017-01-29 00:00:00
+original_url: https://grometsplaza.net/world/machine/storiesad/automart.html
+categories:
+- Machine
 ---
 
 Note: This very short story was inspired by the Dec. 6, 2016 New York Post.

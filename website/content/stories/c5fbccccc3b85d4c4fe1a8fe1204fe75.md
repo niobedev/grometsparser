@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'Helen''s Journey 2: Therapy Begins'
 authors:
 - Lobo De La Sombra
@@ -16,6 +15,12 @@ tags:
 - nosex
 - cons
 - X
+original_url: https://www.boundstories.net/storiesek/helensjourney2.html
+categories:
+- Bound Stories
+date: 2012-10-08 00:00:00
+aliases:
+- /stories/1/01/01/helens-journey-2-therapy-begins/
 ---
 
 (story continues from [**Helen's Journey**](helensjourney.html))

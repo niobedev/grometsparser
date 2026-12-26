@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Choker
 authors:
 - Baubleheadz
@@ -26,6 +25,9 @@ tags:
 - cons
 - X
 date: 2008-09-13 00:00:00
+original_url: https://grometsplaza.net/eroticstories/storiesad/choker.html
+categories:
+- Erotic Stories
 ---
 
 I heard my husband Ron come home from his trip to the strip bar. I had sent him there alone as a birthday present. I knew it was him because he was whistling a happy song as he came in and walked up behind me while I prepared some potatoes over the sink. I felt him press his chest into my back and I could feel his raging hardon pressing into my lower back.  As my husband reached around my neck I could feel something silky soft being placed on me as a “snap” sound resounded from the clasp of whatever he had just placed on me.

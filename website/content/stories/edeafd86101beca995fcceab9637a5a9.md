@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Payback on the Thirteenth Floor
 authors:
 - Teann Daorsa
@@ -25,6 +24,9 @@ tags:
 - cons-reluct
 - X
 date: 2013-01-04 00:00:00
+original_url: https://www.selfbound.net/storieslr/paybackonthethirteenthfloor.html
+categories:
+- Selfbound Stories
 ---
 
 "It's been way too long my old friend," thought Alan, as he caressed the padded steel frame. It had been more than a month since he had been able to find time for a session. A combination of awkwardly timed shifts behind the hotel bar, and the hectic work leaving him over-tired meant that indulging his own passions was the last thing on his mind. After a while though, the itch to tie himself up became impossible to ignore.

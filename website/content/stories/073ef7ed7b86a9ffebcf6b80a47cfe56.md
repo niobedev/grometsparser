@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Quickie
 authors:
 - Sandra Steeple-Langford
@@ -12,6 +11,9 @@ tags:
 - nc
 - X
 date: 2019-11-06 00:00:00
+original_url: https://grometsplaza.net/world/tg/storieslr/the_quickie.html
+categories:
+- TG/CD Stories
 ---
 
 It has been wonderful to have been able to wear a bikini on holiday for the first time this year. I have been alone in the South of France for almost a week and it has been heaven to have been free of all constraints and able to be a true holiday girl.

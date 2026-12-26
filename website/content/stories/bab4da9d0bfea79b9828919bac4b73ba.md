@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Rubbercat Tails
 authors:
 - Tigerstretch
@@ -19,6 +18,9 @@ tags:
 - cons
 - X
 date: 2020-11-21 00:00:00
+original_url: https://grometsplaza.net/world/ponygirl/storieslr/rubbercat_tails5.html
+categories:
+- Pony & Pet Girl
 ---
 
 Continues from [chapter four](rubbercat_tails4.html)

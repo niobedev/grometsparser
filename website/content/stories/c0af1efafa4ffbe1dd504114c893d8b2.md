@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Caught Crossdresser
 authors:
 - Amber
@@ -14,6 +13,12 @@ tags:
 - toys
 - cons-reluct
 - X
+original_url: https://grometsplaza.net/world/tg/storiesad/caught_crossdresser.html
+categories:
+- TG/CD Stories
+date: 2001-10-26 00:00:00
+aliases:
+- /stories/1/01/01/caught-crossdresser/
 ---
 
 This story contains accounts of bondage, crossdressing and humiliation. If this offends you please read no further.

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Bound for Discovery
 authors:
 - SnarkyJean
@@ -12,6 +11,9 @@ tags:
 - cons
 - X
 date: 2009-08-18 00:00:00
+original_url: https://www.boundstories.net/storiesad/boundfordiscovery.html
+categories:
+- Bound Stories
 ---
 
 **Discovering: Part 1**

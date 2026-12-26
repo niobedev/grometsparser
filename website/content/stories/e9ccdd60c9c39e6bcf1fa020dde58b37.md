@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'Gai Shift - Pit 7: Evaluation'
 authors:
 - Rohana
@@ -12,6 +11,12 @@ tags:
 - kidnap
 - cons-nc
 - X
+original_url: https://www.boundstories.net/storiesek/gaishift_pit7.html
+categories:
+- Bound Stories
+date: 2010-01-05 00:00:00
+aliases:
+- /stories/1/01/01/gai-shift-pit-7-evaluation/
 ---
 
 (story continues from [**Gai Shift - Pit 6: The Mission**](gaishift_pit6.html))_

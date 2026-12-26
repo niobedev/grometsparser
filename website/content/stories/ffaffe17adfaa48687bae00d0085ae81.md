@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'The Process 8.1: Changes'
 authors:
 - Tit for Tat
@@ -29,6 +28,9 @@ tags:
 - cons
 - X
 date: 2015-07-29 00:00:00
+original_url: https://www.dollstories.net/storieslr/process81.html
+categories:
+- Doll Stories
 ---
 
 (story continues from [**The Process 7.1: Nanny & the Suit**](process71.html))

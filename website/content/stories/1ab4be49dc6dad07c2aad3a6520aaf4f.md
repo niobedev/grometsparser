@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Fembug
 authors:
 - Jackie Rabbit
@@ -15,6 +14,9 @@ tags:
 - reluct
 - X
 date: 2021-06-04 00:00:00
+original_url: https://grometsplaza.net/world/tg/storiesek/fembug.html
+categories:
+- TG/CD Stories
 ---
 
 …"Is there nothing you can do?" I remember asking my doctor, my softer and higher voice even sounding desperate to me, just as it likely did to her I'm sure. I had been on safari when the little tick-like bug had initially bitten me, that little monster tiny, barely a millimeter in length, before of course it had gorged itself on my blood. It's little pink body - yes, the thing was actually pink, proving once and for all that nature does in fact have a sense of humor - then expanded, much like a North American tick does. This wasn't some perverse version of Lymes Disease though, easily treated with a host of antibiotics if caught early.
