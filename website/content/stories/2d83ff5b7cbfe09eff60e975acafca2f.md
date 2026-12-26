@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Web They Weaved
 authors:
 - TS Fesseln
@@ -20,6 +19,9 @@ tags:
 - tease
 - cons-reluct
 - X
+original_url: https://www.selfbound.net/storiessz/web_they_weaved.html
+categories:
+- Selfbound Stories
 ---
 
 Helen felt as if there was a storm of butterflies

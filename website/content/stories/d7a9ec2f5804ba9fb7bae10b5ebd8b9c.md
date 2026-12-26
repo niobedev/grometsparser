@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Eisanna's Fantasy
 authors:
 - Eisanna Maria
@@ -23,6 +22,9 @@ tags:
 - cons-nc
 - XXX
 date: 2007-02-22 00:00:00
+original_url: https://www.latexstories.net/storiesek/eisannas_fantasy.html
+categories:
+- Latex Stories
 ---
 
 Eisanna Maria:

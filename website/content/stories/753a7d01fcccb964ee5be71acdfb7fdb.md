@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Captured Escort 6
 authors:
 - Sophia Usher
@@ -18,6 +17,12 @@ tags:
 - anal
 - nc-reluct
 - X
+original_url: https://grometsplaza.net/world/tg/storiesad/captured_escort6.html
+categories:
+- TG/CD Stories
+date: 2011-07-09 00:00:00
+aliases:
+- /stories/1/01/01/captured-escort-6/
 ---
 
 (story continues from [**Captured Escort 5**](captured_escort5.html))_

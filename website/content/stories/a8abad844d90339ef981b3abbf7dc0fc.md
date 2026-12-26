@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Vengeful Spirits
 authors:
 - Ranger
@@ -13,6 +12,12 @@ tags:
 - chain
 - nc
 - X
+original_url: https://www.boundstories.net/storiessz/vengeful_spirits.html
+categories:
+- Bound Stories
+date: 2001-05-28 00:00:00
+aliases:
+- /stories/1/01/01/vengeful-spirits/
 ---
 
 The powerful private women club simply called Harmony Association had

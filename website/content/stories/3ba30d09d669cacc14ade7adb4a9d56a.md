@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Kittin’s Selfbondage Story 3
 authors:
 - Kittin
@@ -18,6 +17,9 @@ tags:
 - cons
 - X
 date: 2002-05-22 00:00:00
+original_url: https://www.selfbound.net/storiesek/kittins_sb_story3.html
+categories:
+- Selfbound Stories
 ---
 
 continued from [part two](kittins_sb_story2.html)

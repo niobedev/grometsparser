@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'Gai-Shift - Oasis Chapter 2: Carin the Flower Vitch'
 authors:
 - Rohana
@@ -19,6 +18,12 @@ tags:
 - climax
 - reluct
 - X
+original_url: https://www.boundstories.net/storiesek/gaishift_oasis2.html
+categories:
+- Bound Stories
+date: 2012-03-01 00:00:00
+aliases:
+- /stories/1/01/01/gai-shift-oasis-chapter-2-carin-the-flower-vitch/
 ---
 
 (story continues from [**Gai-Shift - Oasis Chapter 1: Kate out of the Frying Pan...**](gaishift_oasis1.html))_

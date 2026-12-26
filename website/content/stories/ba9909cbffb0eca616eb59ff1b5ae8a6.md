@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Fascinating
 authors:
 - Mikel
@@ -18,6 +17,9 @@ tags:
 - cons
 - X
 date: 2022-05-06 00:00:00
+original_url: https://www.boundstories.net/storiesek/fascinating.html
+categories:
+- Bound Stories
 ---
 
 They had been chatting online for months moving to include phone calls and texting, always sharing their fetish and bondage themed ideas with each other. James had broken down and told Linda about his recent experimentation with self-chastity and waited anxiously for her response. Immediately she responded by how great she thought it was thanking him for sharing his secret with her. They chatted regularly about his growing fascination with chastity with her doing research on her own and asking many questions when they talked.

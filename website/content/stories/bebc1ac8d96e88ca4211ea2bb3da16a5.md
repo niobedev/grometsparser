@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'Special Delivery 7: Playing Doctor And Patient'
 authors:
 - rbbral
@@ -18,6 +17,9 @@ tags:
 - cons-reluct
 - X
 date: 2006-03-09 00:00:00
+original_url: https://www.latexstories.net/storiessz/special_delivery7.html
+categories:
+- Latex Stories
 ---
 
 continued from [part 6](special_delivery6.html)

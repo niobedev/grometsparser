@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Claudia’s Adventures
 authors:
 - Claudia
@@ -11,6 +10,9 @@ tags:
 - cons
 - X
 date: 2006-09-18 00:00:00
+original_url: https://www.selfbound.net/storiesad/claudias_adventures.html
+categories:
+- Selfbound Stories
 ---
 
 I don't really know where to start. 

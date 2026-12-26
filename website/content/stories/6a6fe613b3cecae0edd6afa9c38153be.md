@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Living Their Fantasies in Paris
 authors:
 - CoreDump
@@ -18,6 +17,9 @@ tags:
 - permanent
 - X
 date: 2019-11-14 00:00:00
+original_url: https://www.latexstories.net/storieslr/living_their_fantasies_in_paris08.html
+categories:
+- Latex Stories
 ---
 
 Continues from [part seven](living_their_fantasies_in_paris07.html)

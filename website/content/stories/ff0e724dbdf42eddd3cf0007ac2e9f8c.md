@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Sara Kidnapped
 authors:
 - Sarablade1967
@@ -12,6 +11,9 @@ tags:
 - nc
 - X
 date: 2007-01-30 00:00:00
+original_url: https://www.mummified.net/storiessz/sara_kidnapped.html
+categories:
+- Mummified
 ---
 
 It was late and I seemed to be the last person in the shopping mall.

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Moroccan Vacation
 authors:
 - TagsAPoppin
@@ -18,6 +17,9 @@ tags:
 - cons
 - XX
 date: 2026-04-05 00:00:00
+original_url: https://www.boundstories.net/storieslr/moroccan_vacation.html
+categories:
+- Bound Stories
 ---
 
 Fantasies cannot simply be dismissed. They exist and form one of the pillars of a person’s psyche. Jill was a woman who desperately yearned to experience the thrill of being a sex slave. She had heard stories of foreign countries where sex slavery was legal, and she longed to experience that freedom for herself. Her fantasies took in the stories she found and they backstopped her fantasies and desires. It became a need, not just a desire to experience sex l submission to the level a sex slave knows.

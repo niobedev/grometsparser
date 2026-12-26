@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Summer Project 25
 authors:
 - T S Fesseln
@@ -21,6 +20,9 @@ tags:
 - sex
 - cons X
 date: 2011-02-01 00:00:00
+original_url: https://www.boundstories.net/storiessz/summer_project25.html
+categories:
+- Bound Stories
 ---
 
 (story continues from [**The Summer Project 24**](summer_project24.html))_

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: A Different Winter-Walk
 authors:
 - Hartie
@@ -16,6 +15,9 @@ tags:
 - cons
 - X
 date: 2009-11-07 00:00:00
+original_url: https://www.boundstories.net/storiesad/different_winterwalk.html
+categories:
+- Bound Stories
 ---
 
 A little Background to this Story that really happened last Winter 2008/2009

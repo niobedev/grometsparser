@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: My Story
 authors:
 - Jennifer Wilson
@@ -21,6 +20,9 @@ tags:
 - cons
 - X
 date: 2014-05-16 00:00:00
+original_url: https://www.latexstories.net/storieslr/mystory.html
+categories:
+- Latex Stories
 ---
 
 This story is a result of Jon, who commented on one of my fiction stories and asked me how I became a latex / PVC fetish.

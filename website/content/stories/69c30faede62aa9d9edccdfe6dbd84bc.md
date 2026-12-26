@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Three Steps
 authors:
 - Dark Marcy
@@ -20,6 +19,10 @@ tags:
 - cons
 - X
 slug: three-steps-69c30fae
+original_url: https://www.boundstories.net/storiessz/three_steps.html
+categories:
+- Bound Stories
+date: 2002-08-05 00:00:00
 ---
 
 **Part One**

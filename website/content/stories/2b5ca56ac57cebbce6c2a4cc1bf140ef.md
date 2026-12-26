@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: My Favourite Outfit
 authors:
 - Tightlatextights
@@ -23,6 +22,9 @@ tags:
 - cons
 - X
 date: 2015-04-17 00:00:00
+original_url: https://grometsplaza.net/world/tg/storieslr/myfavouriteoutfit.html
+categories:
+- TG/CD Stories
 ---
 
 My wife is a perfectionist, and if she does something she does it properly

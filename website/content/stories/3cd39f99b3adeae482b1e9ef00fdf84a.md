@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Judith's Wetpack
 authors:
 - Mr Spraycan
@@ -21,6 +20,9 @@ tags:
 - cons
 - XX
 date: 2001-05-18 00:00:00
+original_url: https://www.mummified.net/storiesek/judith.html
+categories:
+- Mummified
 ---
 
 "Are you sure she's ready for this?" Dr. Fraunhoffer

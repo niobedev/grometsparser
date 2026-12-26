@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Harry's Big Mistake
 authors:
 - MrSmooth
@@ -22,6 +21,9 @@ tags:
 - cons-reluct
 - XX
 date: 2014-02-26 00:00:00
+original_url: https://www.boundstories.net/storiesek/harrysbigmistake.html
+categories:
+- Bound Stories
 ---
 
 As a life long opportunist, cat burglar and general thief, Harry finally met his match one night. He was out late as usual prowling and decided to climb into an open sash window on the rear of the first floor of a large detached Victorian house set on the outskirts of his home city of Manchester. He had noticed when passing by at night that there were rarely any lights left on, or even cars parked in the private drive so Harry entered the property believing there was no one around as the lights were out as usual. The alarm casing was a dummy because he knew what to spot and it looked as if there might be something of value that he could maybe shift to his fence later on. He even found a useful ladder stashed down the side of the garden shed and was soon inside.

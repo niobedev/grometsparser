@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Just Punishment
 authors:
 - Restricted
@@ -19,6 +18,9 @@ tags:
 - reluct-cons
 - X
 date: 2006-06-27 00:00:00
+original_url: https://www.mummified.net/storiesek/just_punishment.html
+categories:
+- Mummified
 ---
 
 Mary Brown stood there naked thinking of how she had got into this position. She was a hard working girl from a middle class family who had decided to go to college. All the other girls were from rather richer families than her and they did not have to work to pay their way. Not like Mary who had to work all the hours she could to repay the student loan. Mary did not have any friends. She was not that popular with the boys who she thought would hang around anything in a skirt.

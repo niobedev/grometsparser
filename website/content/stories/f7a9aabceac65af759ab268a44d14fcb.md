@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Rocky Road to Ruin
 authors:
 - Rubberwolf
@@ -13,6 +12,9 @@ tags:
 - nc
 - XX
 date: 2005-04-10 00:00:00
+original_url: https://www.latexstories.net/storieslr/rocky_road_to_ruin.html
+categories:
+- Latex Stories
 ---
 
 **Foreword**

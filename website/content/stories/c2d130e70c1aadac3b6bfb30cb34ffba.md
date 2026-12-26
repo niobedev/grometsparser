@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Real Bondage For Anne!
 authors:
 - OkmrocksU
@@ -13,6 +12,12 @@ tags:
 - sex
 - cons
 - X
+original_url: https://www.boundstories.net/storieslr/realbondageforanne.html
+categories:
+- Bound Stories
+date: 2010-04-16 00:00:00
+aliases:
+- /stories/1/01/01/real-bondage-for-anne/
 ---
 
 Authors note; Though the characters in this story are real people, this story is pure fiction and never really took place.  I wrote this story especially for my friend Anne Woolsey, who is also an excellent fetish writer in her own right!  You can find some of her stories right here on Gromets Plaza.  I would also like to give a special thanks to KobeLee for allowing me to use her as a character in this story. You can find Kobe at her home page, [www.kobelee.com](http://www.kobelee.com/)  There, you will find links to her other modeling sites too, including her profile and lots of nice pics!

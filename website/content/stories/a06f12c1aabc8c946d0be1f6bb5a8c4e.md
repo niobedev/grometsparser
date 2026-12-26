@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'Tales from the Dolly Shoppe: The Perfect Gift'
 authors:
 - URN My Power
@@ -16,6 +15,9 @@ tags:
 - cons
 - X
 date: 2010-03-12 00:00:00
+original_url: https://www.dollstories.net/storiessz/tds_perfectgift.html
+categories:
+- Doll Stories
 ---
 
 Sylvia walked out of the toy store with a frustrated frown. Her friend, Clay, already had all the female action figures she'd been able to find, and this was the fifth mall she'd tried. Marvel, DC, anime, video games, obscure TV show tie-ins; if it existed and had action figures to go with it, chances were he had it. He even had a small display of gifts others had given him which he used to illustrate the difference between dolls and action figures.

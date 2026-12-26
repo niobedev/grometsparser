@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Reinvention of the Masked Man 3
 authors:
 - Lady Tressa
@@ -26,6 +25,9 @@ tags:
 - cons-nc
 - XXX
 date: 2017-02-18 00:00:00
+original_url: https://www.boundstories.net/storieslr/reinventionofthemaskedman3.html
+categories:
+- Bound Stories
 ---
 
 (story continues from [**The Reinvention of the Masked Man 2**](reinventionofthemaskedman2.html))

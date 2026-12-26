@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Birthday Surprise
 authors:
 - Gromet
@@ -23,6 +22,9 @@ tags:
 - cons-nc
 - X
 date: 2003-10-30 00:00:00
+original_url: https://www.selfbound.net/storiesad/birthdaysurprise.html
+categories:
+- Selfbound Stories
 ---
 
 It was my boyfriend's birthday and for a special

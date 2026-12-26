@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: To Do List
 authors:
 - lizsubintampa
@@ -24,6 +23,12 @@ tags:
 - sex
 - cons
 - XX
+original_url: https://www.boundstories.net/storiessz/to_do_list2.html
+categories:
+- Bound Stories
+date: 2022-01-16 00:00:00
+aliases:
+- /stories/1/01/01/to-do-list/
 ---
 
 ### Part 2

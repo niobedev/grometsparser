@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Check Please
 authors:
 - Painter
@@ -12,6 +11,9 @@ tags:
 - blackmail
 - cons-reluct
 - X
+original_url: https://www.boundstories.net/storiesad/check_please.html
+categories:
+- Bound Stories
 ---
 
 I had been stuck in a loveless marriage for about 10 years. Loveless is too nice of a description. We pretty much hated each other and only stayed together for the kids.

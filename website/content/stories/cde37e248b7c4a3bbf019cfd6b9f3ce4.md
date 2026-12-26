@@ -1,6 +1,5 @@
 ---
 original_url: https://www.boundstories.net/storiesek/intruder_technician.html
-subcategory: Bound Stories
 title: Intruder
 authors:
 - The Technician
@@ -26,6 +25,8 @@ tags:
 - cons-reluct
 - XX
 date: 2018-11-04 00:00:00
+categories:
+- Bound Stories
 ---
 
 SciFi, Alien, BDSM, M/F, Spanking, Bullwhip, Oral, Anal

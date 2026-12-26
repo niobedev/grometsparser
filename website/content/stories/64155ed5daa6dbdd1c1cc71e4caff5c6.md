@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: A Night I Won't Soon Forget
 authors:
 - Desolate Mistral
@@ -20,6 +19,12 @@ tags:
 - climax
 - cons
 - X
+original_url: https://www.trashcanstories.net/storieslr/nightiwontsoonforget.html
+categories:
+- Trashcan Stories
+date: 2015-10-21 00:00:00
+aliases:
+- /stories/1/01/01/a-night-i-wont-soon-forget/
 ---
 
 It had been a long week of work. I had barely had a moment to myself, let alone any time for my wife Jen since my company picked up a new account the week before. I was working 18 hour days which left me just enough time to get home, eat and get a few hours of sleep before getting back up and heading back in.

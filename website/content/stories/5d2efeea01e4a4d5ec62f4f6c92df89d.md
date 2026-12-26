@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: After Party
 authors:
 - Nathan Black
@@ -17,6 +16,9 @@ tags:
 - cons
 - X
 date: 2015-02-04 00:00:00
+original_url: https://grometsplaza.net/eroticstories/storiesad/afterparty.html
+categories:
+- Erotic Stories
 ---
 
 For the first time that night I really looked at her. She and I had been together all evening, but I hadn't quite looked at her. Oh, I knew that she was wearing a blue silk blouse and a knee-length black skirt with black stockings and gold jewelry at her wrist and throat. I knew that her hair was pulled back in a tail and was reddish-brown and as lovely as always.

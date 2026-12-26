@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Captured and Tortured
 authors:
 - gopi
@@ -10,6 +9,9 @@ tags:
 - n-c
 - XX
 date: 2002-10-07 00:00:00
+original_url: https://www.boundstories.net/storiesad/captured_and_tortured.html
+categories:
+- Bound Stories
 ---
 
 8

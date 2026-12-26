@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Rubber Hell
 authors:
 - 'M88 3: Why'
@@ -25,6 +24,9 @@ tags:
 - cons-nc
 - XX
 date: 2014-07-24 00:00:00
+original_url: https://www.latexstories.net/storieslr/rubberhell3.html
+categories:
+- Latex Stories
 ---
 
 story continued from [part two](rubberhell2.html)

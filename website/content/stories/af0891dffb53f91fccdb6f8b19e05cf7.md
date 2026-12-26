@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Post
 authors:
 - Techster & Techie
@@ -11,6 +10,9 @@ tags:
 - cons
 - X
 date: 2006-06-07 00:00:00
+original_url: https://www.selfbound.net/storieslr/the_post.html
+categories:
+- Selfbound Stories
 ---
 
 My husband, Techster, has always prided himself on his ways to develop

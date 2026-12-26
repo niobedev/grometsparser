@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Xi - The Locked Box
 authors:
 - Nerbus
@@ -9,6 +8,9 @@ tags:
 - cons
 - X
 date: 2003-10-27 00:00:00
+original_url: https://www.selfbound.net/storiessz/xi.html
+categories:
+- Selfbound Stories
 ---
 
 **Chapter 1 - The Locked Box**

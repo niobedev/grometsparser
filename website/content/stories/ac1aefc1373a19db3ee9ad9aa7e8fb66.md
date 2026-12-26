@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Chance Encounter
 authors:
 - Ben Keete
@@ -19,6 +18,9 @@ tags:
 - reluct
 - X
 date: 2020-02-06 00:00:00
+original_url: https://www.selfbound.net/storiesad/chance_encounter.html
+categories:
+- Selfbound Stories
 ---
 
 ### Chapter 1: Meeting In the Park

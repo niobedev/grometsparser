@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'Home Invasion 4: Death & the Rat'
 authors:
 - Carnaj
@@ -17,6 +16,12 @@ tags:
 - death
 - cons-nc
 - XXX
+original_url: https://grometsplaza.net/world/giantess/storiesek/homeinvasion4.html
+categories:
+- Giantess & Shrinking
+date: 2014-03-11 00:00:00
+aliases:
+- /stories/1/01/01/home-invasion-4-death-the-rat/
 ---
 
 (story continues from [**Home Invasion 3: Crime & Punishment**](homeinvasion3.html))

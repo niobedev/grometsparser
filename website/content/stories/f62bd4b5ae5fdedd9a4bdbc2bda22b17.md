@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Naked Anna
 authors:
 - CK
@@ -11,6 +10,9 @@ tags:
 - cons
 - X
 date: 2020-07-29 00:00:00
+original_url: https://grometsplaza.net/eroticstories/storieslr/naked_anna2.html
+categories:
+- Erotic Stories
 ---
 
 ### Part 2

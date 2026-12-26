@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Jenny’s Life Changes
 authors:
 - jennysub
@@ -12,6 +11,9 @@ tags:
 - cons
 - X
 date: 2008-02-05 00:00:00
+original_url: https://www.selfbound.net/storiesek/jennys_life_changes.html
+categories:
+- Selfbound Stories
 ---
 
 My name is Jenny, and I am a 37 year old woman who loves bondage. I am not a super model, but have kept myself trim and am better looking than most of my friends. I got married straight out of high school and had a baby soon after. My husband and I divorced after about 4 years, but he has a good job, provides a regular child support check, and sees his daughter often enough. We have a comfortable little house and live a quiet suburban lifetsyle. I had enjoyed playing bondage games when I was married, but we never did anything fancy. I didn’t really start a serious exploration of the subject until I was about 33. The internet was a real eye-opener for me.

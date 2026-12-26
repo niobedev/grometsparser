@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Sushi Bar of Kink
 authors:
 - Agentdrow
@@ -21,6 +20,9 @@ tags:
 - cons
 - X
 date: 2014-07-16 00:00:00
+original_url: https://grometsplaza.net/spandex/storieslz/sushibarofkink.html
+categories:
+- Spandex
 ---
 
 This is a fictional story, about a young man named Pat, about 22 years of age, going to a sushi restaurant unlike any other with friends. The story is open-ended to the point where others can write themselves into the story. There are a few clues as to what to do and most of all I hope you enjoy the story.

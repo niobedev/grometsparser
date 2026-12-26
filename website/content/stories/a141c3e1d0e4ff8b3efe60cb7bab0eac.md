@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Impulse
 authors:
 - Dana Sauter
@@ -11,6 +10,9 @@ tags:
 - cons
 - X
 date: 2001-10-14 00:00:00
+original_url: https://www.selfbound.net/storiesek/impulse.html
+categories:
+- Selfbound Stories
 ---
 
 Two o'clock in the morning and I can't sleep; no noises outside. I think

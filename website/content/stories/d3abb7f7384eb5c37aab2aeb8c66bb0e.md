@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Kimberley's Night at the Museum
 authors:
 - Kimberley Robbe-Grillet
@@ -22,6 +21,9 @@ tags:
 - cons
 - X
 date: 2015-10-03 00:00:00
+original_url: https://grometsplaza.net/world/transformation/storiesek/kimberleysnightmuseum.html
+categories:
+- Transformation
 ---
 
 When I finished my art history degree a few years ago, it took me a while to find a job -- as you can imagine, there aren’t too many opportunities out there for someone with four years of an arts degree. Finally, though, I would up as an assistant curator in the Near East section of a major museum in the city where I live. And not modern Near East art, either, but ancient Near East art and culture.

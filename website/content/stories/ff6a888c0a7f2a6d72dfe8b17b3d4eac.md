@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Schauerkappe
 authors:
 - PlastiClown
@@ -26,6 +25,9 @@ tags:
 - cons-reluct
 - X
 date: 2014-12-03 00:00:00
+original_url: https://www.dollstories.net/storiessz/schauerkappe.html
+categories:
+- Doll Stories
 ---
 
 I am supposed to be Marla Schauerkappe’s plastic prisoner. And even that’s a mistake. I had originally been captured for the pleasure of Marla’s husband Beaubeau.

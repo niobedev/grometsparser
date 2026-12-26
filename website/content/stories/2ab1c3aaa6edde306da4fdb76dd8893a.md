@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Fantasy B&B Part 3
 authors:
 - Lynda Christine
@@ -21,6 +20,12 @@ tags:
 - climax
 - cons-reluct
 - XX
+original_url: https://grometsplaza.net/world/tg/storiesek/fantasybb3.html
+categories:
+- TG/CD Stories
+date: 2011-09-01 00:00:00
+aliases:
+- /stories/1/01/01/fantasy-bb-part-3/
 ---
 
 (story continues from [**Fantasy B&B Part 2**](fantasybb2.html))

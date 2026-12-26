@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Blue Raincoat
 authors:
 - Jennifer Wilson
@@ -13,6 +12,9 @@ tags:
 - cons
 - X
 date: 2011-09-02 00:00:00
+original_url: https://www.latexstories.net/storiesad/blueraincoat.html
+categories:
+- Latex Stories
 ---
 
 Part 1

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: A Fitting Mount
 authors:
 - Rubberwolf
@@ -11,6 +10,9 @@ tags:
 - nc
 - X
 date: 2006-02-05 00:00:00
+original_url: https://www.latexstories.net/storiesek/fitting_mount.html
+categories:
+- Latex Stories
 ---
 
 Authors Comment:

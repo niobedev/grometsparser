@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'SRU: An Exciting Present 2: Consequences'
 authors:
 - Lycra GG
@@ -22,6 +21,10 @@ tags:
 - cons-reluct
 - X
 slug: sru-an-exciting-present-2-consequences-ea18daae
+original_url: https://grometsplaza.net/world/transformation/storiessz/sru_anexcitingpresent2.html
+categories:
+- Transformation
+date: 2014-11-17 00:00:00
 ---
 
 (story continues from [**SRU: An Exciting Present**](sru_anexcitingpresent.html))_

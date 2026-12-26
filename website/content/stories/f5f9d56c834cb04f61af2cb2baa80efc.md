@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Goblinpony
 authors:
 - LilCthulhu
@@ -20,6 +19,9 @@ tags:
 - reluct
 - XX
 date: 2024-09-29 00:00:00
+original_url: https://grometsplaza.net/world/ponygirl/storiesek/goblinpony.html
+categories:
+- Pony & Pet Girl
 ---
 
 ### Chapter 1: Handing Over

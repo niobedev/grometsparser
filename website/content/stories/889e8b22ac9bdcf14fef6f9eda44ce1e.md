@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Posture Bar
 authors:
 - CK
@@ -12,6 +11,9 @@ tags:
 - cons
 - X
 date: 2021-02-08 00:00:00
+original_url: https://www.boundstories.net/storieslr/the_posture_bar.html
+categories:
+- Bound Stories
 ---
 
 The Posture Bar

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Jacket
 authors:
 - Rupes
@@ -21,6 +20,9 @@ tags:
 - cons
 - X
 date: 2014-09-08 00:00:00
+original_url: https://www.selfbound.net/storiesek/thejacket.html
+categories:
+- Selfbound Stories
 ---
 
 Some time ago my partner Vicki had bought us an all leather strait-jacket. It was custom made in Pakistan and we had now been waited a few weeks for its delivery. We had asked for a few extras such as replacement of the standard lining with a high quality leather. Additional straps down the arms both above the elbow and at the wrist, all the buckles were locking so they looked like a normal roller buckle but had a little eye at the end of the prong that once fastened would accept a padlock so the jacket could be locked on.

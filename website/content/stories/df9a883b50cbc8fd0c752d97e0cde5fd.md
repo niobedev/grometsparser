@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'Special Delivery 9: Rubberman''s Further Education'
 authors:
 - rbbral
@@ -22,6 +21,9 @@ tags:
 - reluct-cons
 - X
 date: 2006-03-30 00:00:00
+original_url: https://www.latexstories.net/storiessz/special_delivery9.html
+categories:
+- Latex Stories
 ---
 
 continued from [part 8](special_delivery8.html)

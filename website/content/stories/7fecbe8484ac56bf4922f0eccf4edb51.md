@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'Mistress Latexa''s Rubberdoll 4: The Wedding Album'
 authors:
 - tessa
@@ -27,6 +26,9 @@ tags:
 - cons
 - X
 date: 2015-04-05 00:00:00
+original_url: https://www.latexstories.net/storieslr/mistresslatexasrubberdoll4.html
+categories:
+- Latex Stories
 ---
 
 story continued from [part three](mistresslatexasrubberdoll3.html)

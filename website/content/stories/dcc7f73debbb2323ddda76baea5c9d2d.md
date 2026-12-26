@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Heather's Halloween Hell
 authors:
 - Kim Manners
@@ -17,6 +16,9 @@ tags:
 - cons
 - X
 date: 2008-10-31 00:00:00
+original_url: https://www.latexstories.net/storiesek/heathers_halloween_hell.html
+categories:
+- Latex Stories
 ---
 
 from the Halloween special 2008

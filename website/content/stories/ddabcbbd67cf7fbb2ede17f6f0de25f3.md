@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Friends Reunited
 authors:
 - Paultt
@@ -30,6 +29,9 @@ tags:
 - X
 date: 2019-10-13 00:00:00
 slug: friends-reunited-ddabcbbd
+original_url: https://www.boundstories.net/storiesek/friendsreunited4.html
+categories:
+- Bound Stories
 ---
 
 story continues from [Part 3](friendsreunited3.html)

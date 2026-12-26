@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Industrial Espionage
 authors:
 - Jezziebelle
@@ -20,6 +19,9 @@ tags:
 - reluct-nc
 - XX
 date: 2005-05-01 00:00:00
+original_url: https://www.latexstories.net/storiesek/industrial_espionage.html
+categories:
+- Latex Stories
 ---
 
 *For the last bondage scenario in this story, I am indebted to the

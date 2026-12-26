@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Summer Training 9
 authors:
 - T S Fesseln
@@ -18,6 +17,12 @@ tags:
 - climax
 - cons
 - X
+original_url: https://www.boundstories.net/storiessz/summer_training09.html
+categories:
+- Bound Stories
+date: 2013-02-03 00:00:00
+aliases:
+- /stories/1/01/01/summer-training-9/
 ---
 
 (story continues from [**Summer Training 8**](summer_training08.html))_

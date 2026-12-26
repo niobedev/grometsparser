@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'The Fall of Mistress Diana 4: Getting back to Business'
 authors:
 - Worzel
@@ -19,6 +18,9 @@ tags:
 - cons-reluct
 - X
 date: 2010-11-13 00:00:00
+original_url: https://www.latexstories.net/storiesek/fall_mistressdiana4.html
+categories:
+- Latex Stories
 ---
 
 continued from [part 3](fall_mistressdiana3.html)

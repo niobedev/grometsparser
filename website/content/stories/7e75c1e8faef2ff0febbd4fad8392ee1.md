@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Flatmates
 authors:
 - Sean Malone
@@ -16,6 +15,12 @@ tags:
 - sex
 - cons
 - X
+original_url: https://www.selfbound.net/storiesek/flatmate.html
+categories:
+- Selfbound Stories
+date: 2001-11-18 00:00:00
+aliases:
+- /stories/1/01/01/flatmates/
 ---
 
 You are alone in the flat, naked. You are sitting at the bottom of the

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Einherjar
 authors:
 - Darqside
@@ -11,6 +10,9 @@ tags:
 - cons
 - X
 date: 2007-08-26 00:00:00
+original_url: https://grometsplaza.net/eroticstories/storiesek/einherjar.html
+categories:
+- Erotic Stories
 ---
 
 Author's note: This story was mostly inspired by Norse Mythology and a certain videogame I like to play by the name of "Valkyrie Profile", there are a few hints at it in the story, but mostly I did it for fun.  Hope you like it!

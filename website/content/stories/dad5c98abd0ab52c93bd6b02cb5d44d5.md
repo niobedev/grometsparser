@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Andreabound in Plastic
 authors:
 - Andreabound
@@ -10,6 +9,9 @@ tags:
 - cons
 - X
 date: 2006-04-14 00:00:00
+original_url: https://www.selfbound.net/storiesad/andreabound_plastic.html
+categories:
+- Selfbound Stories
 ---
 
 **#6 Andreabound in Plastic –

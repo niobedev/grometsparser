@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Latex Sorceress 4
 authors:
 - Dollmaster
@@ -13,6 +12,9 @@ tags:
 - cons
 - X
 date: 2007-07-15 00:00:00
+original_url: https://www.latexstories.net/storieslr/latex_sorceress4.html
+categories:
+- Latex Stories
 ---
 
 Marissa was bored again. After a year of creating wonderful rubber and latex

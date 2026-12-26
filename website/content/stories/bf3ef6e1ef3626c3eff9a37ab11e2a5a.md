@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Servitium Amoris
 authors:
 - TransAmy
@@ -18,6 +17,9 @@ tags:
 - nc
 - XX
 date: 2021-06-13 00:00:00
+original_url: https://www.boundstories.net/storiessz/servitium_amoris09.html
+categories:
+- Bound Stories
 ---
 
 ### Chapter 9 - Dr Evil

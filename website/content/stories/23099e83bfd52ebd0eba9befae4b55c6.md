@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: A Day In The Woods
 authors:
 - slut_jennie
@@ -12,6 +11,9 @@ tags:
 - cons
 - X
 date: 2002-06-03 00:00:00
+original_url: https://grometsplaza.net/world/tg/storiesad/day_in_the_woods.html
+categories:
+- TG/CD Stories
 ---
 
 This is a fictious story.

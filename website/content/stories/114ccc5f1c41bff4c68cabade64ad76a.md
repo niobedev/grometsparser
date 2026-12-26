@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Undercover Leashed
 authors:
 - Mikel
@@ -17,6 +16,9 @@ tags:
 - cons
 - XX
 date: 2022-06-09 00:00:00
+original_url: https://www.selfbound.net/storiessz/undercover_leashed.html
+categories:
+- Selfbound Stories
 ---
 
 Janet had finally finished the harness having already made the sleeves of the heavy coat look like they had arms and hands and felt she was ready to try out her latest public bondage torture. Janet loved bondage especially public self bondage and every year when the temperature dropped she was ready with multiple outings planned using her heavy coats as cover. Over the last few years Janet had found or created many different props for her outings with a few of them becoming regulars. Now she was ready to try a different approach, adding a large variable: her very excitable Labrador. The idea had grown from watching him pull at his collar choking himself and the hidden desire that she had always wished she was the one being led around on a short leash with a tight collar. As the idea grew she figured out ways to use her favorite gag, her heavy nipple piercings with her custom leg braces and even the modified bark collar she often wore when she was actually walking him.

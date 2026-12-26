@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Supergirl
 authors:
 - Tigerstretch
@@ -18,6 +17,9 @@ tags:
 - cons
 - X
 date: 2023-10-30 00:00:00
+original_url: https://grometsplaza.net/special/halloween23/supergirl.html
+categories:
+- Halloween Specials
 ---
 
 She had insisted so much that I just had to say yes to her little game. I was in this lesbian relationship with Chloe for about two years, and if there was one thing I knew about her, it was that she was a massive Supergirl fan. Not only that, I had to accept that she loved a fictional character more than me. Sure, she wasn't completely delusional and knew Supergirl wasn't real, but she very easily allowed herself to forget that fact.

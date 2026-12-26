@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Continually Increasing Bondage
 authors:
 - Steve Spandex
@@ -22,6 +21,10 @@ tags:
 - cons-nc
 - X
 slug: continually-increasing-bondage-6becccae
+original_url: https://www.boundstories.net/storiesad/continuallyincreasingbondage5.html
+categories:
+- Bound Stories
+date: 2018-08-26 00:00:00
 ---
 
 story continues from [part four](continuallyincreasingbondage4.html)

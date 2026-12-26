@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Gifts Part 1
 authors:
 - J&P
@@ -10,6 +9,12 @@ tags:
 - ws
 - cons
 - X
+original_url: https://www.boundstories.net/storiesek/gifts.html
+categories:
+- Bound Stories
+date: 2005-01-07 00:00:00
+aliases:
+- /stories/1/01/01/gifts-part-1/
 ---
 
 Gifts Part 1 by J&P

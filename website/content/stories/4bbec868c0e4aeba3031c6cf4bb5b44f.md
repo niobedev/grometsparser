@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Essence of Man
 authors:
 - Tonya Souther
@@ -19,6 +18,9 @@ tags:
 - reluct-cons
 - X
 date: 2014-01-29 00:00:00
+original_url: https://www.packagedstories.net/storiesek/essenceofman.html
+categories:
+- Packaged/Encasement
 ---
 
 This story is a follow on from [Essence of Woman by Mikel](essenceofwoman.html)

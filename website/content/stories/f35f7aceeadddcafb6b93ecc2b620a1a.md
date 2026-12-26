@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Her Captor
 authors:
 - Walt A.K.A. Xan
@@ -18,6 +17,9 @@ tags:
 - XX
 date: 2020-03-28 00:00:00
 slug: her-captor-f35f7ace
+original_url: https://www.boundstories.net/storiesek/her_captor4.html
+categories:
+- Bound Stories
 ---
 
 Continues from [chapter three](her_captor3.html)_

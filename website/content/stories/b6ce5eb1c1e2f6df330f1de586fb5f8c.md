@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Rejuvenation
 authors:
 - K
@@ -10,6 +9,9 @@ tags:
 - cons
 - X
 date: 2006-02-02 00:00:00
+original_url: https://www.mummified.net/storieslr/rejuvenation.html
+categories:
+- Mummified
 ---
 
 Lillian slowly strolls through the woods, looking around, wondering where she

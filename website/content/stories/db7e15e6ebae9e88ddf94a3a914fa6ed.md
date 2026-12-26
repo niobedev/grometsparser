@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Working at the Human-Milk Factory
 authors:
 - Denkira7
@@ -25,6 +24,9 @@ tags:
 - cons-nc
 - X
 date: 2016-07-14 00:00:00
+original_url: https://grometsplaza.net/world/ponygirl/storiessz/workinghumanmilkfactory.html
+categories:
+- Pony & Pet Girl
 ---
 
 I am a simple man with a few credentials in my life. But the most important one is that I was born on the right place, which put me on the right side. The one that won the war, a war that split the world into two groups. Those of us who still walk the earth free, and those who are slaves, with virtually no rights. After the war was over I got a job as a guard at the first human milk factory that was created, shortly after. The pay wasn't much, but it was an easy job and I had plenty of time to hang out during it. So I thought I would start a diary of my experiences at the factory. Below, are some of the entries.

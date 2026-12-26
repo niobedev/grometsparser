@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Latex Clothing Latex Doll
 authors:
 - Northern Chill
@@ -13,6 +12,9 @@ tags:
 - lovedoll
 - nc
 - X
+original_url: https://www.dollstories.net/storieslr/latex_clothing.html
+categories:
+- Doll Stories
 ---
 
 Beatrix was, by all accounts, a very happy woman as she got dressed for another day. After disciplining several of the more willful sluts over the last few weeks and making examples out of a few for good measure, she was satisfied that they now knew their roles in her home and would think twice before displeasing her. The raven haired dominatrix was about to put on her usual catsuit when she spotted a package lying on a table nearby.

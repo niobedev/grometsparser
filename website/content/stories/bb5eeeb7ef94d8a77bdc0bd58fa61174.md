@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Bound by Love
 authors:
 - DarkStar
@@ -11,6 +10,9 @@ tags:
 - X
 date: 2002-12-20 00:00:00
 slug: bound-by-love-bb5eeeb7
+original_url: https://www.boundstories.net/storiesad/bound_by_love.html
+categories:
+- Bound Stories
 ---
 
 SATURDAY 10:00AM

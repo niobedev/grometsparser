@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'Room: 1'
 authors:
 - M88
@@ -23,6 +22,9 @@ tags:
 - cons-nc
 - X
 date: 2014-09-15 00:00:00
+original_url: https://www.latexstories.net/storieslr/room1.html
+categories:
+- Latex Stories
 ---
 
 story continued from [Four Prison Cells](../storiesek/fourprisoncells.html)

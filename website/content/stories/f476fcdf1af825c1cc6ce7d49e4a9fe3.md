@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Clinic
 authors:
 - Asudem
@@ -16,6 +15,9 @@ tags:
 - cons
 - X
 date: 2011-09-10 00:00:00
+original_url: https://www.dollstories.net/storiesad/clinic.html
+categories:
+- Doll Stories
 ---
 
 This story is based on an  illustrated cover done for me by [Andy.Latex](http://smoothslicknshiny.blogspot.com/)

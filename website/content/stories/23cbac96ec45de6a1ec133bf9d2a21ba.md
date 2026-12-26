@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Carol
 authors:
 - CJ
@@ -9,6 +8,9 @@ tags:
 - cons
 - X
 date: 2002-08-05 00:00:00
+original_url: https://www.boundstories.net/storiesad/carol_bound.html
+categories:
+- Bound Stories
 ---
 
 8

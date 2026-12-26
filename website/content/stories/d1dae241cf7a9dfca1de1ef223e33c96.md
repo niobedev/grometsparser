@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Flying High in the Sky
 authors:
 - Northern Chill
@@ -11,6 +10,9 @@ tags:
 - packaged
 - nc
 - X
+original_url: https://www.dollstories.net/storiesek/flying.html
+categories:
+- Doll Stories
 ---
 
 Lisa sipped her glass of champagne as she

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Reality Television Star Continued
 authors:
 - El Hijo Del Sooprbrane
@@ -26,6 +25,9 @@ tags:
 - nc
 - XXX
 date: 2025-05-03 00:00:00
+original_url: https://www.boundstories.net/storieslr/realitytelevisionstarcontinued8.html
+categories:
+- Bound Stories
 ---
 
 ### Chapter 8: In the Air Tonight

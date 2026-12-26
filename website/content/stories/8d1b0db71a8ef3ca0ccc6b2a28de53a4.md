@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: My Robot-led Relationship
 authors:
 - Spencer
@@ -14,6 +13,9 @@ tags:
 - reluct
 - X
 date: 2021-02-14 00:00:00
+original_url: https://grometsplaza.net/world/machine/storieslr/my_robot_led_relationship.html
+categories:
+- Machine
 ---
 
 At last, she had arrived, after six months of waiting. A large box and small packet. The box was far bulkier than I had thought it would be. My heart raced as I once again considered the possibilities that lay before me. The precious moment I had waited for, had arrived.

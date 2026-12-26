@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Bound For Vegas Bondcon 2004
 authors:
 - Pierced_m
@@ -14,6 +13,9 @@ tags:
 - cons
 - X
 date: 2004-12-20 00:00:00
+original_url: https://www.boundstories.net/storiesad/bound_for_vegas.html
+categories:
+- Bound Stories
 ---
 
 **Part One**

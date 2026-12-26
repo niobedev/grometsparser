@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Cedric
 authors:
 - Lobo De la Sombra
@@ -18,6 +17,9 @@ tags:
 - cons-reluct
 - X
 date: 2013-09-07 00:00:00
+original_url: https://grometsplaza.net/world/transformation/storiesad/cedric.html
+categories:
+- Transformation
 ---
 
 Why is it, Cedric wondered, settling back onto his throne-like chair, that everyone, from the lowest peasant to the highest noble, seemed to think their private problems were worthy of the king’s personal resolution? Not exactly an idle thought, since he did happen to be king, and he did get large numbers of audience requests. However, being a practical king, he’d quickly found a way to turn this to his advantage. He’d decided to delegate.

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Perfect Donor 2
 authors:
 - Jim Williams
@@ -10,6 +9,9 @@ tags:
 - reluct
 - X
 date: 2003-05-05 00:00:00
+original_url: https://www.mummified.net/storieslr/perfect_donor2.html
+categories:
+- Mummified
 ---
 
 continued from [part one](perfect_donor.html)

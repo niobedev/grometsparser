@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Jessica Display 3
 authors:
 - Jackie Rabbit
@@ -21,6 +20,9 @@ tags:
 - cons-reluct
 - X
 date: 2013-08-15 00:00:00
+original_url: https://www.packagedstories.net/storiesek/jessicadisplay3.html
+categories:
+- Packaged/Encasement
 ---
 
 continued from [part two](jessicadisplay2.html)

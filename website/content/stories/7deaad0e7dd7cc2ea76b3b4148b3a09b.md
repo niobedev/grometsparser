@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Kingdom
 authors:
 - Southrook
@@ -19,6 +18,9 @@ tags:
 - cons
 - X
 date: 2018-04-12 00:00:00
+original_url: https://www.boundstories.net/storiesek/kingdom.html
+categories:
+- Bound Stories
 ---
 
 **Prologue**

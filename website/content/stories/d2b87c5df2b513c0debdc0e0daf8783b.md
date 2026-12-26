@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Taken In
 authors:
 - Xplaspete
@@ -21,6 +20,9 @@ tags:
 - cons-nc
 - XX
 date: 2006-06-04 00:00:00
+original_url: https://www.mummified.net/storiessz/taken_in.html
+categories:
+- Mummified
 ---
 
 The e-mail came just two days

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'In the Land of the Dolls 4: Out in the Garden'
 authors:
 - Cropsncuffs
@@ -26,6 +25,12 @@ tags:
 - stuck
 - cons-nc
 - X
+original_url: https://www.dollstories.net/storiesek/inthelandofthedolls4.html
+categories:
+- Doll Stories
+date: 2017-03-10 00:00:00
+aliases:
+- /stories/1/01/01/in-the-land-of-the-dolls-4-out-in-the-garden/
 ---
 
 (story continues from [**In the Land of the Dolls 3: They Came in the Night**](inthelandofthedolls3.html))

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Gingerbread House
 authors:
 - Darkwolf
@@ -21,6 +20,9 @@ tags:
 - cons
 - XX
 date: 2021-10-05 00:00:00
+original_url: https://www.boundstories.net/storiesek/the_gingerbread_house_bloody_kiss.html
+categories:
+- Bound Stories
 ---
 
 ### Bloody Kiss

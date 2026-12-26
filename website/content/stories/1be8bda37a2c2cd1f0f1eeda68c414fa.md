@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Dolly Dildo
 authors:
 - Verina Du'Arden
@@ -12,6 +11,9 @@ tags:
 - cons
 - X
 date: 2009-06-23 00:00:00
+original_url: https://www.dollstories.net/storiesad/dolly_dildo.html
+categories:
+- Doll Stories
 ---
 
 “You have to be joking!

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Joanne's Story 4a
 authors:
 - Gordian
@@ -9,6 +8,9 @@ tags:
 - cons
 - X
 date: 2002-08-26 00:00:00
+original_url: https://www.boundstories.net/storiesek/joannes_exhibition2.html
+categories:
+- Bound Stories
 ---
 
 (story continues from [**Joanne's Exhibition**](joannes_exhibition.html))

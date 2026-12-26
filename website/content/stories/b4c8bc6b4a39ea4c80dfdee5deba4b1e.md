@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: His Fantasy Come True
 authors:
 - Chris Powell
@@ -11,6 +10,12 @@ tags:
 - wrap
 - cons
 - XX
+original_url: https://www.boundstories.net/storiesek/his_fantasy.html
+categories:
+- Bound Stories
+date: 2006-05-23 00:00:00
+aliases:
+- /stories/1/01/01/his-fantasy-come-true/
 ---
 
 *This story is a fantasy I have had

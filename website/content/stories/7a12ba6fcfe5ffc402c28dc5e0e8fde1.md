@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Lisa's Painful Lesson!
 authors:
 - Anne Gray
@@ -20,6 +19,9 @@ tags:
 - nc
 - X
 date: 2003-06-10 00:00:00
+original_url: https://www.boundstories.net/storieslr/lisa_painful_lesson.html
+categories:
+- Bound Stories
 ---
 
 She was a very lovely blonde and had everything going for her. 

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Not an Affair
 authors:
 - Howard S
@@ -18,6 +17,9 @@ tags:
 - cons
 - X
 date: 2012-02-18 00:00:00
+original_url: https://www.selfbound.net/storieslr/notanaffair.html
+categories:
+- Selfbound Stories
 ---
 
 What a weekend, it all started then I had a wet dream (and wet fingers) about my married next door neighbour! After telling him about the sexy dream and swapping quick suggestive banter with Howard, I wanted him. I had found some stories he had written on a BDSM web site ("the new sub-contractor", "Talk") which got me hot, breathless and thinking. I wanted him to hurt me and to use me crudely, like the slaves in his stories. I'm a recently single woman with two kids who really knows what she wants, and now knows how to ask for it!

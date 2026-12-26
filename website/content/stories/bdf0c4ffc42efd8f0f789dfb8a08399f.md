@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Chicken Shit
 authors:
 - Captain Lance
@@ -14,6 +13,9 @@ tags:
 - cons-reluct
 - X
 date: 2010-07-10 00:00:00
+original_url: https://www.boundstories.net/storiesad/chicken_shit.html
+categories:
+- Bound Stories
 ---
 
 Chapter 1

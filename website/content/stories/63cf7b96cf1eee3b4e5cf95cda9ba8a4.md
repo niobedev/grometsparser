@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Turning of the Tables
 authors:
 - Frosted Moonwright
@@ -19,6 +18,9 @@ tags:
 - reluct
 - X
 date: 2025-05-17 00:00:00
+original_url: https://www.boundstories.net/storiessz/turning_of_the_tables.html
+categories:
+- Bound Stories
 ---
 
 “So,” Miranda said, twirling her wine glass, “how do you feel about trying something… different?”

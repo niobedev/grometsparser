@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Joining the Collector's Army
 authors:
 - Lobo De la Sombra
@@ -14,6 +13,9 @@ tags:
 - nc
 - X
 date: 2010-04-20 00:00:00
+original_url: https://grometsplaza.net/world/machine/storiesek/joiningcollectorsarmy.html
+categories:
+- Machine
 ---
 
 The battle, finally, was over.  The battered remnants of the army commanded by the man known only as The Collector, lay strewn across the field, their armored shells making the scene resemble a battlefield of knights.  Earth Security Force personnel roamed the field, examining the remains.

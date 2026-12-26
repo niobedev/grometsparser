@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: A Night on the Deck
 authors:
 - Cindy
@@ -12,6 +11,9 @@ tags:
 - cons
 - X
 date: 2004-10-12 00:00:00
+original_url: https://grometsplaza.net/world/tg/storieslr/night_on_the_deck.html
+categories:
+- TG/CD Stories
 ---
 
 I was home alone; Lisa was away for a week, attending a business seminar.

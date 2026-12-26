@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'Hope Floats Part 3: Mermaids'
 authors:
 - Nate Walis
@@ -21,6 +20,9 @@ tags:
 - cons-reluct
 - X
 date: 2012-06-14 00:00:00
+original_url: https://www.latexstories.net/storiesek/hopefloats3.html
+categories:
+- Latex Stories
 ---
 
 continued from [part two](hopefloats2.html)

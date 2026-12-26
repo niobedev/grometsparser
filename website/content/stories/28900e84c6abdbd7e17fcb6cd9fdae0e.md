@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Slaver Gets Trained
 authors:
 - KnottyNarrator
@@ -22,6 +21,9 @@ tags:
 - nc
 - XX
 date: 2021-03-14 00:00:00
+original_url: https://www.boundstories.net/storiessz/slaver_gets_trained.html
+categories:
+- Bound Stories
 ---
 
 #### **Chapter 1**

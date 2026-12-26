@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'The Family Maid 2: The Sister from Hell'
 authors:
 - Gromet
@@ -33,6 +32,12 @@ tags:
 - lesbian
 - cons-reluct
 - X
+original_url: https://www.dollstories.net/storiesek/familymaid2.html
+categories:
+- Doll Stories
+date: 2017-10-30 00:00:00
+aliases:
+- /stories/1/01/01/the-family-maid-2-the-sister-from-hell/
 ---
 
 (story continues from [**The Family Maid**](familymaid.html))

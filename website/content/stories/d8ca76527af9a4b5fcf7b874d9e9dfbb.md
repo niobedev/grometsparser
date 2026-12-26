@@ -1,10 +1,12 @@
 ---
-original_url: https://grometsplaza.net/
 title: A Friendly Wager
 authors:
 - Unknown
 tags:
 - n-a
+original_url: https://www.boundstories.net/storiesek/friendly_wager.html
+categories:
+- Bound Stories
 ---
 
 Karen twisted her neck, but still couldn't see

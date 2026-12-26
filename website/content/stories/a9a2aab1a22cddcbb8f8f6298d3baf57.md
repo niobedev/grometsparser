@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Animal Cafe
 authors:
 - Tigerstretch
@@ -13,6 +12,9 @@ tags:
 - cons
 - X
 date: 2021-05-02 00:00:00
+original_url: https://grometsplaza.net/world/ponygirl/storiesad/animal_cafe20.html
+categories:
+- Pony & Pet Girl
 ---
 
 ### Chapter 20 - Chaos, Cakes, and Pets

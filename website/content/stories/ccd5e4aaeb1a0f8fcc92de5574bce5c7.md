@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Weekend Maid
 authors:
 - Gromet
@@ -30,6 +29,9 @@ tags:
 - cons
 - X
 date: 2018-09-07 00:00:00
+original_url: https://www.dollstories.net/storiessz/weekendmaid10.html
+categories:
+- Doll Stories
 ---
 
 story continues from [**Weekend Maid Part 9**](weekendmaid9.html)

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: House of the Rising Sun
 authors:
 - prometheus_b
@@ -9,6 +8,12 @@ tags:
 - bond
 - cons
 - X
+original_url: https://www.boundstories.net/storiesek/house_of_the_rising_sun.html
+categories:
+- Bound Stories
+date: 2006-01-31 00:00:00
+aliases:
+- /stories/1/01/01/house-of-the-rising-sun/
 ---
 
 Being wrapped in a straightjacket, my mouth full with a

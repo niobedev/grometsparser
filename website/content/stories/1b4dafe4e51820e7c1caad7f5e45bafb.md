@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Slave - Day 5
 authors:
 - Wallace
@@ -10,6 +9,9 @@ tags:
 - X
 date: 2002-08-26 00:00:00
 slug: the-slave-day-5-1b4dafe4
+original_url: https://www.boundstories.net/storiessz/the_slave1a.html
+categories:
+- Bound Stories
 ---
 
 8

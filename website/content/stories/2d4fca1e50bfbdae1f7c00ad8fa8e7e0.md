@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Simple Enough
 authors:
 - Baubleheadz
@@ -23,6 +22,9 @@ tags:
 - cons
 - X
 date: 2013-08-03 00:00:00
+original_url: https://www.selfbound.net/storiessz/simpleenough.html
+categories:
+- Selfbound Stories
 ---
 
 Amie had a simple enough plan, but first she needed to prepare herself. Wanting to feel sexy, not just look sexy Amie stepped in front of the full length mirror in the master bedroom. She slowly and seductively removed her work clothes trying to excite herself by imagining what her husband must see when she strips for him like this. Amie looked at her shoulders as they were exposed and took note of her perfect skin. As her pert supple breasts popped out of her silk blouse she caressed her stiff nipples that were aching from the stimulation of the day (no bra today, in anticipation of tonight, though she had a nice jacket on all day to hide her excited nipples from the world.)

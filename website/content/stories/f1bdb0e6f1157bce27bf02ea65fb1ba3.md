@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Sam and Em
 authors:
 - ForeverAltered
@@ -19,6 +18,9 @@ tags:
 - cons
 - X
 date: 2024-10-06 00:00:00
+original_url: https://grometsplaza.net/world/ponygirl/storiessz/sam_and_em20.html
+categories:
+- Pony & Pet Girl
 ---
 
 ### Chapter 20

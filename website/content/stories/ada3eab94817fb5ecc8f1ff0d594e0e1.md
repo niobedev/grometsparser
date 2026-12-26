@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Gift with a Twist
 authors:
 - Sharon
@@ -19,6 +18,9 @@ tags:
 - delivery
 - cons-reluct
 - X
+original_url: https://www.packagedstories.net/storiesek/giftwithatwist.html
+categories:
+- Packaged/Encasement
 ---
 
 Half fact waiting to happen. ( And hoping most will happen )

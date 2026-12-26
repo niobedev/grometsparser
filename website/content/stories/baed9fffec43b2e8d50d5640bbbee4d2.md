@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Love Bondage
 authors:
 - Sensual Robert
@@ -13,6 +12,9 @@ tags:
 - cons
 - X
 date: 2021-04-24 00:00:00
+original_url: https://www.boundstories.net/storieslr/love_bondage.html
+categories:
+- Bound Stories
 ---
 
 Madelyn is a tall beautiful 35 year old woman who is single and has a great loving relationship with her boyfriend Roger. They live in a luxury apartment with a spacious living room with a large front window with a decent view. They have a great view of the city from their living room but there are a few homes that block their view.

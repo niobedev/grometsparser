@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Hotel Transylvania – Alternate Version
 authors:
 - Abbacor
@@ -24,6 +23,12 @@ tags:
 - stuck
 - cons-nc
 - X
+original_url: https://www.mummified.net/storiesek/hoteltransylvania.html
+categories:
+- Mummified
+date: 2018-08-16 00:00:00
+aliases:
+- /stories/1/01/01/hotel-transylvania-alternate-version/
 ---
 
 **Hotel Transylvania** – Alternate Version

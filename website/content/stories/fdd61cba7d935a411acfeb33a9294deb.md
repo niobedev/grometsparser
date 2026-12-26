@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'My Summer Of Dares 13: A New Kind Of Torment'
 authors:
 - Jackie Rabbit
@@ -21,6 +20,9 @@ tags:
 - cons
 - X
 date: 2018-09-08 00:00:00
+original_url: https://www.boundstories.net/storieslr/mysummerofdares13.html
+categories:
+- Bound Stories
 ---
 
 (story continues from [**My Summer Of Dares 12: Embracing my Canine Transformation**](mysummerofdares12.html))

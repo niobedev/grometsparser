@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Last Few Seconds
 authors:
 - BP
@@ -12,6 +11,9 @@ tags:
 - cons
 - X
 date: 2009-04-23 00:00:00
+original_url: https://www.mummified.net/storieslr/lastfewseconds.html
+categories:
+- Mummified
 ---
 
 "The last few seconds are what really count," Ilanna said, "the best part is when you're ready to orgasm, and you're not being allowed any air right at that last moment, it's just overwhelming." BP can tell that Ilanna is getting excited just from talking about her favorite sex enhancer: breath-play.

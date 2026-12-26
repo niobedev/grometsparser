@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Invitation
 authors:
 - Scarecrow
@@ -14,6 +13,12 @@ tags:
 - sex
 - reluct-con
 - X
+original_url: https://www.boundstories.net/storiesek/invitation.html
+categories:
+- Bound Stories
+date: 2002-04-03 00:00:00
+aliases:
+- /stories/1/01/01/invitation/
 ---
 
 "My God, I must be crazy!" thought Nick. "I'm sitting here in a stranger's

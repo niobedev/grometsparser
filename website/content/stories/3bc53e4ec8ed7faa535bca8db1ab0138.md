@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'Night of the Living Dolls Chapter 2: Bright Sky, Dark Changes'
 authors:
 - Northern Chill
@@ -11,6 +10,12 @@ tags:
 - horror
 - nc-reluct
 - X
+original_url: https://www.dollstories.net/storieslr/nightofthelivingdolls2.html
+categories:
+- Doll Stories
+date: 2010-09-05 00:00:00
+aliases:
+- /stories/1/01/01/night-of-the-living-dolls-chapter-2-bright-sky-dark-changes/
 ---
 
 (story continues from [**Night of the Living Dolls Chapter 1: The calm before the storm**](nightofthelivingdolls1.html))

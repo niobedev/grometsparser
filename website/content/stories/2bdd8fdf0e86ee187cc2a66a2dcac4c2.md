@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Naked Night Walk
 authors:
 - Ima
@@ -18,6 +17,9 @@ tags:
 - cons
 - X
 date: 2016-04-30 00:00:00
+original_url: https://www.selfbound.net/storieslr/nakednightwalk.html
+categories:
+- Selfbound Stories
 ---
 
 For a while, my wife and I lived in a small cottage out in the countryside, surrounded by fields normally inhabited by cows; nice if you didn't have to drive anywhere, but around 10 miles for a pint of milk (even when surrounded by cows) meant it wasn't the easiest of places to live.

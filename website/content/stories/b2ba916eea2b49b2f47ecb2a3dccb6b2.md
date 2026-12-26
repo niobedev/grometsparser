@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Weekend Fantasia-Work
 authors:
 - Prof. Challenger
@@ -8,6 +7,9 @@ tags:
 - cons
 - X
 date: 2003-02-26 00:00:00
+original_url: https://www.selfbound.net/storiessz/weekend_fantasia_work.html
+categories:
+- Selfbound Stories
 ---
 
 Weekend Fantasia-Work

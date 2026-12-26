@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Church of Bliss
 authors:
 - Spooky Boogy
@@ -17,6 +16,9 @@ tags:
 - XX
 date: 2023-06-13 00:00:00
 slug: the-church-of-bliss-40ae2fda
+original_url: https://www.latexstories.net/storiesad/the_church_of_bliss2.html
+categories:
+- Latex Stories
 ---
 
 ### Baptism

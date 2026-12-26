@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Latex Mummy Sack
 authors:
 - Nimrod
@@ -12,6 +11,12 @@ tags:
 - 'true'
 - cons
 - X
+original_url: https://www.latexstories.net/storieslr/latex_mummysack.html
+categories:
+- Latex Stories
+date: 2001-05-18 00:00:00
+aliases:
+- /stories/1/01/01/latex-mummy-sack/
 ---
 
 Here's something that happened to me the other

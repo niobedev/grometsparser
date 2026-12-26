@@ -3,8 +3,7 @@
 Hugo builds story URLs from date + title, so same-day chapters sharing a title
 silently overwrite each other. The first story keeps the plain URL; any later
 one gets an explicit `slug` ending in part of its filename hash.
-
-Run directly to repair existing content: python story_slugs.py
+repair_stories.py applies the same rule to stories already converted.
 """
 
 import glob
@@ -101,10 +100,3 @@ def repair(content_dir, url_by_hash):
                 f.write(text[:end] + line + text[end:])
             changed += 1
     return changed
-
-
-if __name__ == "__main__":
-    from convert_to_markdown import load_url_map
-
-    urls = {name[: -len(".html")]: url for name, url in load_url_map().items()}
-    print(f"Added slugs to {repair('website/content/stories', urls)} stories.")

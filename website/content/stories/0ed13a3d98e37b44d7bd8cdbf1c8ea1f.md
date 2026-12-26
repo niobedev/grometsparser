@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Perhaps I Should Have Told Him
 authors:
 - EveryBody_Else
@@ -29,6 +28,9 @@ tags:
 - cons
 - XX
 date: 2011-08-26 00:00:00
+original_url: https://www.boundstories.net/storieslr/perhapsishouldhavetoldhim.html
+categories:
+- Bound Stories
 ---
 
 Author's note:

@@ -1,6 +1,5 @@
 ---
 original_url: https://www.boundstories.net/storieslr/metamorphosis.html
-subcategory: Bound Stories
 title: Metamorphosis
 authors:
 - The Technician
@@ -31,6 +30,11 @@ tags:
 - climax
 - cons-reluct
 - X
+categories:
+- Bound Stories
+date: 2015-12-23 00:00:00
+aliases:
+- /stories/1/01/01/metamorphosis/
 ---
 
 Sci-Fi / Fantasy / Machine / Lesbian / Female Masturbation / Spanking / Flogging

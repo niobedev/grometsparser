@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Plastique Surgery 2
 authors:
 - Darqside
@@ -14,6 +13,9 @@ tags:
 - reluct-nc
 - X
 date: 2007-10-10 00:00:00
+original_url: https://www.dollstories.net/storieslr/plastique_surgery2.html
+categories:
+- Doll Stories
 ---
 
 (story continues from [**Plastique Surgery**](plastique_surgery.html))

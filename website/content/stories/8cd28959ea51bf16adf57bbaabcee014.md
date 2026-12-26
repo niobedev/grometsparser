@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'Automata 2: The Escape'
 authors:
 - Tam Lin
@@ -18,6 +17,12 @@ tags:
 - oral
 - reluct-nc
 - X
+original_url: https://www.dollstories.net/storiesad/automata2.html
+categories:
+- Doll Stories
+date: 2011-11-04 00:00:00
+aliases:
+- /stories/1/01/01/automata-2-the-escape/
 ---
 
 (story continues from [**Automata**](automata.html))

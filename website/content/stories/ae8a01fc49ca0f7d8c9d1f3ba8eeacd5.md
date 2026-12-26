@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Blackmail Part 2
 authors:
 - Tom Smith
@@ -26,6 +25,9 @@ tags:
 - cons
 - X
 date: 2013-10-18 00:00:00
+original_url: https://www.boundstories.net/storiesad/blackmail2.html
+categories:
+- Bound Stories
 ---
 
 (story continues from [**Blackmail**](blackmail.html))

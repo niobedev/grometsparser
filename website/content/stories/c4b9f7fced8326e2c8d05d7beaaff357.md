@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: What a Nightmare
 authors:
 - Mikel
@@ -20,6 +19,9 @@ tags:
 - cons
 - X
 date: 2016-05-13 00:00:00
+original_url: https://www.selfbound.net/storiessz/whatanightmare.html
+categories:
+- Selfbound Stories
 ---
 
 The gentle beeping of the alarm clock awakens Jane and she rolls over and turns it off. She swings her legs out from under the soft warm sheets feeling refreshed and ready for the day. Jane stretches before standing in her cotton night gown and pulls the curtains open to soak in the sun rise for a few seconds before turning quickly and pulling her comfortable slacks up her legs. The pastel pink blouse is buttoned up as she steps into a pair of sensible shoes then walks quickly to the bathroom. Jane brushes her teeth and pulls her blonde hair into a tight pony tail high on the back of her head before making sure the long tail of the shirt is straight then leaves the bathroom.

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Brag's Female
 authors:
 - LilCthulhu
@@ -19,6 +18,9 @@ tags:
 - XX
 date: 2024-05-05 00:00:00
 slug: brags-female-5cbef81e
+original_url: https://www.boundstories.net/storiesad/brags_female3.html
+categories:
+- Bound Stories
 ---
 
 ### Part 3

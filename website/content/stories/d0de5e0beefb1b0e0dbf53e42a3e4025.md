@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Sammy Joe’s Barnyard Self-Bondage 8
 authors:
 - Hagster
@@ -9,6 +8,9 @@ tags:
 - con
 - X
 date: 2003-08-05 00:00:00
+original_url: https://www.selfbound.net/storiessz/sammy_jo8.html
+categories:
+- Selfbound Stories
 ---
 
 Sammy Joe’s Barnyard

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: '143'
 authors:
 - Penalt
@@ -21,6 +20,9 @@ tags:
 - reluct
 - XX
 date: 2021-03-02 00:00:00
+original_url: https://www.latexstories.net/storiesad/143.html
+categories:
+- Latex Stories
 ---
 
 The woman made her way through the darkened remains of what had been a quaint English town. The torn stumps of broken trees stood out from the ground, their ends seared like so many matchsticks. She made her way past the empty shells of homes, their interiors filled with nothing but rubble that had been picked through by countless scavengers.

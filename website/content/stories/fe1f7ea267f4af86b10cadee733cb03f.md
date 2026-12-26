@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'The Investigative Reporter 9: Finding A Winning Mount'
 authors:
 - Jackie Rabbit
@@ -19,6 +18,12 @@ tags:
 - objectifed
 - con-reluct
 - X
+original_url: https://grometsplaza.net/world/ponygirl/storiesek/investigativereporter9.html
+categories:
+- Pony & Pet Girl
+date: 2015-03-31 00:00:00
+aliases:
+- /stories/1/01/01/the-investigative-reporter-9-finding-a-winning-mount/
 ---
 
 (story continues from [**The Investigative Reporter 8: Destiny Strikes Again**](investigativereporter8.html))

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Perfect Class
 authors:
 - Studbound
@@ -7,6 +6,9 @@ tags:
 - bondage
 - 'n-c: X'
 date: 2002-05-08 00:00:00
+original_url: https://www.boundstories.net/storieslr/perfect_class.html
+categories:
+- Bound Stories
 ---
 
 The

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Plant(ed) 2 - The Diet Plan
 authors:
 - Baubleheadz
@@ -10,6 +9,12 @@ tags:
 - vore-ish
 - cons
 - X
+original_url: https://www.devouredstories.net/storieslr/planted2.html
+categories:
+- Devoured Stories
+date: 2007-12-07 00:00:00
+aliases:
+- /stories/1/01/01/planted-2-the-diet-plan/
 ---
 
 (story continues from [**Plant(ed)1: Her First**](planted.html))

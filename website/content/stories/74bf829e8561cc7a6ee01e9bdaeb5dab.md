@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Boxvan
 authors:
 - Spoonbender
@@ -14,6 +13,9 @@ tags:
 - reluct-nc
 - X
 date: 2017-05-07 00:00:00
+original_url: https://www.boundstories.net/storiesad/boxvan.html
+categories:
+- Bound Stories
 ---
 
 (c) 1997

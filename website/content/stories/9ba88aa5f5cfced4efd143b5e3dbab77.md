@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'The Perils of Pauline 2: Married Bliss Part 2'
 authors:
 - 64Fordman
@@ -31,6 +30,9 @@ tags:
 - cons
 - X
 date: 2014-07-04 00:00:00
+original_url: https://grometsplaza.net/world/machine/storieslr/perilsofpauline2b.html
+categories:
+- Machine
 ---
 
 story continued from [chapter two part 1](perilsofpauline2.html)

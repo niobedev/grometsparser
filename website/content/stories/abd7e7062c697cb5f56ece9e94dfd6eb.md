@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Click
 authors:
 - Secretive1
@@ -14,6 +13,12 @@ tags:
 - toys
 - cons-reluct
 - X
+original_url: https://www.boundstories.net/storiesad/click.html
+categories:
+- Bound Stories
+date: 2008-10-05 00:00:00
+aliases:
+- /stories/1/01/01/click/
 ---
 
 Click! The front door popped open. "Hi Honey, it's only me" my wife called.

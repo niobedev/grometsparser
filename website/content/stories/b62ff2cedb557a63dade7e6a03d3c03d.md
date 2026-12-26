@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Tales of the Tinkerer
 authors:
 - ZTVFemdomtales
@@ -20,6 +19,9 @@ tags:
 - cons-reluct
 - X
 date: 2016-11-11 00:00:00
+original_url: https://www.boundstories.net/storiessz/talesofthetinkerer.html
+categories:
+- Bound Stories
 ---
 
 **1: A Trial Run**

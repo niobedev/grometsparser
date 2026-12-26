@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Just Another Day at Work
 authors:
 - Darkraptor1
@@ -20,6 +19,9 @@ tags:
 - cons-nc
 - X
 date: 2006-09-25 00:00:00
+original_url: https://www.mummified.net/storiesek/just_another_day.html
+categories:
+- Mummified
 ---
 
 Adapted from an original idea by Pablo

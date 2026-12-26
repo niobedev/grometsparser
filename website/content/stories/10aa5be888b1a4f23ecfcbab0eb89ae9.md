@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Training Suit
 authors:
 - Lobo De la Sombra
@@ -15,6 +14,9 @@ tags:
 - reluct-cons
 - X
 date: 2010-03-23 00:00:00
+original_url: https://www.latexstories.net/storiessz/training_suit.html
+categories:
+- Latex Stories
 ---
 
 “And what,” Gina asked, “is that?”

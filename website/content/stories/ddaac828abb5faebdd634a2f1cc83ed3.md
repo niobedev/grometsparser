@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'Gai-Shift 11: The Sister with the Forward Tail'
 authors:
 - Rohana
@@ -13,6 +12,12 @@ tags:
 - capture
 - cons-nc
 - X
+original_url: https://www.boundstories.net/storiesek/gai_shift11.html
+categories:
+- Bound Stories
+date: 2009-03-30 00:00:00
+aliases:
+- /stories/1/01/01/gai-shift-11-the-sister-with-the-forward-tail/
 ---
 
 (story continues from [**Gai-Shift 10: Captain Zana Hoffsteder**](gai_shift10.html))_

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Laura's Couch 2
 authors:
 - Andrea Jordan
@@ -22,6 +21,9 @@ tags:
 - cons
 - X
 date: 2015-07-26 00:00:00
+original_url: https://www.packagedstories.net/storieslr/laurascouch2.html
+categories:
+- Packaged/Encasement
 ---
 
 story continues from [part one](laurascouch.html)

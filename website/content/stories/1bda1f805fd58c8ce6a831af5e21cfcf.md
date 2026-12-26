@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Solution
 authors:
 - RbrBill
@@ -15,6 +14,9 @@ tags:
 - cons
 - X
 date: 2003-02-16 00:00:00
+original_url: https://www.latexstories.net/storiessz/solution.html
+categories:
+- Latex Stories
 ---
 
 **Test Tube**

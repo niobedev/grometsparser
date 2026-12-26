@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Geri
 authors:
 - Zephyr
@@ -21,6 +20,9 @@ tags:
 - cons
 - X
 date: 2009-09-06 00:00:00
+original_url: https://www.boundstories.net/storiesek/geri.html
+categories:
+- Bound Stories
 ---
 
 He never really knew what to expect whenever he walked into that

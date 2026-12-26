@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Penny’s Chains
 authors:
 - West Coast Comet
@@ -24,6 +23,9 @@ tags:
 - cons
 - X
 date: 2015-08-21 00:00:00
+original_url: https://www.selfbound.net/storieslr/pennyschains.html
+categories:
+- Selfbound Stories
 ---
 
 **Box Load of Padlocks, Just What This Girl Needs**

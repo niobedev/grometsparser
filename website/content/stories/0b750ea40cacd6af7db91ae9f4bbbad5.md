@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Whatever You Want
 authors:
 - The White Knight
@@ -24,6 +23,9 @@ tags:
 - cons
 - X
 date: 2002-05-01 00:00:00
+original_url: https://www.boundstories.net/storiessz/whateveryouwant.html
+categories:
+- Bound Stories
 ---
 
 (Despite

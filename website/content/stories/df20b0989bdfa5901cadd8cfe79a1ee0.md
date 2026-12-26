@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Rubberized and Dollified
 authors:
 - DollMaster
@@ -17,6 +16,9 @@ tags:
 - cons-reluct
 - X
 date: 2012-06-17 00:00:00
+original_url: https://www.dollstories.net/storieslr/rubberized_dollified.html
+categories:
+- Doll Stories
 ---
 
 **Rubberized and Dollified**Or**How I Learned to Stop Worrying and Love the Latex**

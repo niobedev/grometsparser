@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'BBF 5: Into the Woods'
 authors:
 - The Watcher
@@ -26,6 +25,9 @@ tags:
 - cons
 - X
 date: 2015-05-19 00:00:00
+original_url: https://www.selfbound.net/storiesad/bbf5.html
+categories:
+- Selfbound Stories
 ---
 
 continued from [part four](bbf4.html)

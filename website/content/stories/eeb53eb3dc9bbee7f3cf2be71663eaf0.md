@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Alone in the House
 authors:
 - Slave Victoria
@@ -16,6 +15,9 @@ tags:
 - cons
 - X
 date: 2010-03-05 00:00:00
+original_url: https://www.boundstories.net/storiesad/aloneinthehouse.html
+categories:
+- Bound Stories
 ---
 
 We were all alone in the house, my husband and I. He grabbed a blanket and laid it in front of the fireplace and added some pillows to the pile. He grabbed my hand and led me to the blanket. Slowly he undressed me, lightly caressing my breasts as he unbuttoned my blouse, sliding it off my shoulders he gently kissed my shoulders. He unbuttoned my skirt and slid it down my legs to the floor. He slowly rubbed his hands up my legs reaching the top of my tights he pulled these off as well, kissing his way to my ankles.

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: My Selfbondage Experience
 authors:
 - memyselfanye
@@ -17,6 +16,9 @@ tags:
 - climax
 - cons
 - X
+original_url: https://www.selfbound.net/storieslr/my_sb_experience.html
+categories:
+- Selfbound Stories
 ---
 
 Probably my most memorable bondage experience came at the hands of

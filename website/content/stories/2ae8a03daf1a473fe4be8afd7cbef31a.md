@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Karens Punishment
 authors:
 - Ted S
@@ -23,6 +22,9 @@ tags:
 - reluct-nc
 - XX
 date: 2007-03-02 00:00:00
+original_url: https://www.latexstories.net/storiesek/karens_punishment.html
+categories:
+- Latex Stories
 ---
 
 The slave Karen has been in darkness for a long time now, her head is

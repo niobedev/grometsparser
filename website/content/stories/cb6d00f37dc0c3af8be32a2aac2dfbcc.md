@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Lake
 authors:
 - Marley
@@ -16,6 +15,9 @@ tags:
 - cons
 - X
 date: 2011-11-07 00:00:00
+original_url: https://grometsplaza.net/eroticstories/storieslr/lake.html
+categories:
+- Erotic Stories
 ---
 
 I was bathing in the local lake, late summers evening, calm water, sun reflecting off the surface of the peaceful liquid. All of a sudden I heard a rustle in the nearby trees, I swooped my wet hair in quickened motion to look behind, there he stood, that tall handsome stranger, he was awesome, tall dark handsome majestic, I didn't even try to hide my nakedness from his eyes.....

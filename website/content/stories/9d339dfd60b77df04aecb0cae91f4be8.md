@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'In the Land of the Dolls 5: And Then There Were Three'
 authors:
 - Cropsncuffs
@@ -23,6 +22,9 @@ tags:
 - cons
 - X
 date: 2018-03-10 00:00:00
+original_url: https://www.dollstories.net/storiesek/inthelandofthedolls5.html
+categories:
+- Doll Stories
 ---
 
 (story continues from [**In the Land of the Dolls 4: Out in the Garden**](inthelandofthedolls4.html))

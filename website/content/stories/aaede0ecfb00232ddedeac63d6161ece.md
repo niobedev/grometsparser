@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: My Wife Locked Up My Cock
 authors:
 - Sensual Robert
@@ -16,6 +15,9 @@ tags:
 - nc
 - XX
 date: 2021-04-10 00:00:00
+original_url: https://www.boundstories.net/storieslr/my_wife_locked_up_my_cock.html
+categories:
+- Bound Stories
 ---
 
 My Wife Locked Up My Cock - Sensual Robert

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Playing Maid
 authors:
 - Jackie Rabbit
@@ -19,6 +18,9 @@ tags:
 - reluct
 - X
 date: 2021-04-26 00:00:00
+original_url: https://grometsplaza.net/eroticstories/storieslr/playing_maid3.html
+categories:
+- Erotic Stories
 ---
 
 ### Part 3: Second Thoughts

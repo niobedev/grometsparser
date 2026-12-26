@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Sleep Tight, Pleasant Dreams!
 authors:
 - Jsmith7471
@@ -12,6 +11,9 @@ tags:
 - nc
 - X
 date: 2003-09-12 00:00:00
+original_url: https://www.mummified.net/storiessz/sleep_tight.html
+categories:
+- Mummified
 ---
 
 Scott enjoyed going out on travel for his company, occasionally. Sometimes

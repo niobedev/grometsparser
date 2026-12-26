@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Captive of an Evil Queen
 authors:
 - Jimdini
@@ -22,6 +21,12 @@ tags:
 - discovered
 - cons-nc
 - XX
+original_url: https://www.selfbound.net/storiesad/captiveofanevilqueen.html
+categories:
+- Selfbound Stories
+date: 2017-04-01 00:00:00
+aliases:
+- /stories/1/01/01/captive-of-an-evil-queen/
 ---
 
 Simple things can trigger happy memories, for me it’s the sound of a key in a lock, until now.

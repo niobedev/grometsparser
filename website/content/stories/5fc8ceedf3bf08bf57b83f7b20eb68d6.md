@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Captured Escort 5
 authors:
 - Sophia Usher
@@ -23,6 +22,12 @@ tags:
 - oral
 - nc
 - X
+original_url: https://grometsplaza.net/world/tg/storiesad/captured_escort5.html
+categories:
+- TG/CD Stories
+date: 2011-05-01 00:00:00
+aliases:
+- /stories/1/01/01/captured-escort-5/
 ---
 
 (story continues from [**Captured Escort 4**](captured_escort4.html))_

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Clubhouse Rules
 authors:
 - lckdnrbbr
@@ -13,6 +12,9 @@ tags:
 - cons
 - X
 date: 2010-06-30 00:00:00
+original_url: https://www.latexstories.net/storiesad/clubhouse_rules.html
+categories:
+- Latex Stories
 ---
 
 You walk into the club, and pay the lady at the ticket window / coat check. She takes your bag and coat, and then asks you an unexpected question.

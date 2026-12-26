@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Bondage Barbie 4
 authors:
 - Anne Gray
@@ -10,6 +9,12 @@ tags:
 - leather
 - nc
 - X
+original_url: https://www.boundstories.net/storiesad/bondage_barbie4.html
+categories:
+- Bound Stories
+date: 2005-04-17 00:00:00
+aliases:
+- /stories/1/01/01/bondage-barbie-4/
 ---
 
 (story continues from [**Bondage Barbie 3**](bondage_barbie3.html))_

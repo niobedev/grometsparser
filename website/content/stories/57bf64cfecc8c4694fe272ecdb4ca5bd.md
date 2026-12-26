@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Vivarium
 authors:
 - Garsponlin
@@ -26,6 +25,9 @@ tags:
 - cons
 - X
 date: 2019-12-20 00:00:00
+original_url: https://www.packagedstories.net/storiessz/thevivarium2.html
+categories:
+- Packaged/Encasement
 ---
 
 Continues from [part one](thevivarium.html)

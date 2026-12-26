@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Dating Process
 authors:
 - Druid5
@@ -23,6 +22,9 @@ tags:
 - cons-nc
 - X
 date: 2014-03-22 00:00:00
+original_url: https://www.dollstories.net/storiesad/datingprocess.html
+categories:
+- Doll Stories
 ---
 
 Samantha looked down at her map again, printed on a basic leaflet was the advertisement for a new dating service. She’d had boyfriends before but most had lasted merely weeks. Her only long term relationship had been with Mark, the sex was good but he’d started to talk about some pretty strange fetish with bondage. When he started talking about tying her up she’d decided it was too much for her. Since then her heart just wasn’t in it when the guys at the club were all over her. The dating services leaflet had been a glimmer of hope that she could finally swap her toys for the real thing once more.

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Initiation
 authors:
 - DollMaster
@@ -15,6 +14,9 @@ tags:
 - cons
 - X
 date: 2007-04-04 00:00:00
+original_url: https://www.latexstories.net/storiesek/initiation.html
+categories:
+- Latex Stories
 ---
 
 Kat had been waiting months for this day to come for months. The past three months

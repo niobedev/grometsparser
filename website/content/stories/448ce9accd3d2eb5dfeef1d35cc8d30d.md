@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Watcher
 authors:
 - Rubber Ballet
@@ -15,6 +14,9 @@ tags:
 - cons
 - X
 date: 2009-01-16 00:00:00
+original_url: https://www.latexstories.net/storiessz/the_watcher.html
+categories:
+- Latex Stories
 ---
 
 Jackie and Suzzie were on the train heading back home. They'd spent the day in city. The theory was that they were going to look for somewhere new to live. It turned out that it was just another excuse for Suzzie to torment Jackie in public.

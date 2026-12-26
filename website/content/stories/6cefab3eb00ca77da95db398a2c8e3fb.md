@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Emma-bot on Display
 authors:
 - Gromet
@@ -22,6 +21,9 @@ tags:
 - cons
 - X
 date: 2025-09-07 00:00:00
+original_url: https://www.maidbots.net/storiesek/emmabot_on_display2.html
+categories:
+- Maid-bot Stories
 ---
 
 ### Part 2

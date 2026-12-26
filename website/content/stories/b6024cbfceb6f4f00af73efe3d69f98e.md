@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Nurse Kat's Medical Examination
 authors:
 - Adam N. Eaves
@@ -16,6 +15,9 @@ tags:
 - cons
 - X
 date: 2012-04-06 00:00:00
+original_url: https://grometsplaza.net/eroticstories/storieslr/nursekatsmedicalexamination.html
+categories:
+- Erotic Stories
 ---
 
 I had to attend a private hospital for a medical examination for insurance purposes. I arrived on time and was pleasantly surprised to see how nice it was. It looked more like a hotel. I went into reception and showed them my appointment letter. I sat down for a couple of minutes and a nurse came up to me. She introduced herself as Staff Nurse Stone and we shook hands. She asked me to follow her. We went into a small office and she shut the door. She said the examination would take about an hour. She would ask some personal questions and then do the examination. She stood up opened another door in the office and led me in. There was bed in there, an armchair and various pieces of medical equipment. She handed me a gown and asked me to undress. I took my clothes off and hung them on a rail and went back into the other office and sat down beside the desk. Making sure the gown I had on was covering my private bits.

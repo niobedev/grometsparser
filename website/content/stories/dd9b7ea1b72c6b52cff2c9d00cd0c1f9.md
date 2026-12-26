@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: An Education
 authors:
 - Unknown
@@ -15,6 +14,9 @@ tags:
 - cons-reluct
 - X
 date: 2015-07-26 00:00:00
+original_url: https://grometsplaza.net/world/giantess/storiesad/aneducation.html
+categories:
+- Giantess & Shrinking
 ---
 
 Ms Summers placed her hand into the Tupperware and pulled out the tiny little naked man. He wriggled between her long fingers, and Ms Summers graced him with a warm smile from lips impossibly big. She never took her eyes off him as she addressed him. Whatever he said was too quiet to be heard, but he struggled with more vigour and beat futilely at the huge fingers that held him.

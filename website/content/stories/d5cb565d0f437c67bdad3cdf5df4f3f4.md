@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Reluctant Slave
 authors:
 - MasterKGray
@@ -22,6 +21,9 @@ tags:
 - cons
 - XX
 date: 2021-01-20 00:00:00
+original_url: https://www.boundstories.net/storieslr/the_reluctant_slave.html
+categories:
+- Bound Stories
 ---
 
 Hi, I’m Erin, I’ve always been a little taller than most other girls, by the time I was fourteen I was as tall as I am now, standing five foot eight inches. I was terribly thin back then and everyone made fun of the tall skinny girl with jet black hair and pale as snow skin with the haunting green eyes. I’m still self-conscious about my height around other women, but most guys are taller than me, and I don’t often wear heels because it makes me that much taller and then some guys are intimidated by that. I didn’t date much in high school, I was still really lanky with not much meat on my bones and most guys just weren’t that attracted to me. I think my face is pretty, and my emerald green eyes catch men’s glances, but I only dated a few guys and one seriously, he was a nerd, but he treated me like a queen. Unfortunately, he was only an inch taller than me and if I wore anything other than flats I looked a little taller and he hated that. He tried wearing lifts in his shoes but they were uncomfortable.

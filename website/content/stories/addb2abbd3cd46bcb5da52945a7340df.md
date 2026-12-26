@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Training Amy
 authors:
 - Normand
@@ -17,6 +16,9 @@ tags:
 - cons
 - X
 date: 2011-07-31 00:00:00
+original_url: https://www.boundstories.net/storiessz/trainingamy.html
+categories:
+- Bound Stories
 ---
 
 Prologue

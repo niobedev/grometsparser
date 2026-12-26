@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Jack & Monica
 authors:
 - Geisha
@@ -12,6 +11,9 @@ tags:
 - cons
 - X
 date: 2006-07-16 00:00:00
+original_url: https://www.dollstories.net/storiesek/jack_monica.html
+categories:
+- Doll Stories
 ---
 
 "Are you sure you want to go

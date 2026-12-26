@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Fugazi
 authors:
 - Mila V
@@ -17,6 +16,9 @@ tags:
 - nc
 - XXX
 date: 2021-10-19 00:00:00
+original_url: https://www.boundstories.net/storiesek/fugazi.html
+categories:
+- Bound Stories
 ---
 
 Seasonal work on a cruiser boat turned out to be quite a repetitive enterprise. After a few days of cruising tourists along the shore, I was bored out of my skull. Bikini girls brightened up my mood somewhat, but they didn't visit the boat often enough, favouring luxury yachts, and the constant stream of "all-inclusive" people mashed up in the solid mass of bodies smelling of booze and cheap perfume. I had no options but this summer contract, there was no other job for me. My ship was laid up for a few months, some legal issues with the cargo or something.

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: A Trip To The Cinema
 authors:
 - Rupes
@@ -20,6 +19,9 @@ tags:
 - cons
 - X
 date: 2015-03-12 00:00:00
+original_url: https://www.boundstories.net/storiessz/triptothecinema.html
+categories:
+- Bound Stories
 ---
 
 We had been friends for the longest time, however we had never let anything happen for random reasons, when Claire was single, I was not and when I was single Claire was in a relationship! It was just one of those things.

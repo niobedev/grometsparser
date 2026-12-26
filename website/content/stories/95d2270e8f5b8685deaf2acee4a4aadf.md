@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Adventures in Alanya
 authors:
 - Andi
@@ -14,6 +13,9 @@ tags:
 - cons-reluct
 - X
 date: 2008-06-10 00:00:00
+original_url: https://www.selfbound.net/storiesad/adventures_alanya.html
+categories:
+- Selfbound Stories
 ---
 
 The sun is hot today at almost 30 degrees and the sea is lovely and clear, at least as well as I can see from my hotel window. My name is Jodie and I am on vacation in Alanya, Turkey, the first time I have ever been abroad, having decided to take a gap year from university.

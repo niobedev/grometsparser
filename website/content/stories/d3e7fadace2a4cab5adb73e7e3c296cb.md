@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Machine 2a - Encased
 authors:
 - Christy
@@ -18,6 +17,9 @@ tags:
 - cons-nc
 - XX
 date: 2005-02-28 00:00:00
+original_url: https://grometsplaza.net/world/machine/storieslr/machine2a_encased.html
+categories:
+- Machine
 ---
 
 This story is obviously an extension, a sequel of sorts, to "[The Machine

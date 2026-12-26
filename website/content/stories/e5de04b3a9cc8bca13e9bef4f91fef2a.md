@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Game
 authors:
 - Rainbow Golding
@@ -8,6 +7,12 @@ tags:
 - bondage
 - cons
 - X
+original_url: https://www.boundstories.net/storiesek/the_game.html
+categories:
+- Bound Stories
+date: 2004-05-10 00:00:00
+aliases:
+- /stories/1/01/01/the-game/
 ---
 
 **The Game**

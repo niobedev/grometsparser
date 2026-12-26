@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Emma-bot on Display
 authors:
 - Gromet
@@ -17,6 +16,9 @@ tags:
 - cons
 - X
 date: 2026-02-01 00:00:00
+original_url: https://www.maidbots.net/storiesek/emmabot_on_display7.html
+categories:
+- Maid-bot Stories
 ---
 
 ### Part 7 – The Reset

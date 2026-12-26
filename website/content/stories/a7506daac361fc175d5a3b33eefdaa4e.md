@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Cindy, Lovedoll
 authors:
 - Gromet
@@ -20,6 +19,9 @@ tags:
 - X
 date: 2023-11-25 00:00:00
 slug: cindy-lovedoll-a7506daa
+original_url: https://www.boundstories.net/storiesad/cindy8.html
+categories:
+- Bound Stories
 ---
 
 ### **Chapter Eight: A Series of Unfortunate Events**

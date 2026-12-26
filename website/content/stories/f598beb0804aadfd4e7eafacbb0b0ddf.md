@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Escape
 authors:
 - Sup2
@@ -15,6 +14,9 @@ tags:
 - cons
 - X
 date: 2011-05-15 00:00:00
+original_url: https://grometsplaza.net/world/transformation/storiesek/escape.html
+categories:
+- Transformation
 ---
 
 Lenny's guys had been running for months now. They started as a group of eleven heading for the boarder, now they were down to two. He had never been the main man before. He was always under his boss, the infamous Capone. Since he had been shipped off to prison in California things had gone to hell. The cops who enjoyed the hospitality of his boss now hunted Lenny and his comrades. Some how now he and the last of his guys had ended up in Arizona. 

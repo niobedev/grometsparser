@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Another day of filming...?
 authors:
 - Robotunit8
@@ -24,6 +23,9 @@ tags:
 - X
 date: 2017-10-19 00:00:00
 slug: another-day-of-filming-3ccdd7b4
+original_url: https://www.maidbots.net/storiesad/anotherdayoffilming.html
+categories:
+- Maid-bot Stories
 ---
 
 *(As far as I know there is no adult channel that goes as far as having its actresses giving blow jobs during a programme. So that part at least is pure fantasy, but I just felt it would work for the story. I hope no one minds.)*

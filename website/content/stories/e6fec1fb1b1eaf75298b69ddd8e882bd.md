@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Stress Relief
 authors:
 - Darkraptor1
@@ -12,6 +11,9 @@ tags:
 - cons
 - X
 date: 2009-07-03 00:00:00
+original_url: https://www.mummified.net/storiessz/stress_relief.html
+categories:
+- Mummified
 ---
 
 Authors Note: This was originally going to be my entry for the short story contest, but I decided to go with another story instead.

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Game Day
 authors:
 - Normand
@@ -18,6 +17,9 @@ tags:
 - cons
 - X
 date: 2011-08-12 00:00:00
+original_url: https://www.boundstories.net/storiesek/gameday.html
+categories:
+- Bound Stories
 ---
 
 Amy gave the ribs a stir, put the lid back on the crock pot, and checked her apron. There were no spots., which was a good thing since the apron was for decoration, not effectiveness. She put the finishing touches to the crab dip, gave it a stir and a taste, nodded. She set the bowl on the tray and headed into the den.

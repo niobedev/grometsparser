@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Day I was Caught in Selfbondage
 authors:
 - Hershel Shaeffer
@@ -18,6 +17,9 @@ tags:
 - X
 date: 2003-05-05 00:00:00
 slug: the-day-i-was-caught-in-selfbondage-4ae4c31c
+original_url: https://www.selfbound.net/storiesad/day_I_was_caught.html
+categories:
+- Selfbound Stories
 ---
 
 The day I was caught in self-bondage.  No one else was at home. 

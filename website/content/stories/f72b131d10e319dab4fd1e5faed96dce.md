@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Prank
 authors:
 - Gromet
@@ -21,6 +20,9 @@ tags:
 - nc
 - XX
 date: 2021-07-26 00:00:00
+original_url: https://www.dollstories.net/storieslr/the_prank.html
+categories:
+- Doll Stories
 ---
 
 It was late in the 21st century, and robots had become commonplace, either in the home or on the street; people took them for granted now. Over time they had also been upgraded and now closely resembled their human counterparts, so close that it was sometimes difficult to tell them apart. The only difference now was the barcoding on the rear of the robot's neck and the control chip giving a signal that could be picked up with a hand heal scanning device, which was used mainly by the Cyber patrol division of the Police department that dealt with any matter relating to robots.

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'Paradice Lost 5: A Rare Gift'
 authors:
 - A Pensive Pen
@@ -31,6 +30,12 @@ tags:
 - denial
 - cons-reluct
 - X
+original_url: https://www.boundstories.net/storieslr/paradicelost5.html
+categories:
+- Bound Stories
+date: 2017-01-31 00:00:00
+aliases:
+- /stories/1/01/01/paradice-lost-5-a-rare-gift/
 ---
 
 (story continues from [**Paradice Lost 4**](paradicelost4.html))

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Leopard One Night
 authors:
 - Tigerstretch
@@ -17,6 +16,9 @@ tags:
 - reluct
 - XX
 date: 2020-03-12 00:00:00
+original_url: https://grometsplaza.net/spandex/storieslz/leopard_one_night.html
+categories:
+- Spandex
 ---
 
 “Aaaaaah! Home!... Home, Home, Home!”

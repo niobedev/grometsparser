@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Donna's Latest Meal
 authors:
 - Bnimrod
@@ -22,6 +21,9 @@ tags:
 - cons
 - X
 date: 2014-08-18 00:00:00
+original_url: https://www.devouredstories.net/storiesad/donnaslastestmeal.html
+categories:
+- Devoured Stories
 ---
 
 She sat on the beach partially upright in her lounge chair looking at him.

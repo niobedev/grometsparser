@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Asian Self bondage
 authors:
 - Asian slave
@@ -11,6 +10,12 @@ tags:
 - M+-f
 - cons-nc
 - XX
+original_url: https://www.selfbound.net/storiesad/asian_selfbondage.html
+categories:
+- Selfbound Stories
+date: 2001-09-05 00:00:00
+aliases:
+- /stories/1/01/01/asian-self-bondage/
 ---
 
 Hi gromet, this is the first time I’m writing to you, I’ve always been

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Viking Market
 authors:
 - Bill M
@@ -18,6 +17,9 @@ tags:
 - nc
 - XX
 date: 2024-08-20 00:00:00
+original_url: https://www.boundstories.net/storiessz/viking_market.html
+categories:
+- Bound Stories
 ---
 
 An excerpt from the *Welcome to the Viking Village* pamphlet:

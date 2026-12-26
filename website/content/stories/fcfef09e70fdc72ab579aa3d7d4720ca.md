@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Finishing School 10
 authors:
 - Rbbral
@@ -11,6 +10,9 @@ tags:
 - fem
 - cons
 - X
+original_url: https://www.latexstories.net/storiesek/finishing_school10.html
+categories:
+- Latex Stories
 ---
 
 **Part Ten**

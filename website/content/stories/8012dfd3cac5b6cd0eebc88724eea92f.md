@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: White Out
 authors:
 - Tonya
@@ -24,6 +23,9 @@ tags:
 - cons
 - X
 date: 2018-05-17 00:00:00
+original_url: https://www.selfbound.net/storiessz/whiteout.html
+categories:
+- Selfbound Stories
 ---
 
 This is one of those adventures that starts off simple enough, but in true Tonya fashion, things get all pear shaped soon enough. Somehow this nitwit decided that she needed to do a black and white tie then managed to pull it apart into two separate ties, and knowing her, prolly two more swirled ones somewhere down the road. She got it in her cobwebby little head that the white out adventure would be first, followed a week or so later by the “Black Out” version, which would be more ominous and, ya know, blackouty ... blackoutish … dark. The others would follow later. In theory, the first one would be a trial run for the second adventure to test some ideas and found out what it would be like to be stuck after dark in the new office.

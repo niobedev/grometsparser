@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Sue
 authors:
 - Excalibur
@@ -17,6 +16,9 @@ tags:
 - cons
 - X
 date: 2011-03-27 00:00:00
+original_url: https://www.selfbound.net/storiessz/sue.html
+categories:
+- Selfbound Stories
 ---
 
 Sue checked that she had everything she would need. This was going to be her toughest ever challenge, and she knew she had only two days to succeed. After that, it didn’t bear thinking about.

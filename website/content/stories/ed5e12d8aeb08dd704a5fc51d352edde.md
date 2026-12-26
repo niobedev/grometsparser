@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Ice Fall
 authors:
 - Jenny Bonici
@@ -21,6 +20,9 @@ tags:
 - cons-reluct
 - X
 date: 2005-08-26 00:00:00
+original_url: https://www.boundstories.net/storiesek/ice_fall.html
+categories:
+- Bound Stories
 ---
 
 I met Mandy at college and by the end of the first semester we were

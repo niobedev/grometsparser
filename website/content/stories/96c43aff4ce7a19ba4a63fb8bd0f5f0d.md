@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Ladyheart
 authors:
 - Lobo De La Sombra
@@ -11,6 +10,9 @@ tags:
 - nc
 - X
 date: 2006-04-05 00:00:00
+original_url: https://www.boundstories.net/storieslr/ladyheart.html
+categories:
+- Bound Stories
 ---
 
 It was approaching sunrise as

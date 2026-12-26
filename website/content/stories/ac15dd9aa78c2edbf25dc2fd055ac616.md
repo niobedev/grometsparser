@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: What's Good for the Goose
 authors:
 - Margaret B
@@ -14,6 +13,9 @@ tags:
 - cons
 - X
 date: 2009-09-27 00:00:00
+original_url: https://www.boundstories.net/storiessz/whatsgoodforthegoose.html
+categories:
+- Bound Stories
 ---
 
 Weird. Perverted. Sick!  Yes, it is all these things.  I do love it so!

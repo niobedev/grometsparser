@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Haves and the Have Knots
 authors:
 - R G Bargy
@@ -9,6 +8,9 @@ tags:
 - cons
 - X
 date: 2006-03-06 00:00:00
+original_url: https://www.boundstories.net/storiesek/haves_have_not.html
+categories:
+- Bound Stories
 ---
 
 Julia

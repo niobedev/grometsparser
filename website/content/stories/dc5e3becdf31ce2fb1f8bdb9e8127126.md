@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Ghostly Encounter
 authors:
 - earlofnexus
@@ -21,6 +20,9 @@ tags:
 - cons
 - XX
 date: 2022-10-29 00:00:00
+original_url: https://grometsplaza.net/special/halloween22/ghostly_encounter.html
+categories:
+- Halloween Specials
 ---
 
 Sarah had recently inherited an old cottage after her auntie had passed away. It needed some work to fix it up but it was just the break she needed to get onto the property ladder. She hadn't known her auntie well, mainly that she lived a secluded life and apart from Christmas and birthday cards, she never really saw her.

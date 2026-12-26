@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Low Cost Bondage
 authors:
 - Jenny Bonici
@@ -19,6 +18,9 @@ tags:
 - cons
 - X
 date: 2005-08-26 00:00:00
+original_url: https://www.boundstories.net/storieslr/low_cost_bondage.html
+categories:
+- Bound Stories
 ---
 
 A couple of years ago along with a group of our friends we formed a

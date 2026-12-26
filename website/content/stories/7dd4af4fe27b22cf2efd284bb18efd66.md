@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Tradition
 authors:
 - T S Fesseln
@@ -9,6 +8,12 @@ tags:
 - leather
 - cons
 - X
+original_url: https://www.boundstories.net/storiessz/tradition.html
+categories:
+- Bound Stories
+date: 2006-12-22 00:00:00
+aliases:
+- /stories/1/01/01/tradition/
 ---
 
 As long as Shelly could remember, their family has had a twisted little Christmas tradition that any clothes or such that you got, you had to model them to the rest of the family.  At least, that is what she had told Eric.  At first, when Eric was dating Shelly, the garments were mild, such as a t-shirt with snoopy dressed as Santa or a pair of red plaid polyester dress pants.  However, after they got married three years ago, the 'wearable' gifts he got more crass and risqué, such as a pair of Spongebob Squarepants boxers with his long nose centered over a certain area.  Last year was even worse.

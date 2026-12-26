@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Seeing Orange 3
 authors:
 - Latexcheeks
@@ -16,6 +15,9 @@ tags:
 - cons
 - X
 date: 2010-06-22 00:00:00
+original_url: https://www.latexstories.net/storiessz/seeing_orange3.html
+categories:
+- Latex Stories
 ---
 
 continued from [chapter 2/3](seeing_orange2.html)

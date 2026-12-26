@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Dungeons and Dragons
 authors:
 - thepinkbishop
@@ -29,6 +28,9 @@ tags:
 - reluct
 - XX
 date: 2025-11-15 00:00:00
+original_url: https://www.boundstories.net/storiesad/dungeons_and_dragons14.html
+categories:
+- Bound Stories
 ---
 
 ### Part 14

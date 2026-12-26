@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'Pony for Rent 2: Competition'
 authors:
 - Ron McIngle
@@ -22,6 +21,9 @@ tags:
 - cons
 - X
 date: 2013-10-21 00:00:00
+original_url: https://grometsplaza.net/world/ponygirl/storieslr/ponyforrent2.html
+categories:
+- Pony & Pet Girl
 ---
 
 (story continues from [**Pony for Rent 1: Training**](ponyforrent.html))

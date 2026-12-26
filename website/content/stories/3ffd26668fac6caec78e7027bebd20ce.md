@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Sheila
 authors:
 - Zephyr
@@ -17,6 +16,9 @@ tags:
 - reluct
 - XX
 date: 2020-08-29 00:00:00
+original_url: https://www.boundstories.net/storiessz/sheila4.html
+categories:
+- Bound Stories
 ---
 
 ### Part 4 - Home Games

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Andrea and the Mistress
 authors:
 - Chris Powell
@@ -13,6 +12,9 @@ tags:
 - cons-reluct
 - XX
 date: 2007-10-03 00:00:00
+original_url: https://www.boundstories.net/storiesad/andrea_mistress.html
+categories:
+- Bound Stories
 ---
 
 Andrea had a craving to visit a Mistress and finally it had come true. She had found a Mistress

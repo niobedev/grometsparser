@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The New Spring Line
 authors:
 - RubberH
@@ -21,6 +20,9 @@ tags:
 - cons
 - X
 date: 2018-10-02 00:00:00
+original_url: https://www.latexstories.net/storieslr/newspringline.html
+categories:
+- Latex Stories
 ---
 
 *The characters and situations in this story are a work of fiction. Permission to use the characters in this story has been given by their original creator, Andy Latex as noted in his blog Smooth Slick N Shiny. This story is meant as an ‘alternate reality’ of his fictional universe.*

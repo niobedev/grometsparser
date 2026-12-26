@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'Turmoil 15: Spinning Yarns'
 authors:
 - Ludwig
@@ -21,6 +20,9 @@ tags:
 - X
 date: 2011-07-26 00:00:00
 slug: turmoil-15-spinning-yarns-82bf15fa
+original_url: https://www.latexstories.net/storiessz/turmoil15.html
+categories:
+- Latex Stories
 ---
 
 continued from [part 14](turmoil14.html)

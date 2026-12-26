@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Locked Inside
 authors:
 - Michael Tremayne
@@ -13,6 +12,9 @@ tags:
 - cons
 - X
 date: 2009-01-26 00:00:00
+original_url: https://www.packagedstories.net/storieslr/locked_inside.html
+categories:
+- Packaged/Encasement
 ---
 
 I've recently had a rather hairy experience in a cage I was locked into, and it was ultimately due to a moment of carelessness that I should have known better about. I thought I'd just give a suggestion relating to combination padlocks, and relate the incident that happened to me just recently because I didn't pay full attention to this, and breached one of the basic ironcast rules I believe should be followed, especially in solo play with locks and containers. I'm referring to the type of combination padlock with several (usually 3 or 4) separate dials, where you can choose your own combination - not the type with a single dial which you turn clockwise and anti-clockwise, whose combination cannot be changed with any models I've seen of this type of lock.

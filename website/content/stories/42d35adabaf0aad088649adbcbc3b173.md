@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Cold Turkey
 authors:
 - Rbbral
@@ -23,6 +22,9 @@ tags:
 - reluct-cons
 - X
 date: 2013-01-12 00:00:00
+original_url: https://www.latexstories.net/storiesad/coldturkey.html
+categories:
+- Latex Stories
 ---
 
 **Chapter 1 – A Decision Made**

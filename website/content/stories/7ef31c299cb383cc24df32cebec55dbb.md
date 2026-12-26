@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Kate's Going to Sea
 authors:
 - Druid5
@@ -25,6 +24,9 @@ tags:
 - cons
 - X
 date: 2016-05-27 00:00:00
+original_url: https://www.latexstories.net/storiesek/katesgoingtosea.html
+categories:
+- Latex Stories
 ---
 
 Kate sat looking at the brochure, she had never been on a cruise before and the glossy pictures were making her regret that now. She had met Simon a year ago in a club and they had connected straight away. Simon was very much a free spirit and his small amount of personal items had merged into her flat with ease. He didn't need much as for months at a time he worked as an entertainer on board ships. The first time he had been away from her was hard, she had been lonely and bored without his little jokes and laughter. They had spoken daily but it lacked any passion that had cemented their romance. She had in the end had a couple of one night stands without his knowledge, they had been satisfying but we're nothing like him, and the guilt had just built up in the back of her mind. The first night Simon had come home they had spent the entire night together. She had eventually told him the truth and though he was hurt he quickly forgave her, she had been honest and 4 months was an eternity. Besides he could hardly criticise when he had entertained a couple of ladies in his cabin while away.

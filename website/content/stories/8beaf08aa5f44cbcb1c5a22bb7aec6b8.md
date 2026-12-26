@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Applied Latex 101
 authors:
 - Andie
@@ -22,6 +21,9 @@ tags:
 - cons
 - X
 date: 2025-08-16 00:00:00
+original_url: https://www.dollstories.net/storiesad/applied_latex_101.html
+categories:
+- Doll Stories
 ---
 
 As I stood there in the preparation chamber, I almost second-guessed myself. Having myself permanently sealed in latex for the rest of my life was, after all, an enormous commitment, but there had been too much planning, too much preparation to quit now. Plus, I knew deep down that it was what I really wanted. I hadn’t gotten off to anything else since I made the decision to do it almost two years ago.

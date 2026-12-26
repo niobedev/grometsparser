@@ -2,19 +2,36 @@ import os
 import re
 import yaml
 from datetime import datetime
-from bs4 import BeautifulSoup
+from bs4 import BeautifulSoup, UnicodeDammit
 from markdownify import markdownify as md
 import glob
 import argparse
 import hashlib
 import json
 
-from story_slugs import SlugRegistry, source_order
+from story_categories import categories_for
+from story_slugs import SlugRegistry, read_front_matter, source_order
 
 
 def url_to_filename(url):
     hash_obj = hashlib.md5(url.encode("utf-8"))
     return hash_obj.hexdigest()
+
+
+def find_date(html):
+    """Find the dd.mm.yy publication date printed near the end of a page."""
+    pattern = r"(?<![\d./-])(\d{1,2})[./-](\d{1,2})[./-](\d{4}|\d{2})(?![\d./-])"
+    for day, month, year in reversed(re.findall(pattern, html[-2000:])):
+        year = int(year)
+        if year < 100:
+            year += 2000 if year < 50 else 1900
+        try:
+            date = datetime(year, int(month), int(day))
+        except ValueError:
+            continue
+        if datetime(1995, 1, 1) <= date <= datetime.now():
+            return date
+    return None
 
 
 def parse_story_html(html, url, site_mapping=None):
@@ -23,20 +40,9 @@ def parse_story_html(html, url, site_mapping=None):
     metadata = {}
     metadata["original_url"] = url
 
-    if site_mapping and url in site_mapping:
-        metadata["subcategory"] = site_mapping[url]
-
-    plaza_header = soup.find(string=re.compile(r"Gromet's\s+Plaza"))
-    if plaza_header:
-        parent = plaza_header.find_parent()
-        if parent:
-            text = parent.get_text()
-            match = re.search(r"Plaza\s*(\w+\s*\w*)", text)
-            if match:
-                subcategory = match.group(1).strip()
-                if subcategory and subcategory != "Plaza":
-                    if "subcategory" not in metadata:
-                        metadata["subcategory"] = subcategory
+    categories = categories_for(url, site_mapping or {})
+    if categories:
+        metadata["categories"] = categories
 
     title = soup.find("h1")
     if title:
@@ -143,7 +149,28 @@ def parse_story_html(html, url, site_mapping=None):
 
     story_markdown = re.sub(r"\]\(#forum\)", "", story_markdown).strip()
 
+    if "date" not in metadata:
+        date = find_date(html)
+        if date:
+            metadata["date"] = date
+
     return metadata, story_markdown
+
+
+def read_html(filepath):
+    """Read a saved page, handling the archive's mix of encodings."""
+    with open(filepath, "rb") as f:
+        raw_html = f.read()
+
+    encoding = UnicodeDammit(raw_html, is_html=True).original_encoding
+    if encoding and encoding.lower() in ["iso-8859-1", "latin-1"]:
+        encoding = "cp1252"
+
+    try:
+        html_text = raw_html.decode(encoding or "utf-8", errors="replace")
+    except LookupError:
+        html_text = raw_html.decode("utf-8", errors="replace")
+    return html_text.replace("\x00", "")
 
 
 def load_url_map():
@@ -200,31 +227,17 @@ def convert_all_stories(force=False):
         )
 
         try:
-            with open(filepath, "rb") as f:
-                raw_html = f.read()
-
-            from bs4 import UnicodeDammit
-
-            dammit = UnicodeDammit(raw_html, is_html=True)
-            encoding = dammit.original_encoding
-
-            if encoding and encoding.lower() in ["iso-8859-1", "latin-1"]:
-                encoding = "cp1252"
-
-            try:
-                html_text = raw_html.decode(
-                    encoding or "utf-8", errors="replace"
-                ).replace("\x00", "")
-            except (UnicodeDecodeError, LookupError):
-                html_text = raw_html.decode("utf-8", errors="replace").replace(
-                    "\x00", ""
-                )
-
-            url = url_map.get(filename, f"https://grometsplaza.net/")
+            html_text = read_html(filepath)
+            url = url_map.get(filename, "https://grometsplaza.net/")
             metadata, content = parse_story_html(html_text, url, site_mapping)
 
             if "title" not in metadata:
                 metadata["title"] = "Untitled"
+
+            if os.path.exists(target_path):
+                aliases = read_front_matter(target_path).get("aliases")
+                if aliases:
+                    metadata["aliases"] = aliases
 
             slug = slugs.assign(hash_name, metadata)
             if slug:

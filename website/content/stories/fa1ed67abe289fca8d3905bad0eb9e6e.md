@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Why do we do It
 authors:
 - Jenny
@@ -12,6 +11,9 @@ tags:
 - cons
 - X
 date: 2002-08-18 00:00:00
+original_url: https://www.mummified.net/storiessz/why_we_do_it.html
+categories:
+- Mummified
 ---
 
 This is not so much a story as a

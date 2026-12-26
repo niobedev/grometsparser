@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Selfbondage Slave
 authors:
 - Apryllrain
@@ -21,6 +20,9 @@ tags:
 - cons
 - XX
 date: 2002-07-03 00:00:00
+original_url: https://www.selfbound.net/storiessz/selfbondage_slave.html
+categories:
+- Selfbound Stories
 ---
 
 It was rare for me to get the whole day at home alone, and believe me;

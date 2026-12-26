@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'Gai-Shift 2: Queen Lilla''s Mission'
 authors:
 - Rohana
@@ -13,6 +12,12 @@ tags:
 - toys
 - cons-nc
 - X
+original_url: https://www.boundstories.net/storiesek/gai_shift02.html
+categories:
+- Bound Stories
+date: 2009-01-21 00:00:00
+aliases:
+- /stories/1/01/01/gai-shift-2-queen-lillas-mission/
 ---
 
 (story continues from [**Gai-Shift 1: World of the Gai-Shift**](gai_shift01.html))_

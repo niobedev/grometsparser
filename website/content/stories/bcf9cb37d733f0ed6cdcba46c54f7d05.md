@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 100 Acres
 authors:
 - '5:19:24'
@@ -23,6 +22,9 @@ tags:
 - cons
 - X
 date: 2024-10-27 00:00:00
+original_url: https://grometsplaza.net/world/ponygirl/storiesek/one_hundred_acres.html
+categories:
+- Pony & Pet Girl
 ---
 
 ### Part 1

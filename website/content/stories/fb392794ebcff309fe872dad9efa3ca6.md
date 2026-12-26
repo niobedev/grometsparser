@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Playing Maid
 authors:
 - Jackie Rabbit
@@ -15,6 +14,9 @@ tags:
 - oral
 - XX
 date: 2020-09-05 00:00:00
+original_url: https://grometsplaza.net/eroticstories/storieslr/playing_maid2.html
+categories:
+- Erotic Stories
 ---
 
 ### Part 2

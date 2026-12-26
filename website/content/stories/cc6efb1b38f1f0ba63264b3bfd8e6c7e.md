@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Mermaid
 authors:
 - Albarez9
@@ -23,6 +22,9 @@ tags:
 - XX
 date: 2022-05-12 00:00:00
 slug: the-mermaid-cc6efb1b
+original_url: https://grometsplaza.net/world/transformation/storieslr/the_mermaid3.html
+categories:
+- Transformation
 ---
 
 ### **Act 3 – Slave Games**

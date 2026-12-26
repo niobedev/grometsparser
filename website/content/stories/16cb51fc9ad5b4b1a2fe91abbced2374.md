@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Duty Bound
 authors:
 - Guy le Bouc
@@ -23,6 +22,9 @@ tags:
 - cons
 - X
 date: 2023-07-09 00:00:00
+original_url: https://www.selfbound.net/storiesad/duty_bound3.html
+categories:
+- Selfbound Stories
 ---
 
 ### **Part 3: Switch and Bait**

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Willingly Transformed into Fembot
 authors:
 - Robowomanbot
@@ -17,6 +16,9 @@ tags:
 - cons
 - X
 date: 2019-01-20 00:00:00
+original_url: https://www.maidbots.net/storiessz/willinglytransformedintofembot.html
+categories:
+- Maid-bot Stories
 ---
 
 I had been sitting on my couch working on a new book on the history of the transgender community. I was in the editing stage of it so my mind was naturally wandering. I had been told by my doctor that we would have to delay hormone therapy because they needed to do more checks, though it was clear I would be able to get them once that had passed. It was just another tough step in the process of being transgender. I so wanted to see myself as female but even when I went all out I still was bugged by the fact that I looked like a man. My partner understood that, though she wasn’t transgender. She was an engineer, working at big time job at the nearby aerospace place.

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'The Victim 4: Turnabout 2'
 authors:
 - Anne Woolsey
@@ -11,6 +10,12 @@ tags:
 - sex
 - cons
 - X
+original_url: https://www.boundstories.net/storiessz/the_victim4.html
+categories:
+- Bound Stories
+date: 2009-01-03 00:00:00
+aliases:
+- /stories/1/01/01/the-victim-4-turnabout-2/
 ---
 
 (story continues from [**The Victim 3: Turnabout**](the_victim3.html))_

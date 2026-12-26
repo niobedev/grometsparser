@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: In Service of the Elders
 authors:
 - Wrapper's Delight and Red-Dreamer
@@ -16,6 +15,9 @@ tags:
 - reluct-nc
 - X
 date: 2007-05-13 00:00:00
+original_url: https://www.mummified.net/storiesek/in_service_elders.html
+categories:
+- Mummified
 ---
 
 “Alys Z'aelya, you have betrayed the trust that we Drow Elders have bestowed upon you," the ebony-skinned elder boomed, pointing down from his ornately carved desk. "You were forbidden from gathering medicines from our fungus forests and selling them to the surface."

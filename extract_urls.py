@@ -1,35 +1,14 @@
-import requests
 from bs4 import BeautifulSoup
 import json
+import os
+import sys
 import time
 import re
 
+import http_client
+from story_categories import SITE_NAMES
+
 BASE_URL = "https://grometsplaza.net/search.html"
-
-
-def get_site_name(site_num):
-    site_names = {
-        1: "Selfbound Stories",
-        2: "Mummified",
-        3: "Bound Stories",
-        4: "Latex Stories",
-        5: "Packaged/Encasement",
-        6: "Doll Stories",
-        7: "Maid-bot Stories",
-        8: "Spandex",
-        9: "Erotic Stories",
-        10: "Halloween Specials",
-        11: "Trashcan Stories",
-        12: "Devoured Stories",
-        13: "Buried & Sinking",
-        14: "Machine",
-        15: "Transformation",
-        16: "Giantess & Shrinking",
-        17: "TG/CD Stories",
-        18: "Pony & Pet Girl",
-        19: "Other Worlds",
-    }
-    return site_names.get(site_num, f"Site {site_num}")
 
 
 def get_story_urls_from_site(site_num):
@@ -37,7 +16,7 @@ def get_story_urls_from_site(site_num):
     ajax_url = "https://grometsplaza.net/search_ajax.php"
     print(f"Fetching site {site_num}: {base_url}")
 
-    response = requests.get(base_url)
+    response = http_client.get(base_url)
     response.raise_for_status()
     soup = BeautifulSoup(response.text, "html.parser")
 
@@ -57,10 +36,11 @@ def get_story_urls_from_site(site_num):
             ajax_params = {"site": site_num, "nstart": nstart}
             print(f"  Fetching nstart={nstart}...")
             try:
-                response = requests.get(ajax_url, params=ajax_params)
+                response = http_client.get(ajax_url, params=ajax_params)
                 response.raise_for_status()
                 soup = BeautifulSoup(response.text, "html.parser")
             except Exception as e:
+                # Keep what we have; main() merges, so nothing already known is lost
                 print(f"    Error at nstart {nstart}: {e}")
                 break
 
@@ -138,14 +118,20 @@ def get_story_urls_from_site(site_num):
     return unique_links, expected_count
 
 
+def load_json(path, default):
+    if not os.path.exists(path):
+        return default
+    with open(path, "r") as f:
+        return json.load(f)
+
+
 def main():
     all_story_urls = {}
     site_stats = {}
 
-    for site_num in range(1, 20):
+    for site_num, site_name in SITE_NAMES.items():
         try:
             links, expected = get_story_urls_from_site(site_num)
-            site_name = get_site_name(site_num)
 
             for link in links:
                 if link not in all_story_urls:
@@ -164,7 +150,7 @@ def main():
             time.sleep(0.5)
         except Exception as e:
             print(f"  Error fetching site {site_num}: {e}")
-            site_stats[site_num] = {"name": get_site_name(site_num), "error": str(e)}
+            site_stats[site_num] = {"name": site_name, "error": str(e)}
 
     print("\n" + "=" * 60)
     print("SITE STATISTICS")
@@ -185,13 +171,19 @@ def main():
     print("=" * 60)
     print(f"Total unique stories found: {len(all_story_urls)}")
 
-    urls_list = list(all_story_urls.keys())
+    if not all_story_urls:
+        print("No stories found on any site; leaving the existing files untouched")
+        sys.exit(1)
 
+    # Merge instead of overwriting, so a failed site can't drop known stories
+    known_urls = load_json("story_urls.json", [])
+    known = set(known_urls)
+    urls_list = known_urls + [url for url in all_story_urls if url not in known]
     with open("story_urls.json", "w") as f:
         json.dump(urls_list, f, indent=2)
-    print("Saved story URLs to story_urls.json")
+    print(f"Saved {len(urls_list)} story URLs to story_urls.json")
 
-    site_mapping = {url: site for url, site in all_story_urls.items()}
+    site_mapping = {**load_json("story_site_mapping.json", {}), **all_story_urls}
     with open("story_site_mapping.json", "w") as f:
         json.dump(site_mapping, f, indent=2)
     print("Saved site mapping to story_site_mapping.json")

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Just Another Box
 authors:
 - Grimm_Searcher
@@ -28,6 +27,9 @@ tags:
 - cons
 - XX
 date: 2024-09-01 00:00:00
+original_url: https://www.packagedstories.net/storiesek/justanotherbox3.html
+categories:
+- Packaged/Encasement
 ---
 
 ### Chapter 3: Girl In A Box dot com

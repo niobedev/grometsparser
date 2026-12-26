@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: First Spanking
 authors:
 - Jan Smith
@@ -21,6 +20,9 @@ tags:
 - XX
 date: 2004-04-10 00:00:00
 slug: first-spanking-ab1cb3c4
+original_url: https://www.selfbound.net/storiesek/first_spanking.html
+categories:
+- Selfbound Stories
 ---
 
 Monica ,who is a pen pal of mine, had been practicing self bondage

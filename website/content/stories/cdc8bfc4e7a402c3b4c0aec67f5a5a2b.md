@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Doll in the Park
 authors:
 - SFT
@@ -16,6 +15,9 @@ tags:
 - reluct
 - X
 date: 2010-08-24 00:00:00
+original_url: https://www.dollstories.net/storiesad/dollinthepark.html
+categories:
+- Doll Stories
 ---
 
 This story is covered by the Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported License ([https://creativecommons.org/licenses/by-nc-sa/3.0/](https://creativecommons.org/licenses/by-nc-sa/3.0/ "https://creativecommons.org/licenses/by-nc-sa/3.0/") )

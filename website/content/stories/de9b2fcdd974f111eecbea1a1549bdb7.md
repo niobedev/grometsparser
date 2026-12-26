@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Pleasant Valley Sunday
 authors:
 - Normand
@@ -19,6 +18,9 @@ tags:
 - cons
 - X
 date: 2013-09-26 00:00:00
+original_url: https://www.boundstories.net/storieslr/pleasantvalleysunday.html
+categories:
+- Bound Stories
 ---
 
 I toss back the last of my beer, pull the buds from my ears, set the iPod on the table. I glance at Amy. She's reading her Kindle and has a nearly full glass of wine. Drew is asleep in the lounge chair. The twins are playing in a pile of dirt.

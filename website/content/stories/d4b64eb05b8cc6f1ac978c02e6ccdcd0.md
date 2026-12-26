@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Automart
 authors:
 - 64Fordman
@@ -21,6 +20,9 @@ tags:
 - x
 date: 2017-01-29 00:00:00
 slug: automart-d4b64eb0
+original_url: https://www.trashcanstories.net/storiesad/automart.html
+categories:
+- Trashcan Stories
 ---
 
 Note: This very short story was inspired by the Dec. 6, 2016 New York Post.

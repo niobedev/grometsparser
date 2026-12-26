@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'Temple of Domina: Arianny'
 authors:
 - The Scribe of Domina
@@ -16,6 +15,9 @@ tags:
 - nc
 - X
 date: 2022-11-16 00:00:00
+original_url: https://grometsplaza.net/eroticstories/storiessz/temple_of_domina_arianny.html
+categories:
+- Erotic Stories
 ---
 
 “I’m tired of watching other women paw all over you,” Tabitha complained.

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Cheryl
 authors:
 - Anonymous
@@ -8,6 +7,12 @@ tags:
 - bond
 - cons
 - X
+original_url: https://www.boundstories.net/storiesad/cheryl.html
+categories:
+- Bound Stories
+date: 2001-11-05 00:00:00
+aliases:
+- /stories/1/01/01/cheryl/
 ---
 
 September 24, 1988

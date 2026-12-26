@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'Star Struck: Pamela''s Pet'
 authors:
 - ZTVFemdomtales
@@ -19,6 +18,9 @@ tags:
 - cons
 - X
 date: 2017-12-20 00:00:00
+original_url: https://www.boundstories.net/storiessz/star_struck.html
+categories:
+- Bound Stories
 ---
 
 I knew her before she was famous. That is something we’ve all heard before. Most people are just running their mouths and don’t mean what they say. That was not the case for Chuck Weston. He did know someone before they were famous. He knew her very, very well. Her name was Pamela Lotz. The world would come to know her as megastar fashion model simply called Pamela.

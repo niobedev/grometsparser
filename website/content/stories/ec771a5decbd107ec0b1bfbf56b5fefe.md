@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Transformation Vignettes
 authors:
 - Baubleheadz
@@ -22,6 +21,9 @@ tags:
 - cons
 - X
 date: 2018-05-20 00:00:00
+original_url: https://grometsplaza.net/world/transformation/storiessz/transformation_vignettes.html
+categories:
+- Transformation
 ---
 
 This collection of 6 vignettes contains a shameless plug of my Patreon page. I will continue to post some stories to free sites like this - I love contributing to the community. Please enjoy these vingnettes as much as I enjoyed writing and sharing them with you. You can support me and find more of my writing (in several genres) at <https://www.patreon.com/Baubleheadz>

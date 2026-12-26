@@ -1,6 +1,5 @@
 ---
 original_url: https://www.boundstories.net/storiessz/ye_olde_water_faire02.html
-subcategory: Bound Stories
 title: Ye Olde Water Faire
 authors:
 - The Technician
@@ -17,6 +16,8 @@ tags:
 - cons
 - X
 date: 2021-01-07 00:00:00
+categories:
+- Bound Stories
 ---
 
 ### Event 2: The Carousel

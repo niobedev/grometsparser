@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'Entering Rubber Society 3: The Fitting'
 authors:
 - LatexLadyLL
@@ -23,6 +22,9 @@ tags:
 - cons
 - X
 date: 2014-05-16 00:00:00
+original_url: https://www.latexstories.net/storiesek/enteringrubbersociety3.html
+categories:
+- Latex Stories
 ---
 
 story continued from [part two](enteringrubbersociety2.html)

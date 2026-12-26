@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Iced and Locked
 authors:
 - Seidenki
@@ -10,6 +9,9 @@ tags:
 - cons
 - X
 date: 2008-02-20 00:00:00
+original_url: https://www.selfbound.net/storiesek/iced_locked.html
+categories:
+- Selfbound Stories
 ---
 
 Peter looked curiously at the nondescript package Anna handed him, still wrapped for postage. It was large enough that it required two hands to hold, but it wasn't all that heavy.

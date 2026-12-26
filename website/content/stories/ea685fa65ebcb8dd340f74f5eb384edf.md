@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Out of the Way
 authors:
 - Pauleine
@@ -20,6 +19,9 @@ tags:
 - cons-reluct
 - XX
 date: 2011-12-14 00:00:00
+original_url: https://www.boundstories.net/storieslr/outoftheway.html
+categories:
+- Bound Stories
 ---
 
 My sister was coming over for dinner and my boyfriend was just being a huge pain in the ass. I am trying to cook and he is trying to touch and kiss me. The moron couldn’t see I was busy. I finally had had enough of his infantile behavior. I wasn’t going to have him ruin a pleasant dinner with me and my sister, so I decided to teach him not to pester me, then get rid of him for the evening. I’ll make some excuse for him, Meredith will understand. We live in a female led relationship were I make all of the decisions and run both the house and the bedroom. In fact, I keep him locked in chastity most of the time. I think that was why he was getting so frisky. He has been denied for a week with one more to go, maybe more now. When I could take a break I ordered him into our bedroom and told him to strip naked. The idiot thought we were going to have sex or something. Not today sweetie. His attitude changed when he saw me getting out my bondage bag and taking out several skeins of rope although he does like his bondage games.

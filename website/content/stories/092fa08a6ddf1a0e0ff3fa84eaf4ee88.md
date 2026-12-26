@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Married Life
 authors:
 - Rubber Phantom
@@ -23,6 +22,9 @@ tags:
 - cons
 - X
 date: 2017-01-29 00:00:00
+original_url: https://www.latexstories.net/storieslr/marriedlife.html
+categories:
+- Latex Stories
 ---
 
 **Part 1**

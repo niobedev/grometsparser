@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Recruit
 authors:
 - Megan Law
@@ -21,6 +20,9 @@ tags:
 - reluct
 - XX
 date: 2022-12-08 00:00:00
+original_url: https://grometsplaza.net/world/ponygirl/storieslr/renewal.html
+categories:
+- Pony & Pet Girl
 ---
 
 ### Renewal

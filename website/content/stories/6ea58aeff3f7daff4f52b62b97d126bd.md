@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Susan's Return
 authors:
 - SwitchMan
@@ -16,6 +15,9 @@ tags:
 - torture
 - XX
 date: 2005-10-23 00:00:00
+original_url: https://www.boundstories.net/storiessz/susans_return.html
+categories:
+- Bound Stories
 ---
 
 #### **Chapter 1 – Lost and Found**

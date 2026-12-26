@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Call Me Mistress
 authors:
 - Ann Onominos
@@ -30,6 +29,9 @@ tags:
 - X
 date: 2019-01-12 00:00:00
 slug: call-me-mistress-bba337b9
+original_url: https://www.boundstories.net/storiesad/callmemistress4.html
+categories:
+- Bound Stories
 ---
 
 story continued from [chapter three](callmemistress3.html)

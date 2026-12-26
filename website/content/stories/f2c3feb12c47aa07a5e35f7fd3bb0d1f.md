@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Another Date with Strand
 authors:
 - Max Roper
@@ -18,6 +17,9 @@ tags:
 - cons
 - X
 date: 2011-12-20 00:00:00
+original_url: https://www.boundstories.net/storiesad/anotherdatewithstrand.html
+categories:
+- Bound Stories
 ---
 
 continued from [Meeting Strand](../storieslr/meeting_strand.html)

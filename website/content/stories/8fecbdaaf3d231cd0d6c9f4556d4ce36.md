@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: My Pet Dog
 authors:
 - Garsponlin
@@ -27,6 +26,9 @@ tags:
 - cons-nc
 - X
 date: 2019-06-08 00:00:00
+original_url: https://grometsplaza.net/world/ponygirl/storieslr/mypetdog2.html
+categories:
+- Pony & Pet Girl
 ---
 
 story continues from [part one](mypetdog.html)

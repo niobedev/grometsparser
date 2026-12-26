@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'The Rivals 3: When It Rains, It Pours'
 authors:
 - Miss Fortune
@@ -28,6 +27,9 @@ tags:
 - cons-reluct
 - XX
 date: 2017-09-06 00:00:00
+original_url: https://www.selfbound.net/storieslr/rivals3.html
+categories:
+- Selfbound Stories
 ---
 
 Story continues from [part two](rivals2.html)

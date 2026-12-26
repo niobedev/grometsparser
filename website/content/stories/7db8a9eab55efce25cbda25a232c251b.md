@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: A Cat Named Misha
 authors:
 - Reblatex
@@ -11,6 +10,9 @@ tags:
 - cons
 - X
 date: 2005-11-02 00:00:00
+original_url: https://www.latexstories.net/storiesad/cat_named_misha.html
+categories:
+- Latex Stories
 ---
 
 “What can I wear? I have nothing right for the occasion!” shouted Anastasia,

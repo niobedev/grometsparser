@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Sophie Maid to be a Maidbot
 authors:
 - PoseMe
@@ -32,6 +31,9 @@ tags:
 - cons-reluct
 - X
 date: 2018-11-12 00:00:00
+original_url: https://www.maidbots.net/storiessz/sophiemaidtobeamaidbot.html
+categories:
+- Maid-bot Stories
 ---
 
 Story continues from [Part 1: Saturdays were Maid for Me](../storiessz/saturdaysweremaidforme.html) & [Part 2: Saturdays were Maid for You](../storiessz/saturdaysweremaidforyou.html) & [Part 3: Maidbots are Maid to Clean](https://www.maidbots.net/storieslr/maidbotsaremadetoclean.html)

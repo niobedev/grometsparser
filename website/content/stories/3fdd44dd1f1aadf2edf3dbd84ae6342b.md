@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Kim's Birthday Gift
 authors:
 - Gromet
@@ -25,6 +24,9 @@ tags:
 - cons
 - X
 date: 2005-03-03 00:00:00
+original_url: https://www.boundstories.net/storiesek/kims_birthday_gift.html
+categories:
+- Bound Stories
 ---
 
 **Part One**

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Mummification Pole
 authors:
 - Daniel Guy
@@ -15,6 +14,9 @@ tags:
 - cons-nc
 - X
 date: 2003-09-12 00:00:00
+original_url: https://www.mummified.net/storieslr/mummification_pole.html
+categories:
+- Mummified
 ---
 
 "It's a what?" asked McBride.

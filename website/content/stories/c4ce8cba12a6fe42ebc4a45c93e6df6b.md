@@ -1,6 +1,5 @@
 ---
 original_url: https://www.boundstories.net/storiesek/imasochist8.html
-subcategory: Bound Stories
 title: 'I, Masochist - Chapter 8: Shelly'
 authors:
 - The Technician
@@ -30,6 +29,8 @@ tags:
 - cons-reluct
 - XX
 date: 2014-03-30 00:00:00
+categories:
+- Bound Stories
 ---
 
 (story continues from [**I, Masochist - Chapter 7: Francine**](imasochist7.html))

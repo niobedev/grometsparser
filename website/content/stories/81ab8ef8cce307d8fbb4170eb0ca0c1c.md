@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: ERROR! I Think I'm The MaidBot
 authors:
 - PhoenixianSirenanna
@@ -14,6 +13,9 @@ tags:
 - cons
 - X
 date: 2023-01-23 00:00:00
+original_url: https://www.maidbots.net/storiesek/error_i_think_im_the_maidbot.html
+categories:
+- Maid-bot Stories
 ---
 
 I awoke on the floor in pain, Error messages flooding my mind! I was crumpled on my right side, my right leg curled up, and my left leg fully extended over it. My face and thus my line of sight, was facing towards a see through sliding glass patio door. I could see lightning flashing in the sky, but no rain or hail. My arms were lying outwards, with my right arm beneath me, and my left arm resting across my body, extended towards my other arm, and partially across it onto the floor.

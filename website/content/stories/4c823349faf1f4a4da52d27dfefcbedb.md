@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Living The Dream
 authors:
 - crushedwithdiapers
@@ -17,6 +16,9 @@ tags:
 - cons
 - X
 date: 2021-03-10 00:00:00
+original_url: https://www.trashcanstories.net/storieslr/living_the_dream.html
+categories:
+- Trashcan Stories
 ---
 
 #### Part 1 - Retirement:

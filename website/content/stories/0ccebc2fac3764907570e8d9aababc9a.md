@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Pleasure Poled
 authors:
 - Dana
@@ -15,6 +14,9 @@ tags:
 - cons
 - X
 date: 2011-01-04 00:00:00
+original_url: https://www.selfbound.net/storieslr/pleasure_poled.html
+categories:
+- Selfbound Stories
 ---
 
 I am 33 years old, 5' 8" tall slim with long legs and long blond hair and an ample pair of breasts and when I am in my day job as sales manager meeting new customers I'm often wearing something that excites me, my favourite being a nappy and plastic panties, if only they knew what I got up to in my free time. I have an ever increasing desire for sexual excitement and stimulation which involves, pain, bondage, dressing up and getting very messy. My latest adventure involves a lot of planning and preparation and over the previous weeks had been getting various pieces of equipment organised.

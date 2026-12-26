@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Grunge - Beer, Pizza and Dolls
 authors:
 - Northern Chill
@@ -11,6 +10,9 @@ tags:
 - nc
 - X
 date: 2006-11-30 00:00:00
+original_url: https://www.dollstories.net/storiesek/grunge.html
+categories:
+- Doll Stories
 ---
 
 "Yeah, baby, you know you're the one for me..... gulp... if ya come over tonight and spend a night with the Grungemeister, I can guarantee you'll be riding the crimson wave with me, Katie... Darlene.. Darlene!.. Hello?..Hello?...." a young man in his early 20's said into the cell phone before setting it aside in frustration and finishing off the rest of his beer in a single gulp. Belching loudly, Grunge leaned over for a semi cold piece of pepperoni pizza while images of naked and semi naked women flickered on a nearby television screen.

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Way We Love
 authors:
 - Tryskell
@@ -21,6 +20,9 @@ tags:
 - reluct-cons
 - X
 date: 2013-07-17 00:00:00
+original_url: https://www.boundstories.net/storiessz/waywelove.html
+categories:
+- Bound Stories
 ---
 
 It's my first attempt at writing and moreover in English. Even though the personages are based on people I know, this story is purely fictional. Thank you for your indulgence and I’d really appreciate your Feedback.

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: A Game for Some
 authors:
 - Walt A.K.A. Xan
@@ -22,6 +21,9 @@ tags:
 - rom
 - XX
 date: 2020-08-16 00:00:00
+original_url: https://www.boundstories.net/storiesek/a_game_for_some9.html
+categories:
+- Bound Stories
 ---
 
 Continues from [part eight](a_game_for_some8.html)_

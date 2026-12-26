@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Opa69 Selfbondage
 authors:
 - Opa69
@@ -10,6 +9,9 @@ tags:
 - cons
 - X
 date: 2006-07-30 00:00:00
+original_url: https://www.selfbound.net/storieslr/opa69_selfbondage.html
+categories:
+- Selfbound Stories
 ---
 
 This is an account of a selfbondage scene I did about one year

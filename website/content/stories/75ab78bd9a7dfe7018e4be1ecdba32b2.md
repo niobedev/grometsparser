@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Sex Worm
 authors:
 - PHF
@@ -18,6 +17,9 @@ tags:
 - cons
 - X
 date: 2012-04-16 00:00:00
+original_url: https://www.mummified.net/storiessz/sex_worm.html
+categories:
+- Mummified
 ---
 
 Kelly and Kris had confided their little secret to JoAnn, a trusted friend they had met this year in med school. Their secret being they liked to tie each other up and sexually torment each other. They had been at this for the entire year to date, but had to keep it hush, hush due to their third roommate Holly not knowing and to the best of Kelly and Kris’s knowledge would not approve one bit.

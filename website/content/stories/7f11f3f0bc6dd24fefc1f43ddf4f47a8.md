@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Inflating Prospects
 authors:
 - Kari Pink
@@ -20,6 +19,9 @@ tags:
 - cons-nc
 - X
 date: 2018-12-20 00:00:00
+original_url: https://www.dollstories.net/storiesek/inflatingprospects.html
+categories:
+- Doll Stories
 ---
 
 The soft, rustling of papers is far from enough to keep your thoughts at bay. Not even the clickity clack of a keyboard typing away would do so. No, if anything, it made things even more difficult. That anxiety that bubbles up in the back of your mind, lingering in every corner of every single line of thinking that dances across your inner conversations. Of course, part of what is causing the anxiety is the two people that happened to be making the noise.

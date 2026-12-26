@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: My New Girlfriend, Friday
 authors:
 - Grumpy
@@ -21,6 +20,9 @@ tags:
 - XX
 date: 2011-12-05 00:00:00
 slug: my-new-girlfriend-friday-5fc46036
+original_url: https://www.mummified.net/storieslr/mynewgirlfriend_friday.html
+categories:
+- Mummified
 ---
 
 Story entry in the 2011 Winter Fetish Stories Contest

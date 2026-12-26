@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: How to go Clubbing when you’re Single
 authors:
 - WannabeasuB
@@ -16,6 +15,9 @@ tags:
 - cons
 - X
 date: 2008-07-30 00:00:00
+original_url: https://www.selfbound.net/storiesek/howtogoclubbing.html
+categories:
+- Selfbound Stories
 ---
 
 **Part 1**

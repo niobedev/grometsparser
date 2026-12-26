@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Fetish Ball
 authors:
 - Sensual Erotic
@@ -16,6 +15,9 @@ tags:
 - cons
 - X
 date: 2008-02-01 00:00:00
+original_url: https://grometsplaza.net/world/tg/storiesek/fetish_ball.html
+categories:
+- TG/CD Stories
 ---
 
 This is a true story about one of my adventures. Whether you are a male or female reader should not matter as long as you understand the mental arousal derived from dressing for pleasure. My motto is don’t take it off, put it on for sex!!

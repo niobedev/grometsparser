@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Forgotten Lessons
 authors:
 - ElectroPainLover
@@ -26,6 +25,9 @@ tags:
 - cons-nc
 - XX
 date: 2016-11-11 00:00:00
+original_url: https://www.boundstories.net/storiesek/forgottenlessons.html
+categories:
+- Bound Stories
 ---
 
 Warning!  Some portions of this story contains elements of extreme pain, body modification, and blood which readers may find difficult and/or too graphic to read. If descriptive text of this nature bothers you, I recommend you find a lighter story to read. EPL

@@ -1,10 +1,12 @@
 ---
-original_url: https://grometsplaza.net/
 title: Self Bondage Fantasy
 authors:
 - Azn_Selfbondage
 tags:
 - n-a
+original_url: https://www.selfbound.net/storiessz/sb_fantasy.html
+categories:
+- Selfbound Stories
 ---
 
 \*

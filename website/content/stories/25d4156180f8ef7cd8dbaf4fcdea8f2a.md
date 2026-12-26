@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Erotic Magic Club Part 4
 authors:
 - Doug S
@@ -10,6 +9,9 @@ tags:
 - cons
 - X
 date: 2004-04-10 00:00:00
+original_url: https://www.packagedstories.net/storiesek/erotic_magic_club4.html
+categories:
+- Packaged/Encasement
 ---
 
 continued from [part 3](erotic_magic_club3.html)

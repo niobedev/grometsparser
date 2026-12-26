@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Training My Sub
 authors:
 - Jenny
@@ -12,6 +11,12 @@ tags:
 - firsttime
 - cons
 - X
+original_url: https://www.mummified.net/storiessz/training_sub.html
+categories:
+- Mummified
+date: 2001-04-14 00:00:00
+aliases:
+- /stories/1/01/01/training-my-sub/
 ---
 
 The story below is what every one wants who is into mummification.

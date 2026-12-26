@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Long Dark Nights
 authors:
 - M88
@@ -29,6 +28,9 @@ tags:
 - cons
 - XX
 date: 2017-08-15 00:00:00
+original_url: https://www.latexstories.net/storieslr/longdarknights.html
+categories:
+- Latex Stories
 ---
 
 Charley had only just found out about the world of latex, after a friend bought her a pair of latex leggings. Since then she had been seeing how far down the rabbit hole she could go in a week. She had been meet with a tidal wave of kinky fetish nightmares and sickeningly prevented images. She had unlocked a deep lake of hidden fantasies and desires within herself. After searching the internet for days, she found something which left her heart racing and her soul horny. On a heavy rubber and bondage forum based in the UK was an advert looking for a woman to be a long term rubber bondage prisoner. Charley had message the owner of the post saying how much she wanted to do it. She got a message back within 48 hours with a list of instruction of what to do.

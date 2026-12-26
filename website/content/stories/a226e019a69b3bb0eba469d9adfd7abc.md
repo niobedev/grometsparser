@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Mr. Williams Gets a Mouth Full
 authors:
 - Anonymous in NYC
@@ -17,6 +16,9 @@ tags:
 - cons
 - XX
 date: 2022-01-31 00:00:00
+original_url: https://www.boundstories.net/storieslr/mr_williams_gets_a_mouth_full.html
+categories:
+- Bound Stories
 ---
 
 In the past, Mr. Williams always went to The Center for his usual 24 hour bondage session, opting for a safe and clean experience. Sometimes he was more adventurous and opted to stay a week or more.

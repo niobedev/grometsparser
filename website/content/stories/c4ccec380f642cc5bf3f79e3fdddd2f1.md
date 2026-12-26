@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Skinny Dipping
 authors:
 - Tammy Murfin
@@ -20,6 +19,9 @@ tags:
 - cons-nc
 - X
 date: 2015-05-16 00:00:00
+original_url: https://www.devouredstories.net/storiessz/skinnydipping.html
+categories:
+- Devoured Stories
 ---
 
 Julie lived not far from the lake. Like all the lakes in this part of the country it was built to both control flooding and to store water during the long hot summer. The last few years had seen below normal rainfall so the lake was about 12 feet below its “full pool” level. Twelve feet vertically meant that a lot of dry land surrounded the remaining lake. Lakeside houses sat 1/4 mile from the lake, their docks, boats houses and even power boats high and dry in the middle of weed covered fields. There were lots of impromptu roads leading down to the lake, the trails of SUVs and pickups belonging to fishermen with dwindling hopes and high school couples seeking privacy – with high hopes.

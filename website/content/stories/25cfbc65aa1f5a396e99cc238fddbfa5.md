@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Squire's Surprise
 authors:
 - Squire
@@ -10,6 +9,9 @@ tags:
 - cons
 - XX
 date: 2002-07-18 00:00:00
+original_url: https://www.boundstories.net/storiessz/squires_surprise.html
+categories:
+- Bound Stories
 ---
 
 8

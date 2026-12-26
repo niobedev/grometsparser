@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Trials of Annie
 authors:
 - beanpoleuk
@@ -10,6 +9,9 @@ tags:
 - cons
 - X
 date: 2005-04-12 00:00:00
+original_url: https://www.selfbound.net/storiessz/trials_of_annie.html
+categories:
+- Selfbound Stories
 ---
 
 Trials of Annie by beanpoleuk

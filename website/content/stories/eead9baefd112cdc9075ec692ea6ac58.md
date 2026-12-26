@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Riding Lessons 2
 authors:
 - Tar Feathers
@@ -24,6 +23,9 @@ tags:
 - cons
 - X
 date: 2014-01-19 00:00:00
+original_url: https://www.selfbound.net/storieslr/ridinglessons2.html
+categories:
+- Selfbound Stories
 ---
 
 story continues from [part one](ridinglessons.html)

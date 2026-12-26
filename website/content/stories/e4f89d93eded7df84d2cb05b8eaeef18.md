@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'The Perils of Pauline 2: Married Bliss Part 4'
 authors:
 - 64Fordman
@@ -23,6 +22,9 @@ tags:
 - cons
 - X
 date: 2014-07-30 00:00:00
+original_url: https://grometsplaza.net/world/machine/storieslr/perilsofpauline4.html
+categories:
+- Machine
 ---
 
 (story continues from [**The Perils of Pauline 2: Married Bliss Part 3**](perilsofpauline3.html))

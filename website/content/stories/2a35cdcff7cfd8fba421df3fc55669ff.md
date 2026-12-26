@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Bondage Barbie 5
 authors:
 - Anne Gray
@@ -11,6 +10,12 @@ tags:
 - latex
 - nc
 - X
+original_url: https://www.boundstories.net/storiesad/bondage_barbie5.html
+categories:
+- Bound Stories
+date: 2005-04-17 00:00:00
+aliases:
+- /stories/1/01/01/bondage-barbie-5/
 ---
 
 (story continues from [**Bondage Barbie 4**](bondage_barbie4.html))_

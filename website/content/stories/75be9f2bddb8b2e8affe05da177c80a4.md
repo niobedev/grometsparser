@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: A is for Abduction
 authors:
 - DarqueSoul
@@ -19,6 +18,9 @@ tags:
 - cons-nc
 - X
 date: 2013-07-17 00:00:00
+original_url: https://www.boundstories.net/storiesad/aisforabduction.html
+categories:
+- Bound Stories
 ---
 
 **Chapter 1**

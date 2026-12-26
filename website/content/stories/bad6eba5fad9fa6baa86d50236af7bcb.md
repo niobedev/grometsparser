@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'The Longest Restraint 3: Prisoner in my Own Home'
 authors:
 - Matty
@@ -26,6 +25,9 @@ tags:
 - cons
 - X
 date: 2014-02-07 00:00:00
+original_url: https://www.selfbound.net/storieslr/longestrestraint3.html
+categories:
+- Selfbound Stories
 ---
 
 story continues from [part two](longestrestraint2.html)

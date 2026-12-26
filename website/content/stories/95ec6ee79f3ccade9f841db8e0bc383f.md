@@ -18,6 +18,8 @@ tags:
 - cons
 - X
 date: 2026-10-17 00:00:00
+categories:
+- Bound Stories
 ---
 
 ### 19. Stardust

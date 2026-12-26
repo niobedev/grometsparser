@@ -1,6 +1,5 @@
 ---
 original_url: https://www.boundstories.net/storieslr/mind_diary_of_a_judicial_slave11.html
-subcategory: Bound Stories
 title: 642, Mind Diary of a Judicial Slave
 authors:
 - The Technician
@@ -10,6 +9,8 @@ tags:
 - cons
 - X
 date: 2026-03-28 00:00:00
+categories:
+- Bound Stories
 ---
 
 ### Chapter Eleven - *The Truth Revealed*

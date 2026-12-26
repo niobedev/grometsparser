@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: A Good Girl?
 authors:
 - Pauleine
@@ -21,6 +20,9 @@ tags:
 - cons
 - XX
 date: 2012-06-28 00:00:00
+original_url: https://www.boundstories.net/storiesek/goodgirl.html
+categories:
+- Bound Stories
 ---
 
 I am a girl. I love being a girl. I love everything about being female but especially the control it gives me over boys. I used to think I was a good girl. That sort of changed with my latest boyfriend/slave. I would never think of being mean and bossy let alone tie some one up and hurt them. I was a good girl. I enjoyed being a good girl.

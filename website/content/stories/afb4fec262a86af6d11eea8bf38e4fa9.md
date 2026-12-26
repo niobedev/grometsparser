@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Karen's Compartmentalization
 authors:
 - trembleevermore
@@ -16,6 +15,9 @@ tags:
 - cons
 - X
 date: 2009-07-28 00:00:00
+original_url: https://www.latexstories.net/storiesek/karenscompartmentalization.html
+categories:
+- Latex Stories
 ---
 
 Karen had already been dripping sweat before she slid nervously between the sheets of her cocoon, but now that the air was ever so gradually being sucked out of the vacbed, she felt so wet she thought she might slide out one side.

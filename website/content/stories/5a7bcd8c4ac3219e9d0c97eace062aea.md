@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Captured Escort 10
 authors:
 - Sophia Usher
@@ -27,6 +26,9 @@ tags:
 - reluct-nc
 - XX
 date: 2014-06-23 00:00:00
+original_url: https://grometsplaza.net/world/tg/storiesad/captured_escort10.html
+categories:
+- TG/CD Stories
 ---
 
 (story continues from [**Captured Escort 9**](captured_escort9.html))

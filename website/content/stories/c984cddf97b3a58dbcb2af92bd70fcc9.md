@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Box
 authors:
 - yourbdtop
@@ -20,6 +19,9 @@ tags:
 - X
 date: 2010-11-07 00:00:00
 slug: the-box-c984cddf
+original_url: https://www.selfbound.net/storiesad/the_box.html
+categories:
+- Selfbound Stories
 ---
 
 Authors note: Well it has been a while since my last piece. So I figured I would write another one that is partially based in reality. It follows along the same theme as my first story “[You Wait](../storiessz/you_wait.html)”. Enjoy.

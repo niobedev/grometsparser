@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'Gai-Shift - Peregrine 6: The trap is set...'
 authors:
 - Rohana
@@ -23,6 +22,12 @@ tags:
 - climax
 - cons-reluct
 - X
+original_url: https://www.boundstories.net/storiesek/gaishift_peregrine6.html
+categories:
+- Bound Stories
+date: 2013-02-26 00:00:00
+aliases:
+- /stories/1/01/01/gai-shift-peregrine-6-the-trap-is-set.../
 ---
 
 (story continues from [**Gai-Shift - Peregrine 5: Petra's humiliation**](gaishift_peregrine5.html))_

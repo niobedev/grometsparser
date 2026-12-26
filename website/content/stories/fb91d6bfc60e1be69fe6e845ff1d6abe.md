@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Ken's Birthday Gift
 authors:
 - Jackrabbit
@@ -23,6 +22,9 @@ tags:
 - cons
 - X
 date: 2001-05-06 00:00:00
+original_url: https://www.boundstories.net/storiesek/kens_birthday_gift.html
+categories:
+- Bound Stories
 ---
 
 story continues from "[Cuckold](../storiesad/cuckold.html)"

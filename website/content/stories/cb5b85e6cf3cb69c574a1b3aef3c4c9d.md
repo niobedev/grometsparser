@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Cat & Krista's Capture
 authors:
 - encased4fun
@@ -18,6 +17,9 @@ tags:
 - nc
 - XX
 date: 2012-05-24 00:00:00
+original_url: https://www.boundstories.net/storiesad/catkristascapture.html
+categories:
+- Bound Stories
 ---
 
 This is my my first attempt at writing a fiction story, let me know what you think and if you'd like to see more.

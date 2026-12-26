@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'Alice & Amanda 4: Subbing Together'
 authors:
 - Alina Aamu
@@ -13,6 +12,12 @@ tags:
 - denial
 - cons
 - X
+original_url: https://www.boundstories.net/storiesad/alice_amanda4.html
+categories:
+- Bound Stories
+date: 2009-11-18 00:00:00
+aliases:
+- /stories/1/01/01/alice-amanda-4-subbing-together/
 ---
 
 (story continues from [**Alice & Amanda 3: Mistress Amanda**](alice_amanda3.html))_

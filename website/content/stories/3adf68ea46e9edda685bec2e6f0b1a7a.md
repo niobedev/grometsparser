@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Too Much Rope
 authors:
 - Jackie Rabbit
@@ -19,6 +18,9 @@ tags:
 - nc
 - XX
 date: 2020-04-04 00:00:00
+original_url: https://www.boundstories.net/storiessz/too_much_rope.html
+categories:
+- Bound Stories
 ---
 
 My husband and I had played at our unique adult games in the woods several times when the weather was warm, each turning out well enough for me, and him as well judging by his repeat performances. Ordinarily he was a once and done kind of man at home, but in the woods far enough from the road so as not to be able to hear it, (and of course in combination with our rope kink) he turned into an absolute animal.

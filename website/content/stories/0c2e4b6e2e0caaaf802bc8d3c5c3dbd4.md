@@ -1,6 +1,5 @@
 ---
 original_url: https://www.boundstories.net/storiesad/bringing_down_the_cult.html
-subcategory: Bound Stories
 title: Bringing Down the Cult
 authors:
 - The Technician
@@ -23,6 +22,8 @@ tags:
 - nc
 - XX
 date: 2023-04-23 00:00:00
+categories:
+- Bound Stories
 ---
 
 ### **Chapter One - A Meeting with Lacy**

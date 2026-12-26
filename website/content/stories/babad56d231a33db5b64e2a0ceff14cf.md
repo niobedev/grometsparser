@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Saving Privates Ryann
 authors:
 - Trash girl / 64Fordman
@@ -26,6 +25,9 @@ tags:
 - con-nc
 - X
 date: 2018-01-03 00:00:00
+original_url: https://www.trashcanstories.net/storiessz/savingprivatesryann.html
+categories:
+- Trashcan Stories
 ---
 
 Being the TV remote is boring.

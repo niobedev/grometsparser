@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Kristen & the Moot Court
 authors:
 - Zack
@@ -8,6 +7,10 @@ tags:
 - reluct
 - XX
 slug: kristen-the-moot-court-40a0ff95
+original_url: https://www.boundstories.net/storiesek/kristen_moot_court2.html
+categories:
+- Bound Stories
+date: 2002-07-16 00:00:00
 ---
 
 (story continues from [**Kristen & the Moot Court**](kristen_moot_court1.html))

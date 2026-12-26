@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: My Predicament3
 authors:
 - The Self Bound Latex Sub
@@ -11,6 +10,12 @@ tags:
 - fem
 - reluct
 - X
+original_url: https://www.latexstories.net/storieslr/my_predicament3.html
+categories:
+- Latex Stories
+date: 2002-02-14 00:00:00
+aliases:
+- /stories/1/01/01/my-predicament3/
 ---
 
 \*

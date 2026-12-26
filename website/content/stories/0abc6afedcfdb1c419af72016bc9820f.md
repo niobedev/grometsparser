@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: An Unfortunate Nights Work
 authors:
 - Worzel
@@ -18,6 +17,9 @@ tags:
 - cons
 - X
 date: 2010-10-03 00:00:00
+original_url: https://www.latexstories.net/storiesad/anunfortunatenightswork.html
+categories:
+- Latex Stories
 ---
 
 Toni was at a loose end one Saturday afternoon so Toni suggested going to their local fetish shop. Roni jumped at the chance owing to the fact she, being the sub had the washing to do!

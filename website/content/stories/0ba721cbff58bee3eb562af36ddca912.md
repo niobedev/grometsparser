@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Parasitic Love
 authors:
 - Tigerstretch
@@ -21,6 +20,9 @@ tags:
 - cons
 - X
 date: 2021-11-22 00:00:00
+original_url: https://grometsplaza.net/eroticstories/storieslr/parasitic_love04.html
+categories:
+- Erotic Stories
 ---
 
 ### Chapter 4 - So You Didn't Think You Would Be A Hero

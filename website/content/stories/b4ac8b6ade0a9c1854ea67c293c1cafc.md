@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Spandex Maids' Birthday Surprise
 authors:
 - The Spandex Maid
@@ -20,6 +19,9 @@ tags:
 - cons
 - X
 date: 2011-12-05 00:00:00
+original_url: https://grometsplaza.net/spandex/storieslz/spandexmaidsbirthdaysurprise.html
+categories:
+- Spandex
 ---
 
 This story was an entry into the 2011 Winter Fetish Story Contest

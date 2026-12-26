@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Another Year, Another Slave to Own
 authors:
 - Kristin Kailey
@@ -25,6 +24,9 @@ tags:
 - nc
 - XXX
 date: 2021-10-29 00:00:00
+original_url: https://grometsplaza.net/special/halloween21/another_year_another_slave.html
+categories:
+- Halloween Specials
 ---
 
 #### **Chapter One: Sunny Side Up**

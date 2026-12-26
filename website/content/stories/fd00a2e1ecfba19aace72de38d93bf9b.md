@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Locks
 authors:
 - Brandy Dewinter
@@ -8,6 +7,12 @@ tags:
 - bond
 - cons
 - X
+original_url: https://www.boundstories.net/storieslr/locks.html
+categories:
+- Bound Stories
+date: 2006-04-25 00:00:00
+aliases:
+- /stories/1/01/01/locks/
 ---
 
 “Are you sure you want to do

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Table Tied Mistake
 authors:
 - Johan
@@ -10,6 +9,9 @@ tags:
 - cons
 - X
 date: 2005-07-15 00:00:00
+original_url: https://www.selfbound.net/storiessz/table_tied_mistake.html
+categories:
+- Selfbound Stories
 ---
 
 The Table Tied Mistake by Johan

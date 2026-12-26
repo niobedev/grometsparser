@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Suspended
 authors:
 - Jan Smith
@@ -19,6 +18,9 @@ tags:
 - cons-reluct
 - X
 date: 2002-11-04 00:00:00
+original_url: https://www.selfbound.net/storiessz/suspended.html
+categories:
+- Selfbound Stories
 ---
 
 I have enjoyed self bondage for quite a while now. I have spent many

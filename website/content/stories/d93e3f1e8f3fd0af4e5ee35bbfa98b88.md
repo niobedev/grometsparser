@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Violet Lovedoll
 authors:
 - Snowdropviolet
@@ -19,6 +18,9 @@ tags:
 - XX
 date: 2020-12-19 00:00:00
 slug: violet-lovedoll-d93e3f1e
+original_url: https://www.dollstories.net/storiessz/violetlovedoll9.html
+categories:
+- Doll Stories
 ---
 
 ### Chapter 9 - A Slave's Pleasure

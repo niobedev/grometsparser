@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: An Engineer’s Approach to Selfbondage
 authors:
 - Techster
@@ -14,6 +13,9 @@ tags:
 - spank
 - cons-reluct
 - X
+original_url: https://www.selfbound.net/storiesek/engineer.html
+categories:
+- Selfbound Stories
 ---
 
 Since a child I have always been fascinated by

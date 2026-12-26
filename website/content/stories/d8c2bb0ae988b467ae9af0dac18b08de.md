@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Box
 authors:
 - Margaret B
@@ -13,6 +12,9 @@ tags:
 - cons
 - X
 date: 2017-05-07 00:00:00
+original_url: https://www.boundstories.net/storiesad/the_box.html
+categories:
+- Bound Stories
 ---
 
 This is not so much a short

@@ -28,6 +28,8 @@ tags:
 - cons
 - XX
 date: 2026-07-05 00:00:00
+categories:
+- Doll Stories
 ---
 
 “Honey, the hell is that?”

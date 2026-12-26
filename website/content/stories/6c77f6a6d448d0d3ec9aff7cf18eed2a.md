@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Clothes Make The Woman
 authors:
 - Jackie Rabbit
@@ -18,6 +17,12 @@ tags:
 - climax
 - cons-reluct
 - X
+original_url: https://grometsplaza.net/world/tg/storiesad/clothesmakethewoman.html
+categories:
+- TG/CD Stories
+date: 2012-12-23 00:00:00
+aliases:
+- /stories/1/01/01/the-clothes-make-the-woman/
 ---
 
 Sam, my husband of only three years and I had a pretty good relationship, but there was just something I couldn't put my finger on that kept bothering me. He was a work from home guy that sold things on the Internet that he never really owned first, a kind of a twenty percent middleman that found and sold things that others wanted. He made good money at it, although how good I wouldn't find out for some time. Deep down it seemed slightly dishonest to me even though he made no secret about what he did for his happy customers, but that wasn't what bothered me.

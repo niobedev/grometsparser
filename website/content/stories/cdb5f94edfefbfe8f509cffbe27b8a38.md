@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Blue Mummy
 authors:
 - Morniel
@@ -20,6 +19,9 @@ tags:
 - cons
 - X
 date: 2008-05-15 00:00:00
+original_url: https://www.mummified.net/storiesad/blue_mummy.html
+categories:
+- Mummified
 ---
 
 Max smiled to himself as he checked the blue nylon carryall to be sure it contained everything he would need. Satisfied, he zipped the bag and slung it over his shoulder, then stepped out of the studio apartment. Pausing only to lock the door, he walked quickly to the elevator, and punched the button. The lift stopped and the doors slid open; a couple of other people were already in the car riding down to the parking level. One was a woman about his mother’s age, with a neatly-marked Dalmatian on a black lead, and the other was a woman he saw from time to time but didn’t really know other than to say hello to.

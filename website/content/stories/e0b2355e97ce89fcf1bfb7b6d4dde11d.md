@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: When You Come at the CEO
 authors:
 - Tonya Souther
@@ -23,6 +22,9 @@ tags:
 - nc
 - XX
 date: 2025-04-13 00:00:00
+original_url: https://www.packagedstories.net/storiessz/when_you_come_at_the_ceo.html
+categories:
+- Packaged/Encasement
 ---
 
 I sat in the CEO's office listening to him dissect my grand scheme to oust him and take over the company. It had almost worked, too, but he caught wind of it in time - he wouldn't tell me how - and stopped it cold, retaining control and majority ownership.

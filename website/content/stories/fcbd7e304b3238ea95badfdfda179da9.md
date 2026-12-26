@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Wild Idea
 authors:
 - Prometheus
@@ -12,6 +11,9 @@ tags:
 - cons
 - X
 date: 2006-02-09 00:00:00
+original_url: https://www.boundstories.net/storiessz/wild_idea.html
+categories:
+- Bound Stories
 ---
 
 I was browsing the net a few weeks ago and came across a

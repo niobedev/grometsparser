@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Finishing School
 authors:
 - Rbbral
@@ -11,6 +10,12 @@ tags:
 - FF
 - reluct
 - X
+original_url: https://www.latexstories.net/storiesek/finishing_school1.html
+categories:
+- Latex Stories
+date: 2006-04-22 00:00:00
+aliases:
+- /stories/1/01/01/finishing-school/
 ---
 
 **Part One**

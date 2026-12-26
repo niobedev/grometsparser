@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: More Every Two Weeks
 authors:
 - Jeza
@@ -22,6 +21,12 @@ tags:
 - climax
 - cons-nc
 - X
+original_url: https://www.boundstories.net/storieslr/moreeverytwoweeks.html
+categories:
+- Bound Stories
+date: 2014-01-24 00:00:00
+aliases:
+- /stories/1/01/01/more-every-two-weeks/
 ---
 
 Peter was in the spare bedroom; his wife Janet had tied him in a kneeling position. He was naked, fitted with a metal cock cage that his cock was straining against, his hands were tied palm to palm behind him, with more rope around his arms and chest keeping his arms immobile, his legs were tied at the ankles and knees and tightly clinched, a further rope ran from the ropes around his chest to the ceiling stopping him from lying down. Janet had used a hemp rope, it was harder than the cotton rope and bit into his flesh more, but she was in control now and he felt he had lost the choice. His mouth was open, held there by a ring gag tightly buckled behind his head.

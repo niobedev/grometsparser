@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Self Inflicted
 authors:
 - Tied Tightly
@@ -9,6 +8,9 @@ tags:
 - cons
 - X
 date: 2003-12-06 00:00:00
+original_url: https://www.selfbound.net/storiessz/self_inflicted.html
+categories:
+- Selfbound Stories
 ---
 
 Self Inflicted

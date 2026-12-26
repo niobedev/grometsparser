@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Vanity Mare
 authors:
 - thepinkbishop
@@ -19,6 +18,9 @@ tags:
 - cons
 - X
 date: 2025-04-26 00:00:00
+original_url: https://grometsplaza.net/world/ponygirl/storiessz/vanity_mare.html
+categories:
+- Pony & Pet Girl
 ---
 
 ### Part 1

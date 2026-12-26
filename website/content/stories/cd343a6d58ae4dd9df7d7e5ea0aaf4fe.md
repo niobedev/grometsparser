@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'Please Keep Your Ticket With You 3: Like Flies'
 authors:
 - Andy Latex
@@ -20,6 +19,9 @@ tags:
 - nc
 - X
 date: 2011-07-13 00:00:00
+original_url: https://www.latexstories.net/storieslr/pleasekeepyourticket3.html
+categories:
+- Latex Stories
 ---
 
 continued from [part 2](pleasekeepyourticket2.html)

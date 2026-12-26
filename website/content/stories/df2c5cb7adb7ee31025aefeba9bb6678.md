@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Personnel Decisions
 authors:
 - Northern Chill
@@ -11,6 +10,9 @@ tags:
 - nc
 - X
 date: 2006-12-26 00:00:00
+original_url: https://www.dollstories.net/storieslr/personnel_decisions.html
+categories:
+- Doll Stories
 ---
 
 Colleen looked over the financial report she was given by her company's

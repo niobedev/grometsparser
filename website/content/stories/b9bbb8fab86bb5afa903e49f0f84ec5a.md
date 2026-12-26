@@ -15,6 +15,8 @@ tags:
 - X
 date: 2026-10-17 00:00:00
 slug: bdsm-boot-camp-b9bbb8fa
+categories:
+- Bound Stories
 ---
 
 ### Chapter Nineteen: A Week of Control

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Bones In The Dungeon 3
 authors:
 - Jackie Rabbit
@@ -23,6 +22,9 @@ tags:
 - medieval
 - cons-nc
 - XX
+original_url: https://www.boundstories.net/storiesad/bonesinthedungeon3.html
+categories:
+- Bound Stories
 ---
 
 (story continues from [**The Bones In The Dungeon**](bonesinthedungeon2.html))

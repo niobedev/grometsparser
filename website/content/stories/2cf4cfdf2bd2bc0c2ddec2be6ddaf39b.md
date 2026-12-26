@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Dive
 authors:
 - Tigerstretch
@@ -25,6 +24,9 @@ tags:
 - reluct
 - XX
 date: 2022-02-23 00:00:00
+original_url: https://grometsplaza.net/eroticstories/storiesad/dive5.html
+categories:
+- Erotic Stories
 ---
 
 ### Chapter 5 - Punishment is Happiness

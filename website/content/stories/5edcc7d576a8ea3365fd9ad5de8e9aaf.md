@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: A Plan Goes Awry
 authors:
 - Jon Deets
@@ -21,6 +20,9 @@ tags:
 - cons
 - X
 date: 2024-11-24 00:00:00
+original_url: https://www.boundstories.net/storieslr/a_plan_goes_awry.html
+categories:
+- Bound Stories
 ---
 
 I had a full night planned for my slave wife. I left her a note telling her to be prepared for an epic D/s night. Darkness came and I ordered her to go over to our casita where I had left her wrist and ankle cuffs, a collar with a leash, a black very short skirt, and a thin chain halter top which left her breasts fully exposed. I prepared our BDSM playroom, put in my favorite slave training dvd, and texted her to come back to the house. I knew her heart must be pounding and her stomach churning as she crossed the yard with a breeze blowing up her skirt (no panties) and her virtually naked top exposed for anyone to see.

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: 'Entering Rubber Society 4: The Streets'
 authors:
 - LatexLadyLL
@@ -22,6 +21,9 @@ tags:
 - cons
 - X
 date: 2014-06-17 00:00:00
+original_url: https://www.latexstories.net/storiesek/enteringrubbersociety4.html
+categories:
+- Latex Stories
 ---
 
 story continued from [part three](enteringrubbersociety3.html)

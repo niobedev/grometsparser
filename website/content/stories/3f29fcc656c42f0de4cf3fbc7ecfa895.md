@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Vicki & the Straitjacket
 authors:
 - Rupes
@@ -22,6 +21,9 @@ tags:
 - cons
 - X
 date: 2015-07-31 00:00:00
+original_url: https://www.boundstories.net/storiessz/vickiandthestraitjacket.html
+categories:
+- Bound Stories
 ---
 
 It was a cold dark Thursday afternoon. I had been quiet at work so was at home tidying up our bedroom. We have a whole load of toys and recently we had become a little remiss in putting them away! So we lived in constant fear of the doorbell, just in case we had left something lying around!

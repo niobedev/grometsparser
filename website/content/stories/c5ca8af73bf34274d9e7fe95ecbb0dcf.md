@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Tupperware Girl
 authors:
 - Adam N. Eaves
@@ -12,6 +11,9 @@ tags:
 - cons
 - X
 date: 2007-06-04 00:00:00
+original_url: https://grometsplaza.net/spandex/storieslz/tupperware_girl.html
+categories:
+- Spandex
 ---
 
 Ian undressed his little slave girl ready for her pre-bondage bath.

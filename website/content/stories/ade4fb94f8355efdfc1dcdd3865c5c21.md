@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Screwed
 authors:
 - Jenny Bonici
@@ -23,6 +22,9 @@ tags:
 - cons
 - X
 date: 2006-05-15 00:00:00
+original_url: https://www.boundstories.net/storiessz/screwed.html
+categories:
+- Bound Stories
 ---
 
 **Or - Sometimes You Can Get Too Much Of A Good Thing**

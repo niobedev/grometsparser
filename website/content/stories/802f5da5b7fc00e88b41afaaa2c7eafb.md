@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: Pantyhose Dolls
 authors:
 - Northern Chill
@@ -12,6 +11,9 @@ tags:
 - boxed
 - nc
 - X
+original_url: https://www.dollstories.net/storieslr/pantyhose_dolls.html
+categories:
+- Doll Stories
 ---
 
 The taxi slowed down as it reached a three story building to its' right and pulled into a nearby parking lot. The cab stopped next to the side entrance and a dark haired woman wearing a rain jacket and carrying a bag over her right shoulder stepped out. After paying the driver, the woman stood for a minute and looked at the building pensively.

@@ -1,5 +1,4 @@
 ---
-original_url: https://grometsplaza.net/
 title: The Meeting
 authors:
 - Voodoo
@@ -15,6 +14,9 @@ tags:
 - cons
 - X
 date: 2002-05-14 00:00:00
+original_url: https://www.selfbound.net/storieslr/the_meeting.html
+categories:
+- Selfbound Stories
 ---
 
 Jessica was amazed at how fast everything had gone. It seemed like only
