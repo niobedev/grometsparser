@@ -1,0 +1,9 @@
+{{- /* Series key and part number from a story's source URL, or false if it has none. */ -}}
+{{- $result := false -}}
+{{- with .Params.original_url -}}
+  {{- with findRESubmatch `^(.*?[^0-9_/])_*0*([0-9]*)\.html?$` (lower .) 1 -}}
+    {{- $m := index . 0 -}}
+    {{- $result = dict "key" (index $m 1) "n" (int (index $m 2 | default "1")) -}}
+  {{- end -}}
+{{- end -}}
+{{- return $result -}}
