@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 import os
-import re
 import sys
 import json
 import subprocess
@@ -8,7 +7,6 @@ import hashlib
 import glob
 from datetime import datetime
 from bs4 import BeautifulSoup
-import requests
 
 
 def url_to_filename(url):
@@ -53,7 +51,7 @@ def main():
     for f in glob.glob(os.path.join(stories_dir, "*.html")):
         existing_html.add(os.path.basename(f))
 
-    print("\n[1/4] Extracting story URLs...")
+    print("\n[1/3] Extracting story URLs...")
     venv_python = sys.executable
     rc, stdout, stderr = run_command(f"{venv_python} extract_urls.py")
     if rc != 0:
@@ -69,19 +67,7 @@ def main():
 
     url_to_file = {url_to_filename(url) + ".html": url for url in urls}
 
-    new_files = []
-    for filename in existing_html:
-        if filename not in url_to_file:
-            continue
-        url = url_to_file[filename]
-        new_title = get_title_from_html(os.path.join(stories_dir, filename))
-        if new_title:
-            new_files.append((filename, new_title))
-
-    if new_files:
-        print(f"\n[2/4] {len(new_files)} new stories to process")
-
-    print("\n[3/4] Downloading new stories...")
+    print("\n[2/3] Downloading new stories...")
     venv_python = sys.executable
     rc, stdout, stderr = run_command(f"{venv_python} download_stories.py")
     if rc != 0:
@@ -102,7 +88,7 @@ def main():
         print("\nNo new stories downloaded.")
         print("Checking for updates to existing stories...")
 
-    print("\n[4/4] Converting stories to markdown...")
+    print("\n[3/3] Converting stories to markdown...")
     venv_python = sys.executable
     rc, stdout, stderr = run_command(f"{venv_python} convert_to_markdown.py")
     if rc != 0:
@@ -121,13 +107,20 @@ def main():
 
         print(f"\nCommitting changes: {commit_msg}")
 
-        rc, stdout, stderr = run_command("git add stories/ website/content/stories/")
+        rc, stdout, stderr = run_command(
+            "git add stories/ website/content/stories/"
+            " story_urls.json story_site_mapping.json"
+        )
         if rc != 0:
             print(f"git add failed: {stderr}")
 
-        rc, stdout, stderr = run_command(f'git commit -m "{commit_msg}"')
+        # Titles come from scraped pages, so never pass them through a shell
+        result = subprocess.run(
+            ["git", "commit", "-m", commit_msg], capture_output=True, text=True
+        )
+        rc, stdout, stderr = result.returncode, result.stdout, result.stderr
         if rc != 0:
-            if "nothing to commit" in stderr:
+            if "nothing to commit" in stdout:
                 print("No changes to commit.")
             else:
                 print(f"git commit failed: {stderr}")

@@ -26,7 +26,7 @@ def main():
     site_mapping = load_json("story_site_mapping.json", {})
     counts = Counter()
 
-    for path in glob.glob(os.path.join(CONTENT_DIR, "*.md")):
+    for path in glob.glob(os.path.join(CONTENT_DIR, "[0-9a-f]*.md")):
         hash_name = os.path.basename(path)[:-3]
         metadata = read_front_matter(path)
         added = {}

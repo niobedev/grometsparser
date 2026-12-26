@@ -57,7 +57,7 @@ class SlugRegistry:
     def __init__(self, content_dir):
         self.owners = {}
         self.slugs = {}
-        for path in sorted(glob.glob(os.path.join(content_dir, "*.md"))):
+        for path in sorted(glob.glob(os.path.join(content_dir, "[0-9a-f]*.md"))):
             hash_name = os.path.basename(path)[:-3]
             metadata = read_front_matter(path)
             if metadata.get("slug"):
@@ -79,7 +79,7 @@ class SlugRegistry:
 def repair(content_dir, url_by_hash):
     """Add slugs to existing stories whose URLs clash. Safe to re-run."""
     groups = {}
-    for path in glob.glob(os.path.join(content_dir, "*.md")):
+    for path in glob.glob(os.path.join(content_dir, "[0-9a-f]*.md")):
         metadata = read_front_matter(path)
         if not metadata.get("slug"):
             groups.setdefault(permalink_key(metadata), []).append((path, metadata))
