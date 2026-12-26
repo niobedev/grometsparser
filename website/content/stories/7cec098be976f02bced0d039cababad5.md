@@ -15,6 +15,10 @@ tags:
 original_url: https://www.dollstories.net/storiesek/easy_riding_doll.html
 categories:
 - Doll Stories
+date: 2009-01-01 00:00:00
+date_precision: year
+aliases:
+- /stories/1/01/01/easy-riding-doll/
 ---
 
 The motorcycle roared to life as the ignition was turned on and exhaust fumes spewed out its' chrome exhaust. Sitting on it was a red haired woman who sat astride the cycle and reveled in the power between her legs. She ran her hands up and down the black leather seat and chrome handlebars.

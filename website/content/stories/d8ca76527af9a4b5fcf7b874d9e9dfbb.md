@@ -7,6 +7,10 @@ tags:
 original_url: https://www.boundstories.net/storiesek/friendly_wager.html
 categories:
 - Bound Stories
+date: 2018-01-01 00:00:00
+date_precision: year
+aliases:
+- /stories/1/01/01/a-friendly-wager/
 ---
 
 Karen twisted her neck, but still couldn't see

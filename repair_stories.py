@@ -12,7 +12,7 @@ from collections import Counter
 
 import yaml
 
-from convert_to_markdown import find_date, load_url_map, read_html
+from convert_to_markdown import find_date_fields, load_url_map, read_html
 from extract_urls import load_json
 from story_categories import categories_for
 from story_slugs import permalink_key, read_front_matter, repair
@@ -42,9 +42,9 @@ def main():
 
         html_path = os.path.join("stories", hash_name + ".html")
         if not metadata.get("date") and os.path.exists(html_path):
-            date = find_date(read_html(html_path))
-            if date:
-                added["date"] = date
+            date_fields = find_date_fields(read_html(html_path))
+            if date_fields:
+                added.update(date_fields)
                 # Dating a story moves its page, so redirect from the undated URL
                 if not metadata.get("slug"):
                     added["aliases"] = [f"/stories/1/01/01/{permalink_key(metadata)[1]}/"]

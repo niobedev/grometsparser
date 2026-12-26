@@ -16,6 +16,10 @@ tags:
 original_url: https://www.dollstories.net/storieslr/meettheparents.html
 categories:
 - Doll Stories
+date: 2010-01-01 00:00:00
+date_precision: year
+aliases:
+- /stories/1/01/01/meet-the-parents/
 ---
 
 Looking back, I remember that I was dreading this moment. Meeting the parents is an ordeal for any guy. They size you up, handicapping your odds of giving their daughter the life they believe she deserves. Mom eyes you slyly, wondering if this is a serious relationship or you're just out for some cheap thrills. Dad is more blunt. He tries to keep a lid on it, but everytime he looks at you, you know he's thinking 'this is the s.o.b. who's putting it to my 'little girl'.

@@ -34,6 +34,78 @@ def find_date(html):
     return None
 
 
+def find_date_fields(html):
+    """Front matter date: the printed date, else just the copyright year."""
+    date = find_date(html)
+    if date:
+        return {"date": date}
+    text = re.sub(r"<[^>]+>", " ", html)
+    year = re.search(r"Copyright\s+((?:19|20)\d\d)\b", text) or re.search(
+        r"copyright\D{0,40}((?:19|20)\d\d)", html, re.IGNORECASE
+    )
+    if year and 1995 <= int(year.group(1)) <= datetime.now().year:
+        return {"date": datetime(int(year.group(1)), 1, 1), "date_precision": "year"}
+    return {}
+
+
+def parse_special_header(soup, metadata):
+    """Halloween specials use a table layout without the usual h1/h3 header."""
+    title = soup.find(class_="story2r") or soup.find("title")
+    if title and title.get_text(strip=True):
+        text = title.get_text(" ", strip=True).split(" | ")[0]
+        metadata["title"] = re.sub(r"\s+", " ", text)
+
+    author = soup.find("meta", attrs={"name": "author"})
+    if author and author.get("content", "").strip():
+        metadata["authors"] = [author["content"].strip()]
+
+    codes = soup.find(string=re.compile(r"^\s*Storycodes:"))
+    if codes:
+        metadata["tags"] = [
+            re.sub(r"\s+", " ", code).strip().replace("/", "-")
+            for code in codes.parent.get_text().split("Storycodes:", 1)[1].split(";")
+            if code.strip()
+        ]
+
+
+def find_content(soup, html):
+    """Locate the element holding the story text."""
+    content = soup.find("div", id="main", class_="storym") or soup.find(
+        "div", class_="storym"
+    )
+
+    # Specials: the story is the wordiest table cell (story cells may nest tables)
+    if not soup.find("h1"):
+        cells = [
+            td
+            for td in soup.find_all("td")
+            if not td.find("td") or "storym" in td.get("class", [])
+        ]
+        cell = max(cells, key=lambda td: len(td.get_text()), default=None)
+        if cell and (not content or len(cell.get_text()) > len(content.get_text())):
+            return cell
+
+    # Stray closing tags can end the story div early, and one layout has no such
+    # div at all. Then take everything between the header and the footer instead.
+    start = re.search(r"<div[^>]*storym[^>]*>|<!-- story goes here -->", html)
+    footers = list(re.finditer(r"<div[^>]*story1c[^>]*>", html))
+    if start and footers and footers[-1].start() > start.end():
+        between = BeautifulSoup(html[start.end() : footers[-1].start()], "html.parser")
+        length = len(content.get_text()) if content else 0
+        if len(between.get_text()) > length * 1.1 + 600:
+            return between
+    return content
+
+
+def parse_story(html, url, site_mapping=None):
+    try:
+        return parse_story_html(html, url, site_mapping)
+    except RecursionError:
+        # Hundreds of unclosed <p> tags nest too deeply to walk, so close them
+        html = re.sub(r"<p\b", "</p><p", html, flags=re.IGNORECASE)
+        return parse_story_html(html, url, site_mapping)
+
+
 def parse_story_html(html, url, site_mapping=None):
     soup = BeautifulSoup(html, "html.parser")
 
@@ -69,16 +141,21 @@ def parse_story_html(html, url, site_mapping=None):
             ]
             metadata["tags"] = tags
 
-    content_div = soup.find("div", id="main", class_="storym")
-    if not content_div:
-        content_div = soup.find("div", class_="storym")
+    if not title:
+        parse_special_header(soup, metadata)
+
+    content_div = find_content(soup, html)
     if content_div:
         import copy
 
         content_copy = copy.copy(content_div)
+        if content_copy.name == "td":
+            content_copy.name = "div"  # or it becomes a one-cell Markdown table
 
         for br in content_copy.find_all("br"):
-            br.replace_with("\n")
+            # The parser can nest following text inside a malformed <br>; keep it
+            br.insert_before("\n")
+            br.unwrap()
 
         content_html = str(content_copy)
 
@@ -141,7 +218,8 @@ def parse_story_html(html, url, site_mapping=None):
             ).strip()
 
     story_markdown = re.sub(
-        r"You can also.*?Plaza Forum.*?(?:<\/a>)?\s*",
+        # Bounded, because stories themselves can contain "You can also"
+        r"You can also(?:(?!\n\n|You can also).){0,250}?Plaza Forum(?:<\/a>)?\s*",
         "",
         story_markdown,
         flags=re.DOTALL,
@@ -150,9 +228,7 @@ def parse_story_html(html, url, site_mapping=None):
     story_markdown = re.sub(r"\]\(#forum\)", "", story_markdown).strip()
 
     if "date" not in metadata:
-        date = find_date(html)
-        if date:
-            metadata["date"] = date
+        metadata.update(find_date_fields(html))
 
     return metadata, story_markdown
 
@@ -193,7 +269,12 @@ def convert_all_stories(force=False):
         with open("story_site_mapping.json", "r") as f:
             site_mapping = json.load(f)
 
-    html_files = glob.glob(os.path.join(source_dir, "*.html"))
+    # Pages without a story URL are the source site's menus, not stories
+    html_files = [
+        path
+        for path in glob.glob(os.path.join(source_dir, "*.html"))
+        if os.path.basename(path) in url_map
+    ]
 
     # Filter out already converted files unless force=True
     files_to_convert = []
@@ -228,8 +309,8 @@ def convert_all_stories(force=False):
 
         try:
             html_text = read_html(filepath)
-            url = url_map.get(filename, "https://grometsplaza.net/")
-            metadata, content = parse_story_html(html_text, url, site_mapping)
+            url = url_map[filename]
+            metadata, content = parse_story(html_text, url, site_mapping)
 
             if "title" not in metadata:
                 metadata["title"] = "Untitled"

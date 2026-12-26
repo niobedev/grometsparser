@@ -15,6 +15,10 @@ tags:
 original_url: https://www.dollstories.net/storieslr/oath_pleasure.html
 categories:
 - Doll Stories
+date: 2008-01-01 00:00:00
+date_precision: year
+aliases:
+- /stories/1/01/01/oath-of-pleasure/
 ---
 
 The room was completely still save for the quiet whirr of the air conditioning unit and the soft metallic sound that rose when the icy breeze blew across something metal that was in the shadows. With the wrenching open of the double doors leading into the room and the lights flickering on in response to the switch being turned on, the quiet was shattered by the entrance of two women.

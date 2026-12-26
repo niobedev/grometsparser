@@ -1,5 +1,7 @@
 ---
 original_url: https://www.boundstories.net/storieslr/metamorphosis.html
+categories:
+- Bound Stories
 title: Metamorphosis
 authors:
 - The Technician
@@ -30,8 +32,6 @@ tags:
 - climax
 - cons-reluct
 - X
-categories:
-- Bound Stories
 date: 2015-12-23 00:00:00
 aliases:
 - /stories/1/01/01/metamorphosis/
@@ -449,3 +449,7 @@ As if in answer, stone columns began to rise out of the plastic. Torches appear 
 END OF STORY
  = = = = = = = = = = = = = = = = = = = =
 Published eBooks by Wayne Mitchell (The Technician}
+Senior Project  <https://www.a1adultebooks.com/book.htm?pr=7753>
+Handcuff Island <https://www.a1adultebooks.com/book.htm?pr=8160>
+I, Masochist <https://www.a1adultebooks.com/book.htm?pr=8263>
+= = = = = = = = = = = = = = = = = = = =

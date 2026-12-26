@@ -22,6 +22,10 @@ tags:
 original_url: https://www.latexstories.net/storiesad/abandoned_slave.html
 categories:
 - Latex Stories
+date: 2004-01-01 00:00:00
+date_precision: year
+aliases:
+- /stories/1/01/01/abandoned-slave/
 ---
 
 An entry in the Erosboutique & Grometsplaza Latex story competition 2004

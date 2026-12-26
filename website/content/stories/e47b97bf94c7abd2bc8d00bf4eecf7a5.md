@@ -14,6 +14,10 @@ tags:
 original_url: https://www.boundstories.net/storiesad/check_please.html
 categories:
 - Bound Stories
+date: 2007-01-01 00:00:00
+date_precision: year
+aliases:
+- /stories/1/01/01/check-please/
 ---
 
 I had been stuck in a loveless marriage for about 10 years. Loveless is too nice of a description. We pretty much hated each other and only stayed together for the kids.

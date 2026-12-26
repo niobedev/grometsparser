@@ -1,5 +1,7 @@
 ---
 original_url: https://www.boundstories.net/storiessz/sacrifice250.html
+categories:
+- Bound Stories
 title: Sacrifice 250
 authors:
 - The Technician
@@ -27,8 +29,6 @@ tags:
 - sacrifice
 - cons
 - X
-categories:
-- Bound Stories
 date: 2015-12-23 00:00:00
 aliases:
 - /stories/1/01/01/sacrifice-250/
@@ -300,3 +300,7 @@ I am hopeful, but much depends on our actions here tonight, and the actions of t
 END OF STORY & EPILOGUE
  = = = = = = = = = = = = = = = = = = = =
 Published eBooks by Wayne Mitchell (The Technician}
+Senior Project  <https://www.a1adultebooks.com/book.htm?pr=7753>
+Handcuff Island <https://www.a1adultebooks.com/book.htm?pr=8160>
+I, Masochist <https://www.a1adultebooks.com/book.htm?pr=8263>
+= = = = = = = = = = = = = = = = = = = =

@@ -6,7 +6,11 @@
 {{- end -}}
 
 {{- if $date }}
+{{- if eq .Params.date_precision "year" }}
+<span title="Copyright year; exact date unknown">{{ $date.Format "2006" }}</span>
+{{- else }}
 <span title='{{ $date.Format "2006-01-02" }}'>{{ $date.Format "January 2, 2006" }}</span>
+{{- end }}
 {{- end -}}
 
 {{- with .GetTerms "authors" }}
