@@ -1,9 +1,19 @@
-{{- /* Series key and part number from a story's source URL, or false if it has none. */ -}}
+{{- /*
+  Series key and part number from a story's source URL, or false if it has none:
+  ".../fox_and_spice3a.html" -> key ".../fox_and_spice", n 3, num "3a".
+  `bare` marks URLs without a number, which are normally part 1.
+*/ -}}
 {{- $result := false -}}
 {{- with .Params.original_url -}}
-  {{- with findRESubmatch `^(.*?[^0-9_/])_*0*([0-9]*)\.html?$` (lower .) 1 -}}
+  {{- with findRESubmatch `^(.*?[^0-9_/-])[_-]*(?:0*([0-9]+)(?:[-_]0*([0-9]+))?([a-z]?))?\.html?$` (lower .) 1 -}}
     {{- $m := index . 0 -}}
-    {{- $result = dict "key" (index $m 1) "n" (int (index $m 2 | default "1")) -}}
+    {{- $bare := not (index $m 2) -}}
+    {{- $n := int (index $m 2 | default "1") -}}
+    {{- $sub := index $m 3 -}}
+    {{- $letter := index $m 4 -}}
+    {{- $num := printf "%d%s%s" $n (cond (ne $sub "") (printf "-%s" $sub) "") $letter -}}
+    {{- $order := cond $bare "000001" (printf "%06d.%04d%s" $n (int ($sub | default "0")) $letter) -}}
+    {{- $result = dict "key" (index $m 1) "n" $n "num" $num "sub" $sub "order" $order "bare" $bare -}}
   {{- end -}}
 {{- end -}}
 {{- return $result -}}

@@ -1,15 +1,25 @@
 {{- /*
   Returns the page title with the series part number appended ("Art and Pets" ->
   "Art and Pets 5"), when the story belongs to a series and its title doesn't
-  already contain that number. Part 1 is conventionally unnumbered upstream.
+  already contain that number ("5", "Part Five", "V"). Part 1 is conventionally
+  unnumbered upstream.
   Display-time only: does not affect .Title, the slug, or the URL.
 */ -}}
 {{- $title := .Title -}}
-{{- with partial "series_key.html" . -}}
-  {{- $n := .n -}}
-  {{- if and (ge $n 2) (index (partialCached "series_map.html" site) .key) -}}
-    {{- if not (findRE (printf `(^|[^0-9])0*%d([^0-9]|$)` $n) $title 1) -}}
-      {{- $title = printf "%s %d" $title $n -}}
+{{- with partial "series_info.html" . -}}
+  {{- if ge .n 2 -}}
+    {{- $seen := printf `(^|[^0-9])0*%d([^0-9]|$)` .n -}}
+    {{- if le .n 12 -}}
+      {{- $i := sub .n 2 -}}
+      {{- $word := index (slice "two" "three" "four" "five" "six" "seven" "eight" "nine" "ten" "eleven" "twelve") $i -}}
+      {{- $roman := index (slice "II" "III" "IV" "V" "VI" "VII" "VIII" "IX" "X" "XI" "XII") $i -}}
+      {{- $seen = printf `%s|(?i:\b(part|chapter|series|book|episode)\s+%s\b)|\b%s(:|$)` $seen $word $roman -}}
+    {{- end -}}
+    {{- if not (findRE $seen $title 1) -}}
+      {{- $title = printf "%s %s" $title .num -}}
+    {{- else if .sub -}}
+      {{- /* "Fashion 2187", source number 2187-2 */ -}}
+      {{- $title = printf "%s %s" $title .sub -}}
     {{- end -}}
   {{- end -}}
 {{- end -}}

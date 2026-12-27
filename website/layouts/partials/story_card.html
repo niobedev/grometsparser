@@ -10,6 +10,7 @@
 {{- end }}
 {{- if not (.Param "hideMeta") }}
 <footer class="entry-footer">
+  {{- with partial "series_info.html" . }}<span class="series-label">{{ .label }}</span> · {{ end -}}
   {{- partial "post_meta.html" . -}}
   {{- partial "post_tags.html" (dict "page" . "limit" 8) -}}
 </footer>

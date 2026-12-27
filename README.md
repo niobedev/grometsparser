@@ -49,6 +49,7 @@ convert_to_markdown.py  # HTML to Markdown converter
 extract_urls.py         # URL discovery (manual operation)
 format_matrix_message.py # Matrix notification formatter
 delete_story.py         # Story deletion utility
+check_site.py           # Checks links and series in a built site
 story_urls.json         # Story URL database
 failed_urls.json        # Tracks 404s to avoid redundant requests
 deploy.sh               # VPS deployment script

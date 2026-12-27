@@ -1,18 +1,35 @@
 {{- /*
-  Groups stories into series by source URL (".../art_and_pets5.html" is part 5 of
-  ".../art_and_pets"). Returns a map of series key -> list of (n, page), sorted by
-  part. Expensive: always call through partialCached.
+  Groups stories into series by source URL. Returns a map of page path ->
+  (parts, pos, label, n, num) for every story that belongs to a series.
+  Expensive: always call through partialCached.
 */ -}}
 {{- $s := newScratch -}}
 {{- range $page := where site.RegularPages "Type" "stories" -}}
   {{- with partial "series_key.html" $page -}}
-    {{- $s.Add .key (slice (dict "n" .n "page" $page)) -}}
+    {{- $author := lower (delimit ($page.Params.authors | default slice) ",") -}}
+    {{- $s.Add .key (slice (merge . (dict "page" $page "author" $author))) -}}
   {{- end -}}
 {{- end -}}
-{{- $series := newScratch -}}
-{{- range $key, $parts := $s.Values -}}
-  {{- if gt (len $parts) 1 -}}
-    {{- $series.Set $key (sort $parts "n") -}}
+{{- $info := newScratch -}}
+{{- range $key, $found := $s.Values -}}
+  {{- /* "basement.html" next to someone else's "basement1.html" is an unrelated story */ -}}
+  {{- $firstAuthor := "" -}}
+  {{- range $found -}}{{- if and (eq .n 1) (not .bare) -}}{{- $firstAuthor = .author -}}{{- end -}}{{- end -}}
+  {{- $parts := slice -}}
+  {{- range $found -}}
+    {{- if not (and .bare $firstAuthor (ne .author $firstAuthor)) -}}{{- $parts = $parts | append . -}}{{- end -}}
+  {{- end -}}
+  {{- $total := len $parts -}}
+  {{- if gt $total 1 -}}
+    {{- $parts = sort $parts "order" -}}
+    {{- $complete := true -}}
+    {{- range $i, $p := $parts -}}{{- if ne $p.num (string (add $i 1)) -}}{{- $complete = false -}}{{- end -}}{{- end -}}
+    {{- range $i, $p := $parts -}}
+      {{- $pos := add $i 1 -}}
+      {{- /* Numbers with gaps ("3a", missing parts) would make "Part 5 of 4" possible */ -}}
+      {{- $label := printf (cond $complete "Part %d of %d" "Story %d of %d in this series") $pos $total -}}
+      {{- $info.Set $p.page.Path (dict "parts" $parts "pos" $i "label" $label "n" $p.n "num" $p.num "sub" $p.sub) -}}
+    {{- end -}}
   {{- end -}}
 {{- end -}}
-{{- return $series.Values -}}
+{{- return $info.Values -}}

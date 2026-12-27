@@ -2,6 +2,8 @@
 {{- range where site.RegularPages "Type" "stories" -}}
     {{- $date := "" -}}
     {{- if not .Date.IsZero }}{{ $date = .Date.Format (cond (eq .Params.date_precision "year") "2006" "2006-01-02") }}{{ end -}}
-    {{- $index = $index | append (dict "title" (partial "display_title.html" .) "permalink" .RelPermalink "summary" (.Summary | plainify | htmlUnescape | truncate 140) "authors" .Params.authors "tags" .Params.tags "date" $date) -}}
+    {{- $story := (dict "title" (partial "display_title.html" .) "permalink" .RelPermalink "summary" (.Summary | plainify | htmlUnescape | truncate 140) "authors" .Params.authors "tags" .Params.tags "date" $date) -}}
+    {{- with partial "series_info.html" . }}{{ $story = merge $story (dict "part" .label) }}{{ end -}}
+    {{- $index = $index | append $story -}}
 {{- end -}}
 {{- $index | jsonify -}}

@@ -87,6 +87,7 @@ function renderItem(item) {
     const meta = document.createElement('div');
     meta.className = 'result-meta';
     meta.textContent = [
+        item.part,
         (item.authors ?? []).join(', '),
         item.date,
         (item.tags ?? []).flat().slice(0, 6).join(', '),
