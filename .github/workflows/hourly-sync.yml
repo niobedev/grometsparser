@@ -89,6 +89,16 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: gh workflow run build-and-publish.yml --ref main
 
+      # Pushes made with GITHUB_TOKEN don't start the mirrors on their own
+      - name: Trigger mirrors
+        if: steps.check_stories.outputs.skip_deploy != 'true'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh workflow run mirror.yaml --ref main
+          gh workflow run mirror-bitbucket.yaml --ref main
+
       # Same version as build-and-publish.yml, which decides the real story URLs
       - name: Setup Hugo
         if: steps.check_stories.outputs.skip_deploy != 'true'
