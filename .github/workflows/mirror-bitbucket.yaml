@@ -18,10 +18,10 @@ jobs:
           mkdir -p ~/.ssh
           echo "${{ secrets.BITBUCKET_SSH_KEY }}" > ~/.ssh/id_ed25519
           chmod 600 ~/.ssh/id_ed25519
-          ssh-keyscan bitbucket.org >> ~/.ssh/known_hosts
+          ssh-keyscan ssh.bitbucket.org >> ~/.ssh/known_hosts
 
       - name: Push to Bitbucket
         run: |
-          git remote add bitbucket git@bitbucket.org:housetoral/grometsparser.git
+          git remote add bitbucket git@ssh.bitbucket.org:housetoral/grometsparser.git
           git push bitbucket --all --force
           git push bitbucket --tags --force
