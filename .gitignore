@@ -14,6 +14,7 @@ failed_urls.json
 website/public/
 website/resources/
 website-archive.tar.gz
+matrix_message.json
 .DS_Store
 *.swp
 *.swo
