@@ -1,5 +1,5 @@
 -include .env
-.PHONY: download convert convert-force build clean all detect fix-broken serve docker-build docker-run sync quick-sync delete-story
+.PHONY: download convert convert-force build clean all detect fix-broken serve docker-build docker-run sync quick-sync delete-story test-links
 
 PYTHON = python3
 PIP = pip3
@@ -68,3 +68,6 @@ docker-run-quick:
 		-v $(PWD):/app \
 		$(DOCKER_IMAGE) \
 		/app/docker-run-quick.sh
+
+test-links:
+	$(VENV_PYTHON) -m unittest -v test_story_links

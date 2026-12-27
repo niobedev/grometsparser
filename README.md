@@ -48,6 +48,8 @@ download_stories.py     # Story downloader
 convert_to_markdown.py  # HTML to Markdown converter
 extract_urls.py         # URL discovery (manual operation)
 format_matrix_message.py # Matrix notification formatter
+story_links.py          # Real story URLs, from Hugo and checked on the live site
+test_story_links.py     # Tests those URLs against the live site (make test-links)
 delete_story.py         # Story deletion utility
 story_urls.json         # Story URL database
 failed_urls.json        # Tracks 404s to avoid redundant requests

@@ -89,6 +89,16 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: gh workflow run build-and-publish.yml --ref main
 
+      # Same version as build-and-publish.yml, which decides the real story URLs
+      - name: Setup Hugo
+        if: steps.check_stories.outputs.skip_deploy != 'true'
+        continue-on-error: true  # the message is still sent, without links
+        uses: peaceiris/actions-hugo@v3
+        with:
+          hugo-version: '0.146.6'
+          extended: true
+
+      # Waits up to 20 minutes for the deploy, so every link sent already works
       - name: Format Matrix message
         id: matrix_msg
         if: steps.check_stories.outputs.skip_deploy != 'true'

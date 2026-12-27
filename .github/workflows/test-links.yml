@@ -1,0 +1,46 @@
+name: Test Story Links
+
+on:
+  push:
+    paths:
+      - story_links.py
+      - story_slugs.py
+      - format_matrix_message.py
+      - test_story_links.py
+      - website/hugo.yaml
+      - website/layouts/**
+      - .github/workflows/test-links.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test-links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      # Same version as build-and-publish.yml
+      - uses: peaceiris/actions-hugo@v3
+        with:
+          hugo-version: '0.146.6'
+          extended: true
+
+      - run: pip install -r requirements.txt
+
+      - name: Check links against the live site
+        run: python3 -m unittest -v test_story_links
+
+      - name: Show the message for the last sync (not sent)
+        env:
+          LINK_TIMEOUT: 0
+        run: |
+          python3 format_matrix_message.py
+          cat matrix_message.json
